@@ -5,6 +5,8 @@ The pipeline in one place: PDF -> Docling files -> ontology mapping -> checks.
                                   create companies/<name>/ with config.json (+ an empty concept_map.csv) to fill in
     python pipeline.py check NYSE_MSFT_2025       is this company set up well enough to run?
     python pipeline.py run   inputs/NYSE_MSFT_2025.pdf  --out parsed/     PDF in; or a .json to skip the slow PDF step
+                                  stops if the report is in another currency than the company's (wrong company?);
+                                  --skip-identity-check maps it anyway
 
 `run` writes parsed/<doc_id>/ :  <doc_id>.json .md _tables/  (the Docling files)  +  .annual_report.json .chunks.jsonl
 .llm_queue.jsonl .issues.txt .needs_review.jsonl .verify.txt  (the ontology mapping and checks).
@@ -150,8 +152,10 @@ def scaffold_company(doc_id: str, *, name: str = None, framework: str = None, cu
 Progress = Callable[[int, str], None]
 
 
-def run_document(source: Path, out_dir: Path, progress: Optional[Progress] = None) -> dict:
-    """Run every step for one document; returns {"doc_id", "dir", "checks_failed"}. Raises PipelineError."""
+def run_document(source: Path, out_dir: Path, progress: Optional[Progress] = None, check_identity: bool = True) -> dict:
+    """Run every step for one document; returns {"doc_id", "dir", "checks_failed"}. Raises PipelineError.
+    check_identity: stop before mapping when the report's front pages are in another currency than the company's
+    (usually a subsidiary's or another company's report saved under this name; see report_identity.py)."""
     source, out_dir = Path(source), Path(out_dir)
     doc_id = source.stem
     say = progress or (lambda pct, label: None)
@@ -168,6 +172,12 @@ def run_document(source: Path, out_dir: Path, progress: Optional[Progress] = Non
     try:
         json_path = staging / f"{doc_id}.json"
         if source.suffix.lower() == ".pdf":
+            if check_identity:                       # seconds, from the PDF's own text: before minutes of Docling
+                from report_identity import check_text, pdf_front_text
+                cfg = status.company
+                ident = check_text(pdf_front_text(source), cfg.get("currency", ""), cfg.get("name") or doc_id)
+                if not ident.ok:
+                    raise PipelineError(ident.message + " Check the PDF, or run with --skip-identity-check if it is right.")
             from convert_pdfs import convert_pdf, device_label
             say(2, f"Reading the PDF on {device_label()}")
             convert_pdf(source, staging)
@@ -178,6 +188,13 @@ def run_document(source: Path, out_dir: Path, progress: Optional[Progress] = Non
             raise PipelineError(f"{source.name}: expected a .pdf or a Docling .json")
         if not json_path.exists():
             raise PipelineError("the conversion produced no JSON file")
+
+        if check_identity:
+            from report_identity import check_currency
+            say(58, "Checking that this is the right company's report")
+            ident = check_currency(json.loads(json_path.read_text(encoding="utf-8")), status.company)
+            if not ident.ok:
+                raise PipelineError(ident.message + " Check the PDF, or run with --skip-identity-check if it is right.")
 
         say(60, "Mapping to the ontology")
         import map_report
@@ -229,6 +246,8 @@ def main(argv=None) -> int:
         p.add_argument(f"--{a}")
     p = sub.add_parser("run"); p.add_argument("source"); p.add_argument("--out", default="parsed")
     p.add_argument("--json-progress", action="store_true", help="machine-readable progress on stdout (used by the app)")
+    p.add_argument("--skip-identity-check", action="store_true",
+                   help="map the report even if its currency does not match the company's config")
     args = ap.parse_args(argv)
 
     if args.cmd == "check":
@@ -254,7 +273,7 @@ def main(argv=None) -> int:
         emit = lambda obj: (real_stdout.write(json.dumps(obj) + "\n"), real_stdout.flush())
     signal.signal(signal.SIGTERM, lambda *a: sys.exit(143))          # lets the cleanup in run_document run
     try:
-        res = run_document(Path(args.source), Path(args.out),
+        res = run_document(Path(args.source), Path(args.out), check_identity=not args.skip_identity_check,
                            progress=(lambda pct, label: emit({"percent": pct, "label": label})) if emit else
                            (lambda pct, label: print(f"[{pct:3d}%] {label}", file=sys.stderr)))
     except PipelineError as e:

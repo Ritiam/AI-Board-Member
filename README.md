@@ -194,5 +194,20 @@ The app finds `pipeline.py` itself (set `PIPELINE_DIR` to override).
 ### GPU (much faster PDF reading)
 `pip install docling` on Windows usually installs CPU-only PyTorch. Check: `python -c "import torch; print(torch.cuda.is_available())"`.
 If False, install the CUDA build (pick your CUDA version at pytorch.org), e.g.:
-`pip uninstall -y torch torchvision && pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124`
+`pip uninstall -y torch torchvision && pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128`
+(`cu124` has no wheels for newer Python versions; `cu128` works with Python 3.14 and an RTX 4050.)
 The app's progress label then says "Reading the PDF on GPU: <your card>".
+
+### Wrong-company check (`report_identity.py`)
+A report saved under the wrong name is stopped before it is mapped. The check looks at the currency the first
+8 pages use and compares it with `currency` in the company's `config.json`. Example: `NYSE_SI_2022`-`2024` in Drive
+are reports of **Siemens Limited** (India, in rupees), not Siemens AG (euros), and stop with:
+"This report's first pages are in INR, but Siemens Aktiengesellschaft is set up to report in EUR. It may be another
+company's report (for example a subsidiary's) saved under this name."
+- For a PDF it reads the PDF's own text first (under a second), so a wrong report fails before the slow Docling step;
+  it checks the Docling text again afterwards (and for `.json` input).
+- It only stops on a clear mismatch: when the front pages say little about money, or mention both currencies a lot,
+  it lets the report through.
+- `--skip-identity-check` on `pipeline.py run` maps the report anyway.
+- `python report_identity.py parsed/<doc_id>/<doc_id>.json` checks existing Docling files.
+- Tests: `python tests/test_report_identity.py`.
