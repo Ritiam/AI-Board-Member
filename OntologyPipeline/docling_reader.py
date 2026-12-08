@@ -60,6 +60,20 @@ class _State:
     stack: list[tuple[int, str, bool]] = field(default_factory=list)  # (depth, heading, numbered)
 
 
+# A part heading may carry the year: "Combined Management Report for fiscal 2024" (Siemens 2024), "... 2023/24".
+YEAR_SUFFIX = re.compile(r"\s+(?:for\s+(?:the\s+)?(?:(?:fiscal|financial)\s+)?(?:year\s+)?)?"
+                         r"(?:fy\s*)?(?:19|20)\d\d(?:\s*[/-]\s*\d{2,4})?$", re.I)
+
+
+def _part_key(heading: str, part_titles: dict) -> str:
+    """The part_titles key for a heading: lowercase, trailing '*' dropped; if that is not a known part title, also try
+    without a trailing year ('... for fiscal 2024'). An exact match always wins, so configured titles keep working."""
+    key = heading.rstrip(" *").lower()
+    if key in part_titles:
+        return key
+    return YEAR_SUFFIX.sub("", key)
+
+
 def _depth(heading: str, prev_depth: int) -> int:
     m = re.match(r"^(\d{1,2}(?:\.\d{1,2})*)\.?\s", heading)
     if m:
@@ -159,8 +173,11 @@ def read_document(path: Path, part_titles: dict | None = None,
         if label in ("section_header", "title"):
             flush()
             h = item["text"].strip()
-            key = h.rstrip(" *").lower()
-            if key in part_titles and not NUMBERED.match(h):
+            key = _part_key(h, part_titles)
+            exact = key == h.rstrip(" *").lower()
+            # a year-suffixed title only starts a part we are not already in ('Compensation Report 2025' right under
+            # 'Compensation Report' stays a sub-heading)
+            if key in part_titles and not NUMBERED.match(h) and (exact or part_titles[key][0] != st.part):
                 part, ent = part_titles[key]
                 st.part, st.entity = part, (ent if ent is not None else st.entity)
                 st.stack = [(0, h.rstrip(" *"), True)]

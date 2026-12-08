@@ -12,10 +12,8 @@ What's next for the app and pipeline, most useful first. Tick items off (`[x]`) 
 - [ ] **Try a full parse from the app, signed in.** The pipeline has run on a real report from the command line
   (see Done), but the app's download -> parse -> upload to `Parsed/` path, the Stop button and the new
   "Reuse the Docling file" option have not been tried with a real Google sign-in yet.
-- [ ] **Siemens segments for years before 2025.** The real NYSE_SI_2024 parse found 0 business segments (2025: 5),
-  so it has 253 metrics instead of ~340. The segment reader in `companies/siemens/config.json`
-  (`extractors.segments`: `path_regex`, `path_index`, `min_path_depth`) is tuned to the 2025 report's headings;
-  check the 2024 headings (`python inspect_docling.py <NYSE_SI_2024.json>`) and widen it.
+- [ ] **Holdings counts a little short in 2024** ("stated 121, parsed 112" per region in `issues.txt`); 2025 has
+  the same kind of gap to check. Look at which subsidiary rows the holdings reader drops.
 - [ ] **Numbers with a space as thousands separator.** NYSE_SI_2024 has "17 687" and "211 9,156" (two cells run
   together) reported as unparseable in `issues.txt`. Small fix in `table_mappers.py`.
 
@@ -51,3 +49,6 @@ What's next for the app and pipeline, most useful first. Tick items off (`[x]`) 
   2024 revenue EUR 75,930m matches the figure in the 2025 report.
 - [x] Re-parse reuses the Docling JSON already in Drive: 4 s instead of ~4 min, output byte-identical to reading
   the PDF.
+- [x] Siemens 2024 segments: the part heading "Combined Management Report for fiscal 2024" was not recognised, so
+  the segment tables were skipped. Part headings now also match without a trailing year; NYSE_SI_2024 now has all
+  5 segments (335 metrics, was 253) and NYSE_SI_2025 output is byte-identical to before.
