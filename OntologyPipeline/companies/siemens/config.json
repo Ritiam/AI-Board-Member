@@ -1,0 +1,110 @@
+{
+  "keys": [
+    "SI"
+  ],
+  "name": "Siemens Aktiengesellschaft",
+  "short_name": "Siemens",
+  "ticker": "SIE",
+  "country": "Germany",
+  "currency": "EUR",
+  "framework": "IFRS",
+  "fiscal_year_end": {
+    "type": "fixed",
+    "month": 9,
+    "day": 30
+  },
+  "default_part": "front_matter",
+  "part_titles": {
+    "combined management report": [
+      "management_report",
+      "group"
+    ],
+    "management report": [
+      "management_report",
+      "group"
+    ],
+    "consolidated financial statements": [
+      "consolidated_financial_statements",
+      "group"
+    ],
+    "annual financial statements": [
+      "parent_financial_statements",
+      "parent_company_only"
+    ],
+    "independent auditor's report": [
+      "auditor_report",
+      null
+    ],
+    "responsibility statement": [
+      "responsibility_statement",
+      null
+    ],
+    "sustainability statement": [
+      "sustainability_statement",
+      "group"
+    ],
+    "compensation report": [
+      "compensation_report",
+      "group"
+    ],
+    "report of the supervisory board": [
+      "supervisory_board_report",
+      "group"
+    ],
+    "corporate governance statement": [
+      "corporate_governance_statement",
+      "group"
+    ],
+    "notes and forwardlooking statements": [
+      "disclaimer",
+      null
+    ],
+    "notes and forward-looking statements": [
+      "disclaimer",
+      null
+    ]
+  },
+  "extractors": {
+    "primary_statements": {
+      "by": "part",
+      "part": "consolidated_financial_statements"
+    },
+    "segments": {
+      "part": "management_report",
+      "min_path_depth": 3,
+      "path_index": 1,
+      "path_regex": "segment information",
+      "skip_regex": "economic conditions|reconciliation"
+    },
+    "boards": [
+      {
+        "id": "managing",
+        "name": "Managing Board",
+        "body_type": "management_board",
+        "part": "corporate_governance_statement",
+        "heading_regex": "members of the managing board",
+        "layout": "managing_board"
+      },
+      {
+        "id": "supervisory",
+        "name": "Supervisory Board",
+        "body_type": "supervisory_board",
+        "part": "corporate_governance_statement",
+        "heading_regex": "members of the supervisory board",
+        "layout": "supervisory_board"
+      }
+    ],
+    "attendance": {
+      "part": "supervisory_board_report",
+      "heading_regex": "participation",
+      "board": "supervisory"
+    },
+    "ratings": {
+      "entity": "group"
+    },
+    "holdings": {
+      "part": "consolidated_financial_statements",
+      "heading_regex": "list of subsidiaries"
+    }
+  }
+}

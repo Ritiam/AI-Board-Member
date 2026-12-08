@@ -1,0 +1,56 @@
+{
+  "keys": [
+    "HSBC",
+    "HSBA"
+  ],
+  "name": "HSBC Holdings plc",
+  "short_name": "HSBC",
+  "ticker": "HSBA",
+  "country": "United Kingdom",
+  "currency": "USD",
+  "framework": "IFRS",
+  "fiscal_year_end": {
+    "type": "fixed",
+    "month": 12,
+    "day": 31
+  },
+  "default_part": "report_body",
+  "part_titles": {
+    "hsbc holdings income statement": [
+      "parent_financial_statements",
+      "parent_company_only"
+    ],
+    "hsbc holdings statement of comprehensive income": [
+      "parent_financial_statements",
+      "parent_company_only"
+    ],
+    "hsbc holdings balance sheet": [
+      "parent_financial_statements",
+      "parent_company_only"
+    ],
+    "hsbc holdings statement of changes in equity": [
+      "parent_financial_statements",
+      "parent_company_only"
+    ],
+    "hsbc holdings statement of cash flows": [
+      "parent_financial_statements",
+      "parent_company_only"
+    ],
+    "notes on the financial statements": [
+      "notes",
+      "group"
+    ]
+  },
+  "extractors": {
+    "primary_statements": {
+      "by": "pages",
+      "pages": [
+        [
+          264,
+          271
+        ]
+      ],
+      "note": "consolidated: income 264, OCI 265, balance sheet 266, equity 267-269, cash flows 270-271; parent-company statements 272-275 excluded"
+    }
+  }
+}

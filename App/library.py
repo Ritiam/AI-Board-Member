@@ -24,6 +24,7 @@ class DocStatus:
     state: str                                   # "parsed" | "partial" | "missing"
     missing: list = field(default_factory=list)  # labels of the items that were not found
     layout: Optional[str] = None                 # "subfolder" | "flat" | None
+    pdf_id: str = ""                             # Drive id of the PDF (what the parse button downloads)
 
 
 @dataclass
@@ -31,6 +32,7 @@ class CompanyCard:
     name: str
     docs: list = field(default_factory=list)
     note: str = ""                               # e.g. "No PDF reports in this folder yet"
+    folder_id: str = ""                          # Drive id of Company Reports/<Company>/
 
     @property
     def parsed_count(self) -> int:
@@ -89,7 +91,7 @@ def check_document(service, doc_id: str, parsed_company_children: Optional[list[
 
 
 def build_card(service, company: dict, parsed_by_company: dict) -> CompanyCard:
-    card = CompanyCard(company["name"])
+    card = CompanyCard(company["name"], folder_id=company["id"])
     pdfs = sorted((f for f in list_children(service, company["id"]) if _is_pdf(f)), key=lambda f: f["name"])
     if not pdfs:
         card.note = "No PDF reports in this folder yet"
@@ -99,7 +101,9 @@ def build_card(service, company: dict, parsed_by_company: dict) -> CompanyCard:
     if parsed_children is None:
         card.note = "No folder for this company in Parsed yet"
     for pdf in pdfs:
-        card.docs.append(check_document(service, pdf["name"][:-4], parsed_children))
+        status = check_document(service, pdf["name"][:-4], parsed_children)
+        status.pdf_id = pdf["id"]
+        card.docs.append(status)
     return card
 
 

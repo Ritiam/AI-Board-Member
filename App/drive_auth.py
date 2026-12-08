@@ -14,7 +14,8 @@ from google.auth.transport.requests import Request
 from google.oauth2.credentials import Credentials
 from google_auth_oauthlib.flow import Flow
 
-from config import CLIENT_SECRET_FILE, DATA_DIR, REDIRECT_URI, SCOPES, SECRET_KEY_FILE, TOKEN_DIR
+from config import (CLIENT_SECRET_FILE, DATA_DIR, REDIRECT_URI, SCOPE_WRITE, SCOPES, SCOPES_WRITE,
+                    SECRET_KEY_FILE, TOKEN_DIR)
 
 if REDIRECT_URI.startswith("http://localhost") or REDIRECT_URI.startswith("http://127.0.0.1"):
     os.environ.setdefault("OAUTHLIB_INSECURE_TRANSPORT", "1")   # plain http is only acceptable on localhost
@@ -43,10 +44,10 @@ def _private(path) -> None:
         pass
 
 
-def make_flow(state=None, code_verifier=None) -> Flow:
+def make_flow(state=None, code_verifier=None, write=False) -> Flow:
     if not CLIENT_SECRET_FILE.exists():
         raise MissingClientSecret(f"client_secret.json not found at {CLIENT_SECRET_FILE}")
-    flow = Flow.from_client_secrets_file(str(CLIENT_SECRET_FILE), scopes=SCOPES, state=state,
+    flow = Flow.from_client_secrets_file(str(CLIENT_SECRET_FILE), scopes=SCOPES_WRITE if write else SCOPES, state=state,
                                          redirect_uri=REDIRECT_URI)
     if code_verifier:
         flow.code_verifier = code_verifier
@@ -76,7 +77,7 @@ def load_credentials(email: str):
     if not path.exists():
         return None
     try:
-        creds = Credentials.from_authorized_user_file(str(path), SCOPES)
+        creds = Credentials.from_authorized_user_file(str(path))
     except ValueError:
         return None
     if creds.valid:
@@ -89,6 +90,11 @@ def load_credentials(email: str):
         except RefreshError:                         # access revoked or token expired
             return None
     return None
+
+
+def has_write(creds) -> bool:
+    """True if this login was granted the full Drive scope (needed to upload parsed files)."""
+    return SCOPE_WRITE in (creds.scopes or [])
 
 
 def forget(email: str) -> None:
