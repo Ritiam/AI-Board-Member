@@ -31,6 +31,16 @@ def download_file(service, file_id: str, dest: Path, should_stop: Callable[[], b
                 on_progress(status.progress())
 
 
+def find_docling_json(service, company_folder_id: str, doc_id: str) -> Optional[str]:
+    """Drive id of Parsed/<Company>/<doc_id>/<doc_id>.json (or the older flat Parsed/<Company>/<doc_id>.json), if any."""
+    children = list_children(service, company_folder_id)
+    sub = next((f for f in children if f["name"] == doc_id and f["mimeType"] == FOLDER), None)
+    for f in (list_children(service, sub["id"]) if sub else []) + children:
+        if f["name"] == f"{doc_id}.json" and f["mimeType"] != FOLDER:
+            return f["id"]
+    return None
+
+
 def create_folder(service, name: str, parent_id: str) -> str:
     body = {"name": name, "mimeType": FOLDER, "parents": [parent_id]}
     return service.files().create(body=body, fields="id", supportsAllDrives=True).execute()["id"]

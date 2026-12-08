@@ -178,7 +178,8 @@ def _company_card(c) -> str:
             year = re.search(r"(?:19|20)\d\d", d.doc_id)
             out.append(f'<div class="doc year-tile" role="button" tabindex="0" title="{e(d.doc_id)}" '
                        f'aria-label="{e(d.doc_id)}: {CHIP_TEXT[d.state]}" data-company="{e(c.name)}" '
-                       f'data-doc="{e(d.doc_id)}" data-pdf="{e(d.pdf_id)}" data-state="{d.state}">'
+                       f'data-doc="{e(d.doc_id)}" data-pdf="{e(d.pdf_id)}" data-state="{d.state}" '
+                       f'data-has-json="{int(d.state != "missing" and "JSON" not in d.missing)}">'
                        f'<span class="year">{e(year.group(0) if year else d.doc_id)}</span>'
                        f'<span class="chip {d.state}">{CHIP_TEXT[d.state]}</span>'
                        '<div class="job" hidden><div class="bar"><div class="fill"></div></div><div class="joblabel"></div></div>'
@@ -326,6 +327,7 @@ async def parse_start(request: Request):
         return _err(401, "Not signed in")
     body = await request.json()
     company, doc_id, pdf_id = (str(body.get(k, "")) for k in ("company", "doc_id", "pdf_id"))
+    reuse = bool(body.get("reuse"))                # re-parse from the Docling JSON already in Parsed/
     if not (company and doc_id and pdf_id):
         return _err(400, "Missing company, document or file id")
     if not drive_auth.has_write(creds):
@@ -347,7 +349,8 @@ async def parse_start(request: Request):
         return get_or_create_folder(service, company, parsed.folder_id)
 
     try:
-        job = JOBS.start(email, company, doc_id, pdf_id, lambda: build_service(creds), parsed_company_folder)
+        job = JOBS.start(email, company, doc_id, pdf_id, lambda: build_service(creds), parsed_company_folder,
+                         reuse=reuse)
     except RuntimeError:
         return _err(409, "busy")
     return job.public()

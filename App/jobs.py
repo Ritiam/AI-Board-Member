@@ -1,4 +1,5 @@
 """Parse jobs: download the PDF from Drive -> run pipeline.py in its own process -> upload the result.
+With reuse=True a re-parse downloads the Docling JSON already in Parsed/ instead and skips the slow PDF step.
 
 Each job runs in a background thread with its own Drive client (the Google client is not thread-safe).
 Stop kills the pipeline process (and everything it started), then deletes the temp folder and any
@@ -87,29 +88,39 @@ class JobManager:
         return any(j.state == "running" and j.doc_id == doc_id for j in self._jobs.values())
 
     def start(self, owner: str, company: str, doc_id: str, pdf_id: str, make_service: Callable,
-              company_folder_id: Callable[[object], str]) -> Job:
+              company_folder_id: Callable[[object], str], reuse: bool = False) -> Job:
         with self._lock:
             if self.is_running(doc_id):
                 raise RuntimeError("busy")
             job = Job(owner, company, doc_id)
             self._jobs[(owner, doc_id)] = job
-        threading.Thread(target=self._run, args=(job, pdf_id, make_service, company_folder_id), daemon=True).start()
+        threading.Thread(target=self._run, args=(job, pdf_id, make_service, company_folder_id, reuse), daemon=True).start()
         return job
 
     # ----------------------------------------------------------------- worker
-    def _run(self, job: Job, pdf_id: str, make_service, company_folder_id) -> None:
+    def _run(self, job: Job, pdf_id: str, make_service, company_folder_id, reuse: bool = False) -> None:
         service = None
         try:
             service = make_service()
             job.workdir = WORK_ROOT / uuid.uuid4().hex
-            pdf = job.workdir / "in" / f"{job.doc_id}.pdf"
+            source = job.workdir / "in" / f"{job.doc_id}.pdf"
             out = job.workdir / "out"
             stop = job.stop_flag.is_set
+            progress = lambda f: setattr(job, "percent", int(f * 8))
 
-            job.label = "Downloading the PDF from Drive"
-            drive_io.download_file(service, pdf_id, pdf, stop, lambda f: setattr(job, "percent", int(f * 8)))
+            json_id = None
+            if reuse:                       # the Docling file from an earlier run, if it is still in Parsed/
+                job.label = "Looking for the earlier Docling file"
+                json_id = drive_io.find_docling_json(service, company_folder_id(service), job.doc_id)
+            if json_id:
+                job.label = "Downloading the earlier Docling file from Drive"
+                source = source.with_suffix(".json")
+                drive_io.download_file(service, json_id, source, stop, progress)
+            else:
+                job.label = "Downloading the PDF from Drive"
+                drive_io.download_file(service, pdf_id, source, stop, progress)
 
-            self._run_pipeline(job, pdf, out)
+            self._run_pipeline(job, source, out)
 
             job.label, job.percent = "Uploading to Drive", 86
             folder = company_folder_id(service)
@@ -127,10 +138,10 @@ class JobManager:
         finally:
             self._cleanup(job, service)
 
-    def _run_pipeline(self, job: Job, pdf: Path, out: Path) -> None:
+    def _run_pipeline(self, job: Job, source: Path, out: Path) -> None:
         kwargs = {"start_new_session": True} if os.name != "nt" else {"creationflags": 0x00000200}  # new process group
         job.proc = subprocess.Popen(
-            self.pipeline_cmd + ["run", str(pdf), "--out", str(out), "--json-progress"],
+            self.pipeline_cmd + ["run", str(source), "--out", str(out), "--json-progress"],
             cwd=str(PIPELINE_DIR), stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, text=True, bufsize=1, **kwargs)
         if job.stop_flag.is_set():              # Stop pressed while the process was being created
             kill_tree(job.proc)

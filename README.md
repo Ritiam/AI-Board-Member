@@ -166,6 +166,10 @@ companies/
 **In the app** (`python ai_board_app/launch.py`)
 - Click a report. *Company-specific formatter not found* -> nothing was set up for it (shows the `init` command). Set up but unfinished -> lists what is missing. Ready -> "Do you want to parse this document?"
 - Yes: a progress bar appears under the report (download -> pipeline -> upload to `Parsed/<Company>/<doc_id>/`).
+- Re-parsing a report whose Docling JSON is already in `Parsed/<Company>/<doc_id>/` offers **Reuse the Docling file**:
+  the job downloads that JSON instead of the PDF, skips Docling and rebuilds the `.md` and `_tables/` from it
+  (seconds instead of minutes; output identical). **Read the PDF again** does the full run (after a Docling update).
+  From the command line the same happens with `pipeline.py run parsed/<doc_id>/<doc_id>.json`.
 - Click the report while it runs: "Stop parsing?" Stop kills the pipeline process, deletes the temp folder and any half-uploaded Drive folder. The previous parsed copy stays untouched until the new one has fully uploaded.
 - First parse asks Google once for the full Drive scope (needed to upload). Add `https://www.googleapis.com/auth/drive` under Google Cloud -> Data Access first.
 

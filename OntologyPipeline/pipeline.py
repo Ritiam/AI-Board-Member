@@ -184,6 +184,15 @@ def run_document(source: Path, out_dir: Path, progress: Optional[Progress] = Non
         elif source.suffix.lower() == ".json":
             say(2, "Using the existing Docling JSON")
             shutil.copy(source, json_path)
+            # keep the .md and _tables/ that sit next to it, or rebuild them from the JSON (no PDF needed)
+            md, tables = source.with_suffix(".md"), source.parent / f"{doc_id}_tables"
+            if md.exists() and tables.is_dir():
+                shutil.copy(md, staging / md.name)
+                shutil.copytree(tables, staging / tables.name)
+            else:
+                say(4, "Rebuilding the Markdown and table files from the JSON")
+                from convert_pdfs import side_files_from_json
+                side_files_from_json(json_path, staging)
         else:
             raise PipelineError(f"{source.name}: expected a .pdf or a Docling .json")
         if not json_path.exists():

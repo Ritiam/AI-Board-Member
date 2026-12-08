@@ -56,14 +56,25 @@
       return;
     }
     const again = row.dataset.state === "parsed";
+    if (row.dataset.hasJson === "1") {         // the Docling file from an earlier run is in Drive: offer to reuse it
+      ask("Parse this document again?",
+        "<b>" + esc(docId) + "</b><br>" + (again ? "It is already parsed; parsing again replaces the existing files in Drive."
+                                                 : "It is partly parsed; parsing again replaces the existing files in Drive.") +
+        "<br><br><b>Reuse the Docling file</b> skips reading the PDF and takes seconds. " +
+        "<b>Read the PDF again</b> takes several minutes; use it after a Docling update or if the reading looks wrong." +
+        list(data.notes || []),
+        [["Cancel"], ["Read the PDF again", "", () => start(row, false)],
+         ["Reuse the Docling file", "primary", () => start(row, true)]]);
+      return;
+    }
     ask("Do you want to parse this document?",
       "<b>" + esc(docId) + "</b>" + (again ? "<br>It is already parsed; parsing again replaces the existing files in Drive." : "") +
       "<br>It can take several minutes." + list(data.notes || []),
-      [["No"], ["Yes, parse", "primary", () => start(row, data.has_write)]]);
+      [["No"], ["Yes, parse", "primary", () => start(row, false)]]);
   }
 
-  async function start(row, hasWrite) {
-    const payload = { company: row.dataset.company, doc_id: row.dataset.doc, pdf_id: row.dataset.pdf };
+  async function start(row, reuse) {
+    const payload = { company: row.dataset.company, doc_id: row.dataset.doc, pdf_id: row.dataset.pdf, reuse: !!reuse };
     const { status, data } = await api("/api/parse/start", payload);
     if (status === 403 && data.error === "need_permission") {
       ask("Permission needed", "To save the parsed files, the app needs permission to add files to your Drive. Google will ask once; you will not be asked again.",

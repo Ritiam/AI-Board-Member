@@ -57,8 +57,14 @@ def convert_pdf(pdf: Path, out_dir: Path) -> Path:
     data["name"] = pdf.stem          # map_report finds the company from this name
     json_path = out_dir / f"{pdf.stem}.json"
     json_path.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
-    (out_dir / f"{pdf.stem}.md").write_text(doc.export_to_markdown(), encoding="utf-8")
-    tables_dir = out_dir / f"{pdf.stem}_tables"
+    write_side_files(doc, pdf.stem, out_dir)
+    return json_path
+
+
+def write_side_files(doc, stem: str, out_dir: Path) -> None:
+    """<stem>.md and <stem>_tables/table_0001.csv ... from a Docling document."""
+    (out_dir / f"{stem}.md").write_text(doc.export_to_markdown(), encoding="utf-8")
+    tables_dir = out_dir / f"{stem}_tables"
     tables_dir.mkdir(exist_ok=True)
     for i, table in enumerate(doc.tables, 1):
         try:
@@ -66,7 +72,14 @@ def convert_pdf(pdf: Path, out_dir: Path) -> Path:
         except TypeError:             # older docling versions take no argument
             df = table.export_to_dataframe()
         df.to_csv(tables_dir / f"table_{i:04d}.csv", index=False)
-    return json_path
+
+
+def side_files_from_json(json_path: Path, out_dir: Path) -> None:
+    """Rebuild the .md and _tables/ of an earlier conversion from its saved Docling JSON (seconds, no PDF needed).
+    Used when a re-parse reuses the Docling file that is already in Drive."""
+    from docling_core.types.doc import DoclingDocument
+    json_path = Path(json_path)
+    write_side_files(DoclingDocument.load_from_json(json_path), json_path.stem, Path(out_dir))
 
 
 if __name__ == "__main__":
