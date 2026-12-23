@@ -1,0 +1,33 @@
+# Q1. One standard element for every company and year in the graph, with the page it comes from.
+# Parameters (edit the VALUES line): the IFRS / US-GAAP element(s) to look up.
+#   python kg/query.py kg/queries/metric_with_source.rq
+# Totals only: 'exact' matches without a dimension member (Apple 'Products' carries the same element as
+# 'Total net sales' plus ProductMember).
+
+PREFIX abm: <https://example.org/ai-board-member/ontology/>
+
+SELECT ?company ?report ?year ?label ?value ?scale ?currency ?concept ?page ?evidence
+WHERE {
+  VALUES ?concept { "ifrs-full:Revenue" "ifrs-full:ProfitLoss" "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax" }
+
+  ?r a abm:AnnualReport ;
+     abm:documentId ?report ;
+     abm:issuedBy/abm:name ?company ;
+     abm:hasMetric ?m .
+  ?m abm:standardConcept ?concept ;
+     abm:conceptMatch "exact" ;
+     abm:segmentName "GROUP" ;
+     abm:basis "reported" ;
+     abm:kind "actual" ;
+     abm:statement "income_statement" ;
+     abm:fiscalYear ?year ;
+     abm:reportedLabel ?label ;
+     abm:value ?value ;
+     abm:scale ?scale ;
+     abm:source ?s .
+  FILTER NOT EXISTS { ?m abm:dimensionMember ?member }
+  OPTIONAL { ?m abm:currency ?currency }
+  ?s abm:pages ?page ;
+     abm:evidenceId ?evidence .
+}
+ORDER BY ?company ?concept DESC(?year) ?report

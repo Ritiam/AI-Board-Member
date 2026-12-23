@@ -24,7 +24,9 @@
       "metric_name": "net_sales__products",
       "reported_label": "Products",
       "standard_concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
-      "concept_match": "close",
+      "concept_match": "exact",
+      "dimension_axis": "srt:ProductOrServiceAxis",
+      "dimension_member": "us-gaap:ProductMember",
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -62,7 +64,9 @@
       "metric_name": "net_sales__products",
       "reported_label": "Products",
       "standard_concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
-      "concept_match": "close",
+      "concept_match": "exact",
+      "dimension_axis": "srt:ProductOrServiceAxis",
+      "dimension_member": "us-gaap:ProductMember",
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -100,7 +104,9 @@
       "metric_name": "net_sales__products",
       "reported_label": "Products",
       "standard_concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
-      "concept_match": "close",
+      "concept_match": "exact",
+      "dimension_axis": "srt:ProductOrServiceAxis",
+      "dimension_member": "us-gaap:ProductMember",
       "fiscal_year": 2023,
       "period": {
         "fiscal_year": 2023,
@@ -138,7 +144,9 @@
       "metric_name": "net_sales__services",
       "reported_label": "Services",
       "standard_concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
-      "concept_match": "close",
+      "concept_match": "exact",
+      "dimension_axis": "srt:ProductOrServiceAxis",
+      "dimension_member": "us-gaap:ServiceMember",
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -176,7 +184,9 @@
       "metric_name": "net_sales__services",
       "reported_label": "Services",
       "standard_concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
-      "concept_match": "close",
+      "concept_match": "exact",
+      "dimension_axis": "srt:ProductOrServiceAxis",
+      "dimension_member": "us-gaap:ServiceMember",
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -214,7 +224,9 @@
       "metric_name": "net_sales__services",
       "reported_label": "Services",
       "standard_concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
-      "concept_match": "close",
+      "concept_match": "exact",
+      "dimension_axis": "srt:ProductOrServiceAxis",
+      "dimension_member": "us-gaap:ServiceMember",
       "fiscal_year": 2023,
       "period": {
         "fiscal_year": 2023,
@@ -253,6 +265,8 @@
       "reported_label": "Total net sales",
       "standard_concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -291,6 +305,8 @@
       "reported_label": "Total net sales",
       "standard_concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -329,6 +345,8 @@
       "reported_label": "Total net sales",
       "standard_concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2023,
       "period": {
         "fiscal_year": 2023,
@@ -366,7 +384,9 @@
       "metric_name": "cost_of_sales__products",
       "reported_label": "Products",
       "standard_concept": "us-gaap:CostOfGoodsAndServicesSold",
-      "concept_match": "close",
+      "concept_match": "exact",
+      "dimension_axis": "srt:ProductOrServiceAxis",
+      "dimension_member": "us-gaap:ProductMember",
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -404,7 +424,9 @@
       "metric_name": "cost_of_sales__products",
       "reported_label": "Products",
       "standard_concept": "us-gaap:CostOfGoodsAndServicesSold",
-      "concept_match": "close",
+      "concept_match": "exact",
+      "dimension_axis": "srt:ProductOrServiceAxis",
+      "dimension_member": "us-gaap:ProductMember",
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -442,7 +464,9 @@
       "metric_name": "cost_of_sales__products",
       "reported_label": "Products",
       "standard_concept": "us-gaap:CostOfGoodsAndServicesSold",
-      "concept_match": "close",
+      "concept_match": "exact",
+      "dimension_axis": "srt:ProductOrServiceAxis",
+      "dimension_member": "us-gaap:ProductMember",
       "fiscal_year": 2023,
       "period": {
         "fiscal_year": 2023,
@@ -480,7 +504,9 @@
       "metric_name": "cost_of_sales__services",
       "reported_label": "Services",
       "standard_concept": "us-gaap:CostOfGoodsAndServicesSold",
-      "concept_match": "close",
+      "concept_match": "exact",
+      "dimension_axis": "srt:ProductOrServiceAxis",
+      "dimension_member": "us-gaap:ServiceMember",
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -518,7 +544,9 @@
       "metric_name": "cost_of_sales__services",
       "reported_label": "Services",
       "standard_concept": "us-gaap:CostOfGoodsAndServicesSold",
-      "concept_match": "close",
+      "concept_match": "exact",
+      "dimension_axis": "srt:ProductOrServiceAxis",
+      "dimension_member": "us-gaap:ServiceMember",
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -556,7 +584,9 @@
       "metric_name": "cost_of_sales__services",
       "reported_label": "Services",
       "standard_concept": "us-gaap:CostOfGoodsAndServicesSold",
-      "concept_match": "close",
+      "concept_match": "exact",
+      "dimension_axis": "srt:ProductOrServiceAxis",
+      "dimension_member": "us-gaap:ServiceMember",
       "fiscal_year": 2023,
       "period": {
         "fiscal_year": 2023,
@@ -595,6 +625,8 @@
       "reported_label": "Total cost of sales",
       "standard_concept": "us-gaap:CostOfGoodsAndServicesSold",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -633,6 +665,8 @@
       "reported_label": "Total cost of sales",
       "standard_concept": "us-gaap:CostOfGoodsAndServicesSold",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -671,6 +705,8 @@
       "reported_label": "Total cost of sales",
       "standard_concept": "us-gaap:CostOfGoodsAndServicesSold",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2023,
       "period": {
         "fiscal_year": 2023,
@@ -709,6 +745,8 @@
       "reported_label": "Gross margin",
       "standard_concept": "us-gaap:GrossProfit",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -747,6 +785,8 @@
       "reported_label": "Gross margin",
       "standard_concept": "us-gaap:GrossProfit",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -785,6 +825,8 @@
       "reported_label": "Gross margin",
       "standard_concept": "us-gaap:GrossProfit",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2023,
       "period": {
         "fiscal_year": 2023,
@@ -823,6 +865,8 @@
       "reported_label": "Research and development",
       "standard_concept": "us-gaap:ResearchAndDevelopmentExpense",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -861,6 +905,8 @@
       "reported_label": "Research and development",
       "standard_concept": "us-gaap:ResearchAndDevelopmentExpense",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -899,6 +945,8 @@
       "reported_label": "Research and development",
       "standard_concept": "us-gaap:ResearchAndDevelopmentExpense",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2023,
       "period": {
         "fiscal_year": 2023,
@@ -937,6 +985,8 @@
       "reported_label": "Selling, general and administrative",
       "standard_concept": "us-gaap:SellingGeneralAndAdministrativeExpense",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -975,6 +1025,8 @@
       "reported_label": "Selling, general and administrative",
       "standard_concept": "us-gaap:SellingGeneralAndAdministrativeExpense",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -1013,6 +1065,8 @@
       "reported_label": "Selling, general and administrative",
       "standard_concept": "us-gaap:SellingGeneralAndAdministrativeExpense",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2023,
       "period": {
         "fiscal_year": 2023,
@@ -1051,6 +1105,8 @@
       "reported_label": "Total operating expenses",
       "standard_concept": "us-gaap:OperatingExpenses",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -1089,6 +1145,8 @@
       "reported_label": "Total operating expenses",
       "standard_concept": "us-gaap:OperatingExpenses",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -1127,6 +1185,8 @@
       "reported_label": "Total operating expenses",
       "standard_concept": "us-gaap:OperatingExpenses",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2023,
       "period": {
         "fiscal_year": 2023,
@@ -1165,6 +1225,8 @@
       "reported_label": "Operating income",
       "standard_concept": "us-gaap:OperatingIncomeLoss",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -1203,6 +1265,8 @@
       "reported_label": "Operating income",
       "standard_concept": "us-gaap:OperatingIncomeLoss",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -1241,6 +1305,8 @@
       "reported_label": "Operating income",
       "standard_concept": "us-gaap:OperatingIncomeLoss",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2023,
       "period": {
         "fiscal_year": 2023,
@@ -1279,6 +1345,8 @@
       "reported_label": "Other income/(expense), net",
       "standard_concept": "us-gaap:NonoperatingIncomeExpense",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -1317,6 +1385,8 @@
       "reported_label": "Other income/(expense), net",
       "standard_concept": "us-gaap:NonoperatingIncomeExpense",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -1355,6 +1425,8 @@
       "reported_label": "Other income/(expense), net",
       "standard_concept": "us-gaap:NonoperatingIncomeExpense",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2023,
       "period": {
         "fiscal_year": 2023,
@@ -1393,6 +1465,8 @@
       "reported_label": "Income before provision for income taxes",
       "standard_concept": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -1431,6 +1505,8 @@
       "reported_label": "Income before provision for income taxes",
       "standard_concept": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -1469,6 +1545,8 @@
       "reported_label": "Income before provision for income taxes",
       "standard_concept": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2023,
       "period": {
         "fiscal_year": 2023,
@@ -1507,6 +1585,8 @@
       "reported_label": "Provision for income taxes",
       "standard_concept": "us-gaap:IncomeTaxExpenseBenefit",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -1545,6 +1625,8 @@
       "reported_label": "Provision for income taxes",
       "standard_concept": "us-gaap:IncomeTaxExpenseBenefit",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -1583,6 +1665,8 @@
       "reported_label": "Provision for income taxes",
       "standard_concept": "us-gaap:IncomeTaxExpenseBenefit",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2023,
       "period": {
         "fiscal_year": 2023,
@@ -1621,6 +1705,8 @@
       "reported_label": "Net income",
       "standard_concept": "us-gaap:NetIncomeLoss",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -1659,6 +1745,8 @@
       "reported_label": "Net income",
       "standard_concept": "us-gaap:NetIncomeLoss",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -1697,6 +1785,8 @@
       "reported_label": "Net income",
       "standard_concept": "us-gaap:NetIncomeLoss",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2023,
       "period": {
         "fiscal_year": 2023,
@@ -1735,6 +1825,8 @@
       "reported_label": "Basic",
       "standard_concept": "us-gaap:EarningsPerShareBasic",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -1773,6 +1865,8 @@
       "reported_label": "Basic",
       "standard_concept": "us-gaap:EarningsPerShareBasic",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -1811,6 +1905,8 @@
       "reported_label": "Basic",
       "standard_concept": "us-gaap:EarningsPerShareBasic",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2023,
       "period": {
         "fiscal_year": 2023,
@@ -1849,6 +1945,8 @@
       "reported_label": "Diluted",
       "standard_concept": "us-gaap:EarningsPerShareDiluted",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -1887,6 +1985,8 @@
       "reported_label": "Diluted",
       "standard_concept": "us-gaap:EarningsPerShareDiluted",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -1925,6 +2025,8 @@
       "reported_label": "Diluted",
       "standard_concept": "us-gaap:EarningsPerShareDiluted",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2023,
       "period": {
         "fiscal_year": 2023,
@@ -1963,6 +2065,8 @@
       "reported_label": "Basic",
       "standard_concept": "us-gaap:WeightedAverageNumberOfSharesOutstandingBasic",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -2001,6 +2105,8 @@
       "reported_label": "Basic",
       "standard_concept": "us-gaap:WeightedAverageNumberOfSharesOutstandingBasic",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -2039,6 +2145,8 @@
       "reported_label": "Basic",
       "standard_concept": "us-gaap:WeightedAverageNumberOfSharesOutstandingBasic",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2023,
       "period": {
         "fiscal_year": 2023,
@@ -2077,6 +2185,8 @@
       "reported_label": "Diluted",
       "standard_concept": "us-gaap:WeightedAverageNumberOfDilutedSharesOutstanding",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -2115,6 +2225,8 @@
       "reported_label": "Diluted",
       "standard_concept": "us-gaap:WeightedAverageNumberOfDilutedSharesOutstanding",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -2153,6 +2265,8 @@
       "reported_label": "Diluted",
       "standard_concept": "us-gaap:WeightedAverageNumberOfDilutedSharesOutstanding",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2023,
       "period": {
         "fiscal_year": 2023,
@@ -2191,6 +2305,8 @@
       "reported_label": "Net income",
       "standard_concept": "us-gaap:NetIncomeLoss",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -2229,6 +2345,8 @@
       "reported_label": "Net income",
       "standard_concept": "us-gaap:NetIncomeLoss",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -2267,6 +2385,8 @@
       "reported_label": "Net income",
       "standard_concept": "us-gaap:NetIncomeLoss",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2023,
       "period": {
         "fiscal_year": 2023,
@@ -2305,6 +2425,8 @@
       "reported_label": "Change in foreign currency translation, net of tax",
       "standard_concept": "us-gaap:OtherComprehensiveIncomeLossForeignCurrencyTransactionAndTranslationAdjustmentNetOfTax",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -2343,6 +2465,8 @@
       "reported_label": "Change in foreign currency translation, net of tax",
       "standard_concept": "us-gaap:OtherComprehensiveIncomeLossForeignCurrencyTransactionAndTranslationAdjustmentNetOfTax",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -2381,6 +2505,8 @@
       "reported_label": "Change in foreign currency translation, net of tax",
       "standard_concept": "us-gaap:OtherComprehensiveIncomeLossForeignCurrencyTransactionAndTranslationAdjustmentNetOfTax",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2023,
       "period": {
         "fiscal_year": 2023,
@@ -2419,6 +2545,8 @@
       "reported_label": "Change in fair value of derivative instruments",
       "standard_concept": "us-gaap:OtherComprehensiveIncomeLossCashFlowHedgeGainLossBeforeReclassificationAfterTax",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -2457,6 +2585,8 @@
       "reported_label": "Change in fair value of derivative instruments",
       "standard_concept": "us-gaap:OtherComprehensiveIncomeLossCashFlowHedgeGainLossBeforeReclassificationAfterTax",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -2495,6 +2625,8 @@
       "reported_label": "Change in fair value of derivative instruments",
       "standard_concept": "us-gaap:OtherComprehensiveIncomeLossCashFlowHedgeGainLossBeforeReclassificationAfterTax",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2023,
       "period": {
         "fiscal_year": 2023,
@@ -2533,6 +2665,8 @@
       "reported_label": "Adjustment for net (gains)/losses realized and included in net income",
       "standard_concept": "us-gaap:OtherComprehensiveIncomeLossCashFlowHedgeGainLossReclassificationAfterTax",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -2571,6 +2705,8 @@
       "reported_label": "Adjustment for net (gains)/losses realized and included in net income",
       "standard_concept": "us-gaap:OtherComprehensiveIncomeLossCashFlowHedgeGainLossReclassificationAfterTax",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -2609,6 +2745,8 @@
       "reported_label": "Adjustment for net (gains)/losses realized and included in net income",
       "standard_concept": "us-gaap:OtherComprehensiveIncomeLossCashFlowHedgeGainLossReclassificationAfterTax",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2023,
       "period": {
         "fiscal_year": 2023,
@@ -2647,6 +2785,8 @@
       "reported_label": "Total change in unrealized gains/losses on derivative instruments",
       "standard_concept": "us-gaap:OtherComprehensiveIncomeLossCashFlowHedgeGainLossAfterReclassificationAndTax",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -2685,6 +2825,8 @@
       "reported_label": "Total change in unrealized gains/losses on derivative instruments",
       "standard_concept": "us-gaap:OtherComprehensiveIncomeLossCashFlowHedgeGainLossAfterReclassificationAndTax",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -2723,6 +2865,8 @@
       "reported_label": "Total change in unrealized gains/losses on derivative instruments",
       "standard_concept": "us-gaap:OtherComprehensiveIncomeLossCashFlowHedgeGainLossAfterReclassificationAndTax",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2023,
       "period": {
         "fiscal_year": 2023,
@@ -2761,6 +2905,8 @@
       "reported_label": "Change in fair value of marketable debt securities",
       "standard_concept": "us-gaap:OtherComprehensiveIncomeUnrealizedHoldingGainLossOnSecuritiesArisingDuringPeriodNetOfTax",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -2799,6 +2945,8 @@
       "reported_label": "Change in fair value of marketable debt securities",
       "standard_concept": "us-gaap:OtherComprehensiveIncomeUnrealizedHoldingGainLossOnSecuritiesArisingDuringPeriodNetOfTax",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -2837,6 +2985,8 @@
       "reported_label": "Change in fair value of marketable debt securities",
       "standard_concept": "us-gaap:OtherComprehensiveIncomeUnrealizedHoldingGainLossOnSecuritiesArisingDuringPeriodNetOfTax",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2023,
       "period": {
         "fiscal_year": 2023,
@@ -2875,6 +3025,8 @@
       "reported_label": "Adjustment for net (gains)/losses realized and included in net income",
       "standard_concept": "us-gaap:OtherComprehensiveIncomeLossReclassificationAdjustmentFromAOCIForSaleOfSecuritiesNetOfTax",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -2913,6 +3065,8 @@
       "reported_label": "Adjustment for net (gains)/losses realized and included in net income",
       "standard_concept": "us-gaap:OtherComprehensiveIncomeLossReclassificationAdjustmentFromAOCIForSaleOfSecuritiesNetOfTax",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -2951,6 +3105,8 @@
       "reported_label": "Adjustment for net (gains)/losses realized and included in net income",
       "standard_concept": "us-gaap:OtherComprehensiveIncomeLossReclassificationAdjustmentFromAOCIForSaleOfSecuritiesNetOfTax",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2023,
       "period": {
         "fiscal_year": 2023,
@@ -2989,6 +3145,8 @@
       "reported_label": "Total change in unrealized gains/losses on marketable debt securities",
       "standard_concept": "us-gaap:OtherComprehensiveIncomeLossAvailableForSaleSecuritiesAdjustmentNetOfTax",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -3027,6 +3185,8 @@
       "reported_label": "Total change in unrealized gains/losses on marketable debt securities",
       "standard_concept": "us-gaap:OtherComprehensiveIncomeLossAvailableForSaleSecuritiesAdjustmentNetOfTax",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -3065,6 +3225,8 @@
       "reported_label": "Total change in unrealized gains/losses on marketable debt securities",
       "standard_concept": "us-gaap:OtherComprehensiveIncomeLossAvailableForSaleSecuritiesAdjustmentNetOfTax",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2023,
       "period": {
         "fiscal_year": 2023,
@@ -3103,6 +3265,8 @@
       "reported_label": "Total other comprehensive income/(loss)",
       "standard_concept": "us-gaap:OtherComprehensiveIncomeLossNetOfTaxPortionAttributableToParent",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -3141,6 +3305,8 @@
       "reported_label": "Total other comprehensive income/(loss)",
       "standard_concept": "us-gaap:OtherComprehensiveIncomeLossNetOfTaxPortionAttributableToParent",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -3179,6 +3345,8 @@
       "reported_label": "Total other comprehensive income/(loss)",
       "standard_concept": "us-gaap:OtherComprehensiveIncomeLossNetOfTaxPortionAttributableToParent",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2023,
       "period": {
         "fiscal_year": 2023,
@@ -3217,6 +3385,8 @@
       "reported_label": "Total comprehensive income",
       "standard_concept": "us-gaap:ComprehensiveIncomeNetOfTax",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -3255,6 +3425,8 @@
       "reported_label": "Total comprehensive income",
       "standard_concept": "us-gaap:ComprehensiveIncomeNetOfTax",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -3293,6 +3465,8 @@
       "reported_label": "Total comprehensive income",
       "standard_concept": "us-gaap:ComprehensiveIncomeNetOfTax",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2023,
       "period": {
         "fiscal_year": 2023,
@@ -3331,6 +3505,8 @@
       "reported_label": "Cash and cash equivalents",
       "standard_concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -3369,6 +3545,8 @@
       "reported_label": "Cash and cash equivalents",
       "standard_concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -3407,6 +3585,8 @@
       "reported_label": "Marketable securities",
       "standard_concept": "us-gaap:MarketableSecuritiesCurrent",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -3445,6 +3625,8 @@
       "reported_label": "Marketable securities",
       "standard_concept": "us-gaap:MarketableSecuritiesCurrent",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -3483,6 +3665,8 @@
       "reported_label": "Accounts receivable, net",
       "standard_concept": "us-gaap:AccountsReceivableNetCurrent",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -3521,6 +3705,8 @@
       "reported_label": "Accounts receivable, net",
       "standard_concept": "us-gaap:AccountsReceivableNetCurrent",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -3559,6 +3745,8 @@
       "reported_label": "Vendor non-trade receivables",
       "standard_concept": "us-gaap:NontradeReceivablesCurrent",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -3597,6 +3785,8 @@
       "reported_label": "Vendor non-trade receivables",
       "standard_concept": "us-gaap:NontradeReceivablesCurrent",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -3635,6 +3825,8 @@
       "reported_label": "Inventories",
       "standard_concept": "us-gaap:InventoryNet",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -3673,6 +3865,8 @@
       "reported_label": "Inventories",
       "standard_concept": "us-gaap:InventoryNet",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -3711,6 +3905,8 @@
       "reported_label": "Other current assets",
       "standard_concept": "us-gaap:OtherAssetsCurrent",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -3749,6 +3945,8 @@
       "reported_label": "Other current assets",
       "standard_concept": "us-gaap:OtherAssetsCurrent",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -3787,6 +3985,8 @@
       "reported_label": "Total current assets",
       "standard_concept": "us-gaap:AssetsCurrent",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -3825,6 +4025,8 @@
       "reported_label": "Total current assets",
       "standard_concept": "us-gaap:AssetsCurrent",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -3863,6 +4065,8 @@
       "reported_label": "Marketable securities",
       "standard_concept": "us-gaap:MarketableSecuritiesNoncurrent",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -3901,6 +4105,8 @@
       "reported_label": "Marketable securities",
       "standard_concept": "us-gaap:MarketableSecuritiesNoncurrent",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -3939,6 +4145,8 @@
       "reported_label": "Property, plant and equipment, net",
       "standard_concept": "us-gaap:PropertyPlantAndEquipmentNet",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -3977,6 +4185,8 @@
       "reported_label": "Property, plant and equipment, net",
       "standard_concept": "us-gaap:PropertyPlantAndEquipmentNet",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -4015,6 +4225,8 @@
       "reported_label": "Other non-current assets",
       "standard_concept": "us-gaap:OtherAssetsNoncurrent",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -4053,6 +4265,8 @@
       "reported_label": "Other non-current assets",
       "standard_concept": "us-gaap:OtherAssetsNoncurrent",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -4091,6 +4305,8 @@
       "reported_label": "Total non-current assets",
       "standard_concept": "us-gaap:AssetsNoncurrent",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -4129,6 +4345,8 @@
       "reported_label": "Total non-current assets",
       "standard_concept": "us-gaap:AssetsNoncurrent",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -4167,6 +4385,8 @@
       "reported_label": "Total assets",
       "standard_concept": "us-gaap:Assets",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -4205,6 +4425,8 @@
       "reported_label": "Total assets",
       "standard_concept": "us-gaap:Assets",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -4243,6 +4465,8 @@
       "reported_label": "Accounts payable",
       "standard_concept": "us-gaap:AccountsPayableCurrent",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -4281,6 +4505,8 @@
       "reported_label": "Accounts payable",
       "standard_concept": "us-gaap:AccountsPayableCurrent",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -4319,6 +4545,8 @@
       "reported_label": "Other current liabilities",
       "standard_concept": "us-gaap:OtherLiabilitiesCurrent",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -4357,6 +4585,8 @@
       "reported_label": "Other current liabilities",
       "standard_concept": "us-gaap:OtherLiabilitiesCurrent",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -4395,6 +4625,8 @@
       "reported_label": "Deferred revenue",
       "standard_concept": "us-gaap:ContractWithCustomerLiabilityCurrent",
       "concept_match": "close",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -4433,6 +4665,8 @@
       "reported_label": "Deferred revenue",
       "standard_concept": "us-gaap:ContractWithCustomerLiabilityCurrent",
       "concept_match": "close",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -4471,6 +4705,8 @@
       "reported_label": "Commercial paper",
       "standard_concept": "us-gaap:CommercialPaper",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -4509,6 +4745,8 @@
       "reported_label": "Commercial paper",
       "standard_concept": "us-gaap:CommercialPaper",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -4547,6 +4785,8 @@
       "reported_label": "Term debt",
       "standard_concept": "us-gaap:LongTermDebtCurrent",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -4585,6 +4825,8 @@
       "reported_label": "Term debt",
       "standard_concept": "us-gaap:LongTermDebtCurrent",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -4623,6 +4865,8 @@
       "reported_label": "Total current liabilities",
       "standard_concept": "us-gaap:LiabilitiesCurrent",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -4661,6 +4905,8 @@
       "reported_label": "Total current liabilities",
       "standard_concept": "us-gaap:LiabilitiesCurrent",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -4699,6 +4945,8 @@
       "reported_label": "Term debt",
       "standard_concept": "us-gaap:LongTermDebtNoncurrent",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -4737,6 +4985,8 @@
       "reported_label": "Term debt",
       "standard_concept": "us-gaap:LongTermDebtNoncurrent",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -4775,6 +5025,8 @@
       "reported_label": "Other non-current liabilities",
       "standard_concept": "us-gaap:OtherLiabilitiesNoncurrent",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -4813,6 +5065,8 @@
       "reported_label": "Other non-current liabilities",
       "standard_concept": "us-gaap:OtherLiabilitiesNoncurrent",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -4851,6 +5105,8 @@
       "reported_label": "Total non-current liabilities",
       "standard_concept": "us-gaap:LiabilitiesNoncurrent",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -4889,6 +5145,8 @@
       "reported_label": "Total non-current liabilities",
       "standard_concept": "us-gaap:LiabilitiesNoncurrent",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -4927,6 +5185,8 @@
       "reported_label": "Total liabilities",
       "standard_concept": "us-gaap:Liabilities",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -4965,6 +5225,8 @@
       "reported_label": "Total liabilities",
       "standard_concept": "us-gaap:Liabilities",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -5003,6 +5265,8 @@
       "reported_label": "Common stock and additional paid-in capital, $0.00001 par value: 50,400,000 shares authorized; 14,773,260 and 15,116,786 shares issued and outstanding, respectively",
       "standard_concept": "us-gaap:CommonStocksIncludingAdditionalPaidInCapital",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -5041,6 +5305,8 @@
       "reported_label": "Common stock and additional paid-in capital, $0.00001 par value: 50,400,000 shares authorized; 14,773,260 and 15,116,786 shares issued and outstanding, respectively",
       "standard_concept": "us-gaap:CommonStocksIncludingAdditionalPaidInCapital",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -5079,6 +5345,8 @@
       "reported_label": "Accumulated deficit",
       "standard_concept": "us-gaap:RetainedEarningsAccumulatedDeficit",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -5117,6 +5385,8 @@
       "reported_label": "Accumulated deficit",
       "standard_concept": "us-gaap:RetainedEarningsAccumulatedDeficit",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -5155,6 +5425,8 @@
       "reported_label": "Accumulated other comprehensive loss",
       "standard_concept": "us-gaap:AccumulatedOtherComprehensiveIncomeLossNetOfTax",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -5193,6 +5465,8 @@
       "reported_label": "Accumulated other comprehensive loss",
       "standard_concept": "us-gaap:AccumulatedOtherComprehensiveIncomeLossNetOfTax",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -5231,6 +5505,8 @@
       "reported_label": "Total shareholders' equity",
       "standard_concept": "us-gaap:StockholdersEquity",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -5269,6 +5545,8 @@
       "reported_label": "Total shareholders' equity",
       "standard_concept": "us-gaap:StockholdersEquity",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -5307,6 +5585,8 @@
       "reported_label": "Total liabilities and shareholders' equity",
       "standard_concept": "us-gaap:LiabilitiesAndStockholdersEquity",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -5345,6 +5625,8 @@
       "reported_label": "Total liabilities and shareholders' equity",
       "standard_concept": "us-gaap:LiabilitiesAndStockholdersEquity",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -5377,12 +5659,134 @@
     },
     {
       "company_name": "Apple",
+      "metric_key": "cash_flows:cash_cash_equivalents_and_restricted_cash_and_cash_equivalents_beginning_balances|2025|GROUP|reported|actual",
+      "statement": "cash_flows",
+      "metric_name": "cash_cash_equivalents_and_restricted_cash_and_cash_equivalents_beginning_balances",
+      "reported_label": "Cash, cash equivalents, and restricted cash and cash equivalents, beginning balances",
+      "standard_concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
+      "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
+      "fiscal_year": 2025,
+      "period": {
+        "fiscal_year": 2025,
+        "start_date": null,
+        "end_date": "2024-09-28",
+        "is_point_in_time": true
+      },
+      "segment_name": "GROUP",
+      "segment": null,
+      "value": 29943.0,
+      "unit": "currency",
+      "currency": "USD",
+      "scale": 1000000,
+      "unit_text": null,
+      "basis": "reported",
+      "kind": "actual",
+      "inflation_adjusted": false,
+      "source": {
+        "document_id": "NASDAQ_AAPL_2025",
+        "pages": [
+          36
+        ],
+        "section_path": [
+          "Item 8. Financial Statements and Supplementary Data",
+          "CONSOLIDATED STATEMENTS OF CASH FLOWS"
+        ],
+        "docling_ref": "#/tables/15",
+        "quote": "Cash, cash equivalents, and restricted cash and cash equivalents, beginning balances: $ 29,943"
+      }
+    },
+    {
+      "company_name": "Apple",
+      "metric_key": "cash_flows:cash_cash_equivalents_and_restricted_cash_and_cash_equivalents_beginning_balances|2024|GROUP|reported|actual",
+      "statement": "cash_flows",
+      "metric_name": "cash_cash_equivalents_and_restricted_cash_and_cash_equivalents_beginning_balances",
+      "reported_label": "Cash, cash equivalents, and restricted cash and cash equivalents, beginning balances",
+      "standard_concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
+      "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
+      "fiscal_year": 2024,
+      "period": {
+        "fiscal_year": 2024,
+        "start_date": null,
+        "end_date": "2023-09-30",
+        "is_point_in_time": true
+      },
+      "segment_name": "GROUP",
+      "segment": null,
+      "value": 30737.0,
+      "unit": "currency",
+      "currency": "USD",
+      "scale": 1000000,
+      "unit_text": null,
+      "basis": "reported",
+      "kind": "actual",
+      "inflation_adjusted": false,
+      "source": {
+        "document_id": "NASDAQ_AAPL_2025",
+        "pages": [
+          36
+        ],
+        "section_path": [
+          "Item 8. Financial Statements and Supplementary Data",
+          "CONSOLIDATED STATEMENTS OF CASH FLOWS"
+        ],
+        "docling_ref": "#/tables/15",
+        "quote": "Cash, cash equivalents, and restricted cash and cash equivalents, beginning balances: $ 30,737"
+      }
+    },
+    {
+      "company_name": "Apple",
+      "metric_key": "cash_flows:cash_cash_equivalents_and_restricted_cash_and_cash_equivalents_beginning_balances|2023|GROUP|reported|actual",
+      "statement": "cash_flows",
+      "metric_name": "cash_cash_equivalents_and_restricted_cash_and_cash_equivalents_beginning_balances",
+      "reported_label": "Cash, cash equivalents, and restricted cash and cash equivalents, beginning balances",
+      "standard_concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
+      "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
+      "fiscal_year": 2023,
+      "period": {
+        "fiscal_year": 2023,
+        "start_date": null,
+        "end_date": "2022-09-24",
+        "is_point_in_time": true
+      },
+      "segment_name": "GROUP",
+      "segment": null,
+      "value": 24977.0,
+      "unit": "currency",
+      "currency": "USD",
+      "scale": 1000000,
+      "unit_text": null,
+      "basis": "reported",
+      "kind": "actual",
+      "inflation_adjusted": false,
+      "source": {
+        "document_id": "NASDAQ_AAPL_2025",
+        "pages": [
+          36
+        ],
+        "section_path": [
+          "Item 8. Financial Statements and Supplementary Data",
+          "CONSOLIDATED STATEMENTS OF CASH FLOWS"
+        ],
+        "docling_ref": "#/tables/15",
+        "quote": "Cash, cash equivalents, and restricted cash and cash equivalents, beginning balances: $ 24,977"
+      }
+    },
+    {
+      "company_name": "Apple",
       "metric_key": "cash_flows:operating_activities__net_income|2025|GROUP|reported|actual",
       "statement": "cash_flows",
       "metric_name": "operating_activities__net_income",
       "reported_label": "Net income",
       "standard_concept": "us-gaap:NetIncomeLoss",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -5421,6 +5825,8 @@
       "reported_label": "Net income",
       "standard_concept": "us-gaap:NetIncomeLoss",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -5459,6 +5865,8 @@
       "reported_label": "Net income",
       "standard_concept": "us-gaap:NetIncomeLoss",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2023,
       "period": {
         "fiscal_year": 2023,
@@ -5497,6 +5905,8 @@
       "reported_label": "Depreciation and amortization",
       "standard_concept": "us-gaap:DepreciationDepletionAndAmortization",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -5535,6 +5945,8 @@
       "reported_label": "Depreciation and amortization",
       "standard_concept": "us-gaap:DepreciationDepletionAndAmortization",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -5573,6 +5985,8 @@
       "reported_label": "Depreciation and amortization",
       "standard_concept": "us-gaap:DepreciationDepletionAndAmortization",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2023,
       "period": {
         "fiscal_year": 2023,
@@ -5611,6 +6025,8 @@
       "reported_label": "Share-based compensation expense",
       "standard_concept": "us-gaap:ShareBasedCompensation",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -5649,6 +6065,8 @@
       "reported_label": "Share-based compensation expense",
       "standard_concept": "us-gaap:ShareBasedCompensation",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -5687,6 +6105,8 @@
       "reported_label": "Share-based compensation expense",
       "standard_concept": "us-gaap:ShareBasedCompensation",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2023,
       "period": {
         "fiscal_year": 2023,
@@ -5725,6 +6145,8 @@
       "reported_label": "Other",
       "standard_concept": "us-gaap:OtherNoncashIncomeExpense",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -5763,6 +6185,8 @@
       "reported_label": "Other",
       "standard_concept": "us-gaap:OtherNoncashIncomeExpense",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -5801,6 +6225,8 @@
       "reported_label": "Other",
       "standard_concept": "us-gaap:OtherNoncashIncomeExpense",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2023,
       "period": {
         "fiscal_year": 2023,
@@ -5839,6 +6265,8 @@
       "reported_label": "Accounts receivable, net",
       "standard_concept": "us-gaap:IncreaseDecreaseInAccountsReceivable",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -5877,6 +6305,8 @@
       "reported_label": "Accounts receivable, net",
       "standard_concept": "us-gaap:IncreaseDecreaseInAccountsReceivable",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -5915,6 +6345,8 @@
       "reported_label": "Accounts receivable, net",
       "standard_concept": "us-gaap:IncreaseDecreaseInAccountsReceivable",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2023,
       "period": {
         "fiscal_year": 2023,
@@ -5953,6 +6385,8 @@
       "reported_label": "Vendor non-trade receivables",
       "standard_concept": "us-gaap:IncreaseDecreaseInOtherReceivables",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -5991,6 +6425,8 @@
       "reported_label": "Vendor non-trade receivables",
       "standard_concept": "us-gaap:IncreaseDecreaseInOtherReceivables",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -6029,6 +6465,8 @@
       "reported_label": "Vendor non-trade receivables",
       "standard_concept": "us-gaap:IncreaseDecreaseInOtherReceivables",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2023,
       "period": {
         "fiscal_year": 2023,
@@ -6067,6 +6505,8 @@
       "reported_label": "Inventories",
       "standard_concept": "us-gaap:IncreaseDecreaseInInventories",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -6105,6 +6545,8 @@
       "reported_label": "Inventories",
       "standard_concept": "us-gaap:IncreaseDecreaseInInventories",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -6143,6 +6585,8 @@
       "reported_label": "Inventories",
       "standard_concept": "us-gaap:IncreaseDecreaseInInventories",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2023,
       "period": {
         "fiscal_year": 2023,
@@ -6181,6 +6625,8 @@
       "reported_label": "Other current and non-current assets",
       "standard_concept": "us-gaap:IncreaseDecreaseInOtherOperatingAssets",
       "concept_match": "close",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -6219,6 +6665,8 @@
       "reported_label": "Other current and non-current assets",
       "standard_concept": "us-gaap:IncreaseDecreaseInOtherOperatingAssets",
       "concept_match": "close",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -6257,6 +6705,8 @@
       "reported_label": "Other current and non-current assets",
       "standard_concept": "us-gaap:IncreaseDecreaseInOtherOperatingAssets",
       "concept_match": "close",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2023,
       "period": {
         "fiscal_year": 2023,
@@ -6295,6 +6745,8 @@
       "reported_label": "Accounts payable",
       "standard_concept": "us-gaap:IncreaseDecreaseInAccountsPayable",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -6333,6 +6785,8 @@
       "reported_label": "Accounts payable",
       "standard_concept": "us-gaap:IncreaseDecreaseInAccountsPayable",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -6371,6 +6825,8 @@
       "reported_label": "Accounts payable",
       "standard_concept": "us-gaap:IncreaseDecreaseInAccountsPayable",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2023,
       "period": {
         "fiscal_year": 2023,
@@ -6409,6 +6865,8 @@
       "reported_label": "Other current and non-current liabilities",
       "standard_concept": "us-gaap:IncreaseDecreaseInOtherOperatingLiabilities",
       "concept_match": "close",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -6447,6 +6905,8 @@
       "reported_label": "Other current and non-current liabilities",
       "standard_concept": "us-gaap:IncreaseDecreaseInOtherOperatingLiabilities",
       "concept_match": "close",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -6485,6 +6945,8 @@
       "reported_label": "Other current and non-current liabilities",
       "standard_concept": "us-gaap:IncreaseDecreaseInOtherOperatingLiabilities",
       "concept_match": "close",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2023,
       "period": {
         "fiscal_year": 2023,
@@ -6523,6 +6985,8 @@
       "reported_label": "Cash generated by operating activities",
       "standard_concept": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -6561,6 +7025,8 @@
       "reported_label": "Cash generated by operating activities",
       "standard_concept": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -6599,6 +7065,8 @@
       "reported_label": "Cash generated by operating activities",
       "standard_concept": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2023,
       "period": {
         "fiscal_year": 2023,
@@ -6637,6 +7105,8 @@
       "reported_label": "Purchases of marketable securities",
       "standard_concept": "us-gaap:PaymentsToAcquireAvailableForSaleSecuritiesDebt",
       "concept_match": "close",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -6675,6 +7145,8 @@
       "reported_label": "Purchases of marketable securities",
       "standard_concept": "us-gaap:PaymentsToAcquireAvailableForSaleSecuritiesDebt",
       "concept_match": "close",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -6713,6 +7185,8 @@
       "reported_label": "Purchases of marketable securities",
       "standard_concept": "us-gaap:PaymentsToAcquireAvailableForSaleSecuritiesDebt",
       "concept_match": "close",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2023,
       "period": {
         "fiscal_year": 2023,
@@ -6751,6 +7225,8 @@
       "reported_label": "Proceeds from maturities of marketable securities",
       "standard_concept": "us-gaap:ProceedsFromMaturitiesPrepaymentsAndCallsOfAvailableForSaleSecurities",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -6789,6 +7265,8 @@
       "reported_label": "Proceeds from maturities of marketable securities",
       "standard_concept": "us-gaap:ProceedsFromMaturitiesPrepaymentsAndCallsOfAvailableForSaleSecurities",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -6827,6 +7305,8 @@
       "reported_label": "Proceeds from maturities of marketable securities",
       "standard_concept": "us-gaap:ProceedsFromMaturitiesPrepaymentsAndCallsOfAvailableForSaleSecurities",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2023,
       "period": {
         "fiscal_year": 2023,
@@ -6865,6 +7345,8 @@
       "reported_label": "Proceeds from sales of marketable securities",
       "standard_concept": "us-gaap:ProceedsFromSaleOfAvailableForSaleSecuritiesDebt",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -6903,6 +7385,8 @@
       "reported_label": "Proceeds from sales of marketable securities",
       "standard_concept": "us-gaap:ProceedsFromSaleOfAvailableForSaleSecuritiesDebt",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -6941,6 +7425,8 @@
       "reported_label": "Proceeds from sales of marketable securities",
       "standard_concept": "us-gaap:ProceedsFromSaleOfAvailableForSaleSecuritiesDebt",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2023,
       "period": {
         "fiscal_year": 2023,
@@ -6979,6 +7465,8 @@
       "reported_label": "Payments for acquisition of property, plant and equipment",
       "standard_concept": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -7017,6 +7505,8 @@
       "reported_label": "Payments for acquisition of property, plant and equipment",
       "standard_concept": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -7055,6 +7545,8 @@
       "reported_label": "Payments for acquisition of property, plant and equipment",
       "standard_concept": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2023,
       "period": {
         "fiscal_year": 2023,
@@ -7093,6 +7585,8 @@
       "reported_label": "Other",
       "standard_concept": "us-gaap:PaymentsForProceedsFromOtherInvestingActivities",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -7131,6 +7625,8 @@
       "reported_label": "Other",
       "standard_concept": "us-gaap:PaymentsForProceedsFromOtherInvestingActivities",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -7169,6 +7665,8 @@
       "reported_label": "Other",
       "standard_concept": "us-gaap:PaymentsForProceedsFromOtherInvestingActivities",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2023,
       "period": {
         "fiscal_year": 2023,
@@ -7207,6 +7705,8 @@
       "reported_label": "Cash generated by investing activities",
       "standard_concept": "us-gaap:NetCashProvidedByUsedInInvestingActivities",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -7245,6 +7745,8 @@
       "reported_label": "Cash generated by investing activities",
       "standard_concept": "us-gaap:NetCashProvidedByUsedInInvestingActivities",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -7283,6 +7785,8 @@
       "reported_label": "Cash generated by investing activities",
       "standard_concept": "us-gaap:NetCashProvidedByUsedInInvestingActivities",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2023,
       "period": {
         "fiscal_year": 2023,
@@ -7321,6 +7825,8 @@
       "reported_label": "Payments for taxes related to net share settlement of equity awards",
       "standard_concept": "us-gaap:PaymentsRelatedToTaxWithholdingForShareBasedCompensation",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -7359,6 +7865,8 @@
       "reported_label": "Payments for taxes related to net share settlement of equity awards",
       "standard_concept": "us-gaap:PaymentsRelatedToTaxWithholdingForShareBasedCompensation",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -7397,6 +7905,8 @@
       "reported_label": "Payments for taxes related to net share settlement of equity awards",
       "standard_concept": "us-gaap:PaymentsRelatedToTaxWithholdingForShareBasedCompensation",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2023,
       "period": {
         "fiscal_year": 2023,
@@ -7435,6 +7945,8 @@
       "reported_label": "Payments for dividends and dividend equivalents",
       "standard_concept": "us-gaap:PaymentsOfDividends",
       "concept_match": "close",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -7473,6 +7985,8 @@
       "reported_label": "Payments for dividends and dividend equivalents",
       "standard_concept": "us-gaap:PaymentsOfDividends",
       "concept_match": "close",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -7511,6 +8025,8 @@
       "reported_label": "Payments for dividends and dividend equivalents",
       "standard_concept": "us-gaap:PaymentsOfDividends",
       "concept_match": "close",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2023,
       "period": {
         "fiscal_year": 2023,
@@ -7549,6 +8065,8 @@
       "reported_label": "Repurchases of common stock",
       "standard_concept": "us-gaap:PaymentsForRepurchaseOfCommonStock",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -7587,6 +8105,8 @@
       "reported_label": "Repurchases of common stock",
       "standard_concept": "us-gaap:PaymentsForRepurchaseOfCommonStock",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -7625,6 +8145,8 @@
       "reported_label": "Repurchases of common stock",
       "standard_concept": "us-gaap:PaymentsForRepurchaseOfCommonStock",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2023,
       "period": {
         "fiscal_year": 2023,
@@ -7663,6 +8185,8 @@
       "reported_label": "Proceeds from issuance of term debt, net",
       "standard_concept": "us-gaap:ProceedsFromIssuanceOfLongTermDebt",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -7701,6 +8225,8 @@
       "reported_label": "Proceeds from issuance of term debt, net",
       "standard_concept": "us-gaap:ProceedsFromIssuanceOfLongTermDebt",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2023,
       "period": {
         "fiscal_year": 2023,
@@ -7739,6 +8265,8 @@
       "reported_label": "Repayments of term debt",
       "standard_concept": "us-gaap:RepaymentsOfLongTermDebt",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -7777,6 +8305,8 @@
       "reported_label": "Repayments of term debt",
       "standard_concept": "us-gaap:RepaymentsOfLongTermDebt",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -7815,6 +8345,8 @@
       "reported_label": "Repayments of term debt",
       "standard_concept": "us-gaap:RepaymentsOfLongTermDebt",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2023,
       "period": {
         "fiscal_year": 2023,
@@ -7853,6 +8385,8 @@
       "reported_label": "Proceeds from/(Repayments of) commercial paper, net",
       "standard_concept": "us-gaap:ProceedsFromRepaymentsOfCommercialPaper",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -7891,6 +8425,8 @@
       "reported_label": "Proceeds from/(Repayments of) commercial paper, net",
       "standard_concept": "us-gaap:ProceedsFromRepaymentsOfCommercialPaper",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -7929,6 +8465,8 @@
       "reported_label": "Proceeds from/(Repayments of) commercial paper, net",
       "standard_concept": "us-gaap:ProceedsFromRepaymentsOfCommercialPaper",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2023,
       "period": {
         "fiscal_year": 2023,
@@ -7967,6 +8505,8 @@
       "reported_label": "Other",
       "standard_concept": "us-gaap:ProceedsFromPaymentsForOtherFinancingActivities",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -8005,6 +8545,8 @@
       "reported_label": "Other",
       "standard_concept": "us-gaap:ProceedsFromPaymentsForOtherFinancingActivities",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -8043,6 +8585,8 @@
       "reported_label": "Other",
       "standard_concept": "us-gaap:ProceedsFromPaymentsForOtherFinancingActivities",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2023,
       "period": {
         "fiscal_year": 2023,
@@ -8081,6 +8625,8 @@
       "reported_label": "Cash used in financing activities",
       "standard_concept": "us-gaap:NetCashProvidedByUsedInFinancingActivities",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -8119,6 +8665,8 @@
       "reported_label": "Cash used in financing activities",
       "standard_concept": "us-gaap:NetCashProvidedByUsedInFinancingActivities",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -8157,6 +8705,8 @@
       "reported_label": "Cash used in financing activities",
       "standard_concept": "us-gaap:NetCashProvidedByUsedInFinancingActivities",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2023,
       "period": {
         "fiscal_year": 2023,
@@ -8189,12 +8739,14 @@
     },
     {
       "company_name": "Apple",
-      "metric_key": "cash_flows:financing_activities__increase_in_cash_cash_equivalents_and_restricted_cash_and_cash_equivalents|2025|GROUP|reported|actual",
+      "metric_key": "cash_flows:increase_in_cash_cash_equivalents_and_restricted_cash_and_cash_equivalents|2025|GROUP|reported|actual",
       "statement": "cash_flows",
-      "metric_name": "financing_activities__increase_in_cash_cash_equivalents_and_restricted_cash_and_cash_equivalents",
+      "metric_name": "increase_in_cash_cash_equivalents_and_restricted_cash_and_cash_equivalents",
       "reported_label": "Increase/(Decrease) in cash, cash equivalents, and restricted cash and cash equivalents",
       "standard_concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -8227,12 +8779,14 @@
     },
     {
       "company_name": "Apple",
-      "metric_key": "cash_flows:financing_activities__increase_in_cash_cash_equivalents_and_restricted_cash_and_cash_equivalents|2024|GROUP|reported|actual",
+      "metric_key": "cash_flows:increase_in_cash_cash_equivalents_and_restricted_cash_and_cash_equivalents|2024|GROUP|reported|actual",
       "statement": "cash_flows",
-      "metric_name": "financing_activities__increase_in_cash_cash_equivalents_and_restricted_cash_and_cash_equivalents",
+      "metric_name": "increase_in_cash_cash_equivalents_and_restricted_cash_and_cash_equivalents",
       "reported_label": "Increase/(Decrease) in cash, cash equivalents, and restricted cash and cash equivalents",
       "standard_concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -8265,12 +8819,14 @@
     },
     {
       "company_name": "Apple",
-      "metric_key": "cash_flows:financing_activities__increase_in_cash_cash_equivalents_and_restricted_cash_and_cash_equivalents|2023|GROUP|reported|actual",
+      "metric_key": "cash_flows:increase_in_cash_cash_equivalents_and_restricted_cash_and_cash_equivalents|2023|GROUP|reported|actual",
       "statement": "cash_flows",
-      "metric_name": "financing_activities__increase_in_cash_cash_equivalents_and_restricted_cash_and_cash_equivalents",
+      "metric_name": "increase_in_cash_cash_equivalents_and_restricted_cash_and_cash_equivalents",
       "reported_label": "Increase/(Decrease) in cash, cash equivalents, and restricted cash and cash equivalents",
       "standard_concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2023,
       "period": {
         "fiscal_year": 2023,
@@ -8303,18 +8859,20 @@
     },
     {
       "company_name": "Apple",
-      "metric_key": "cash_flows:financing_activities__cash_cash_equivalents_and_restricted_cash_and_cash_equivalents_ending_balances|2025|GROUP|reported|actual",
+      "metric_key": "cash_flows:cash_cash_equivalents_and_restricted_cash_and_cash_equivalents_ending_balances|2025|GROUP|reported|actual",
       "statement": "cash_flows",
-      "metric_name": "financing_activities__cash_cash_equivalents_and_restricted_cash_and_cash_equivalents_ending_balances",
+      "metric_name": "cash_cash_equivalents_and_restricted_cash_and_cash_equivalents_ending_balances",
       "reported_label": "Cash, cash equivalents, and restricted cash and cash equivalents, ending balances",
       "standard_concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
         "start_date": null,
         "end_date": "2025-09-27",
-        "is_point_in_time": false
+        "is_point_in_time": true
       },
       "segment_name": "GROUP",
       "segment": null,
@@ -8341,18 +8899,20 @@
     },
     {
       "company_name": "Apple",
-      "metric_key": "cash_flows:financing_activities__cash_cash_equivalents_and_restricted_cash_and_cash_equivalents_ending_balances|2024|GROUP|reported|actual",
+      "metric_key": "cash_flows:cash_cash_equivalents_and_restricted_cash_and_cash_equivalents_ending_balances|2024|GROUP|reported|actual",
       "statement": "cash_flows",
-      "metric_name": "financing_activities__cash_cash_equivalents_and_restricted_cash_and_cash_equivalents_ending_balances",
+      "metric_name": "cash_cash_equivalents_and_restricted_cash_and_cash_equivalents_ending_balances",
       "reported_label": "Cash, cash equivalents, and restricted cash and cash equivalents, ending balances",
       "standard_concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
         "start_date": null,
         "end_date": "2024-09-28",
-        "is_point_in_time": false
+        "is_point_in_time": true
       },
       "segment_name": "GROUP",
       "segment": null,
@@ -8379,18 +8939,20 @@
     },
     {
       "company_name": "Apple",
-      "metric_key": "cash_flows:financing_activities__cash_cash_equivalents_and_restricted_cash_and_cash_equivalents_ending_balances|2023|GROUP|reported|actual",
+      "metric_key": "cash_flows:cash_cash_equivalents_and_restricted_cash_and_cash_equivalents_ending_balances|2023|GROUP|reported|actual",
       "statement": "cash_flows",
-      "metric_name": "financing_activities__cash_cash_equivalents_and_restricted_cash_and_cash_equivalents_ending_balances",
+      "metric_name": "cash_cash_equivalents_and_restricted_cash_and_cash_equivalents_ending_balances",
       "reported_label": "Cash, cash equivalents, and restricted cash and cash equivalents, ending balances",
       "standard_concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2023,
       "period": {
         "fiscal_year": 2023,
         "start_date": null,
         "end_date": "2023-09-30",
-        "is_point_in_time": false
+        "is_point_in_time": true
       },
       "segment_name": "GROUP",
       "segment": null,
@@ -8423,6 +8985,8 @@
       "reported_label": "Cash paid for income taxes, net",
       "standard_concept": "us-gaap:IncomeTaxesPaidNet",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -8461,6 +9025,8 @@
       "reported_label": "Cash paid for income taxes, net",
       "standard_concept": "us-gaap:IncomeTaxesPaidNet",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -8499,6 +9065,8 @@
       "reported_label": "Cash paid for income taxes, net",
       "standard_concept": "us-gaap:IncomeTaxesPaidNet",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2023,
       "period": {
         "fiscal_year": 2023,

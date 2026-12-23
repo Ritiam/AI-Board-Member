@@ -6,3 +6,8 @@ uvicorn
 itsdangerous
 google-api-python-client
 google-auth-oauthlib
+# knowledge graph (v0.7) and tests
+rdflib
+pyshacl
+duckdb
+pytest

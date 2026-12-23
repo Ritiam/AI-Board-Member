@@ -56,6 +56,8 @@
       "reported_label": "Orders",
       "standard_concept": null,
       "concept_match": "none",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -100,6 +102,8 @@
       "reported_label": "Orders",
       "standard_concept": null,
       "concept_match": "none",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -144,6 +148,8 @@
       "reported_label": "Orders",
       "standard_concept": null,
       "concept_match": null,
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -188,6 +194,8 @@
       "reported_label": "Orders",
       "standard_concept": null,
       "concept_match": null,
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -232,6 +240,8 @@
       "reported_label": "Revenue",
       "standard_concept": "ifrs-full:Revenue",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -276,6 +286,8 @@
       "reported_label": "Revenue",
       "standard_concept": "ifrs-full:Revenue",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -320,6 +332,8 @@
       "reported_label": "Revenue",
       "standard_concept": null,
       "concept_match": null,
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -364,6 +378,8 @@
       "reported_label": "Revenue",
       "standard_concept": null,
       "concept_match": null,
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -408,6 +424,8 @@
       "reported_label": "therein: software business",
       "standard_concept": null,
       "concept_match": "none",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -452,6 +470,8 @@
       "reported_label": "therein: software business",
       "standard_concept": null,
       "concept_match": "none",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -496,6 +516,8 @@
       "reported_label": "therein: software business",
       "standard_concept": null,
       "concept_match": null,
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -540,6 +562,8 @@
       "reported_label": "therein: software business",
       "standard_concept": null,
       "concept_match": null,
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -584,6 +608,8 @@
       "reported_label": "Profit",
       "standard_concept": null,
       "concept_match": "none",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -628,6 +654,8 @@
       "reported_label": "Profit",
       "standard_concept": null,
       "concept_match": "none",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -672,6 +700,8 @@
       "reported_label": "Profit",
       "standard_concept": null,
       "concept_match": null,
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -716,6 +746,8 @@
       "reported_label": "therein: severance",
       "standard_concept": null,
       "concept_match": "none",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -760,6 +792,8 @@
       "reported_label": "therein: severance",
       "standard_concept": null,
       "concept_match": "none",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -804,6 +838,8 @@
       "reported_label": "Profit margin",
       "standard_concept": null,
       "concept_match": "none",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -848,6 +884,8 @@
       "reported_label": "Profit margin",
       "standard_concept": null,
       "concept_match": "none",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -892,6 +930,8 @@
       "reported_label": "Orders",
       "standard_concept": null,
       "concept_match": "none",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -936,6 +976,8 @@
       "reported_label": "Orders",
       "standard_concept": null,
       "concept_match": "none",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -980,6 +1022,8 @@
       "reported_label": "Orders",
       "standard_concept": null,
       "concept_match": null,
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -1024,6 +1068,8 @@
       "reported_label": "Orders",
       "standard_concept": null,
       "concept_match": null,
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -1068,6 +1114,8 @@
       "reported_label": "Revenue",
       "standard_concept": "ifrs-full:Revenue",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -1112,6 +1160,8 @@
       "reported_label": "Revenue",
       "standard_concept": "ifrs-full:Revenue",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -1156,6 +1206,8 @@
       "reported_label": "Revenue",
       "standard_concept": null,
       "concept_match": null,
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -1200,6 +1252,8 @@
       "reported_label": "Revenue",
       "standard_concept": null,
       "concept_match": null,
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -1244,6 +1298,8 @@
       "reported_label": "therein: service business",
       "standard_concept": null,
       "concept_match": "none",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -1288,6 +1344,8 @@
       "reported_label": "therein: service business",
       "standard_concept": null,
       "concept_match": "none",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -1332,6 +1390,8 @@
       "reported_label": "therein: service business",
       "standard_concept": null,
       "concept_match": null,
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -1376,6 +1436,8 @@
       "reported_label": "therein: service business",
       "standard_concept": null,
       "concept_match": null,
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -1420,6 +1482,8 @@
       "reported_label": "Profit",
       "standard_concept": null,
       "concept_match": "none",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -1464,6 +1528,8 @@
       "reported_label": "Profit",
       "standard_concept": null,
       "concept_match": "none",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -1508,6 +1574,8 @@
       "reported_label": "Profit",
       "standard_concept": null,
       "concept_match": null,
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -1552,6 +1620,8 @@
       "reported_label": "therein: severance",
       "standard_concept": null,
       "concept_match": "none",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -1596,6 +1666,8 @@
       "reported_label": "therein: severance",
       "standard_concept": null,
       "concept_match": "none",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -1640,6 +1712,8 @@
       "reported_label": "Profit margin",
       "standard_concept": null,
       "concept_match": "none",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -1684,6 +1758,8 @@
       "reported_label": "Profit margin",
       "standard_concept": null,
       "concept_match": "none",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -1728,6 +1804,8 @@
       "reported_label": "Orders",
       "standard_concept": null,
       "concept_match": "none",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -1772,6 +1850,8 @@
       "reported_label": "Orders",
       "standard_concept": null,
       "concept_match": "none",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -1816,6 +1896,8 @@
       "reported_label": "Orders",
       "standard_concept": null,
       "concept_match": null,
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -1860,6 +1942,8 @@
       "reported_label": "Orders",
       "standard_concept": null,
       "concept_match": null,
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -1904,6 +1988,8 @@
       "reported_label": "Revenue",
       "standard_concept": "ifrs-full:Revenue",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -1948,6 +2034,8 @@
       "reported_label": "Revenue",
       "standard_concept": "ifrs-full:Revenue",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -1992,6 +2080,8 @@
       "reported_label": "Revenue",
       "standard_concept": null,
       "concept_match": null,
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -2036,6 +2126,8 @@
       "reported_label": "Revenue",
       "standard_concept": null,
       "concept_match": null,
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -2080,6 +2172,8 @@
       "reported_label": "therein: service business",
       "standard_concept": null,
       "concept_match": "none",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -2124,6 +2218,8 @@
       "reported_label": "therein: service business",
       "standard_concept": null,
       "concept_match": "none",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -2168,6 +2264,8 @@
       "reported_label": "therein: service business",
       "standard_concept": null,
       "concept_match": null,
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -2212,6 +2310,8 @@
       "reported_label": "therein: service business",
       "standard_concept": null,
       "concept_match": null,
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -2256,6 +2356,8 @@
       "reported_label": "Profit",
       "standard_concept": null,
       "concept_match": "none",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -2300,6 +2402,8 @@
       "reported_label": "Profit",
       "standard_concept": null,
       "concept_match": "none",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -2344,6 +2448,8 @@
       "reported_label": "Profit",
       "standard_concept": null,
       "concept_match": null,
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -2388,6 +2494,8 @@
       "reported_label": "therein: severance",
       "standard_concept": null,
       "concept_match": "none",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -2432,6 +2540,8 @@
       "reported_label": "therein: severance",
       "standard_concept": null,
       "concept_match": "none",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -2476,6 +2586,8 @@
       "reported_label": "Profit margin",
       "standard_concept": null,
       "concept_match": "none",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -2520,6 +2632,8 @@
       "reported_label": "Profit margin",
       "standard_concept": null,
       "concept_match": "none",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -2564,6 +2678,8 @@
       "reported_label": "Orders",
       "standard_concept": null,
       "concept_match": "none",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -2608,6 +2724,8 @@
       "reported_label": "Orders",
       "standard_concept": null,
       "concept_match": "none",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -2652,6 +2770,8 @@
       "reported_label": "Orders",
       "standard_concept": null,
       "concept_match": null,
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -2696,6 +2816,8 @@
       "reported_label": "Orders",
       "standard_concept": null,
       "concept_match": null,
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -2740,6 +2862,8 @@
       "reported_label": "Revenue",
       "standard_concept": "ifrs-full:Revenue",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -2784,6 +2908,8 @@
       "reported_label": "Revenue",
       "standard_concept": "ifrs-full:Revenue",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -2828,6 +2954,8 @@
       "reported_label": "Revenue",
       "standard_concept": null,
       "concept_match": null,
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -2872,6 +3000,8 @@
       "reported_label": "Revenue",
       "standard_concept": null,
       "concept_match": null,
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -2916,6 +3046,8 @@
       "reported_label": "Profit",
       "standard_concept": null,
       "concept_match": "none",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -2960,6 +3092,8 @@
       "reported_label": "Profit",
       "standard_concept": null,
       "concept_match": "none",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -3004,6 +3138,8 @@
       "reported_label": "Profit",
       "standard_concept": null,
       "concept_match": null,
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -3048,6 +3184,8 @@
       "reported_label": "therein: severance",
       "standard_concept": null,
       "concept_match": "none",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -3092,6 +3230,8 @@
       "reported_label": "therein: severance",
       "standard_concept": null,
       "concept_match": "none",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -3136,6 +3276,8 @@
       "reported_label": "Profit margin",
       "standard_concept": null,
       "concept_match": "none",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -3180,6 +3322,8 @@
       "reported_label": "Profit margin",
       "standard_concept": null,
       "concept_match": "none",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -3224,6 +3368,8 @@
       "reported_label": "Earnings before taxes (EBT)",
       "standard_concept": "ifrs-full:ProfitLossBeforeTax",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -3268,6 +3414,8 @@
       "reported_label": "Earnings before taxes (EBT)",
       "standard_concept": "ifrs-full:ProfitLossBeforeTax",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -3312,6 +3460,8 @@
       "reported_label": "therein: equity business",
       "standard_concept": null,
       "concept_match": "none",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -3356,6 +3506,8 @@
       "reported_label": "therein: equity business",
       "standard_concept": null,
       "concept_match": "none",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -3400,6 +3552,8 @@
       "reported_label": "therein: severance",
       "standard_concept": null,
       "concept_match": "none",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -3444,6 +3598,8 @@
       "reported_label": "therein: severance",
       "standard_concept": null,
       "concept_match": "none",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -3488,6 +3644,8 @@
       "reported_label": "ROE (after taxes)",
       "standard_concept": null,
       "concept_match": "none",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -3532,6 +3690,8 @@
       "reported_label": "ROE (after taxes)",
       "standard_concept": null,
       "concept_match": "none",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -3576,12 +3736,14 @@
       "reported_label": "Total assets",
       "standard_concept": "ifrs-full:Assets",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
         "start_date": null,
         "end_date": "2025-09-30",
-        "is_point_in_time": false
+        "is_point_in_time": true
       },
       "segment_name": "Siemens Financial Services",
       "segment": {
@@ -3620,12 +3782,14 @@
       "reported_label": "Total assets",
       "standard_concept": "ifrs-full:Assets",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
         "start_date": null,
         "end_date": "2024-09-30",
-        "is_point_in_time": false
+        "is_point_in_time": true
       },
       "segment_name": "Siemens Financial Services",
       "segment": {
@@ -3664,6 +3828,8 @@
       "reported_label": "Revenue",
       "standard_concept": "ifrs-full:Revenue",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -3702,6 +3868,8 @@
       "reported_label": "Revenue",
       "standard_concept": "ifrs-full:Revenue",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -3740,6 +3908,8 @@
       "reported_label": "Cost of sales",
       "standard_concept": "ifrs-full:CostOfSales",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -3778,6 +3948,8 @@
       "reported_label": "Cost of sales",
       "standard_concept": "ifrs-full:CostOfSales",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -3816,6 +3988,8 @@
       "reported_label": "Gross profit",
       "standard_concept": "ifrs-full:GrossProfit",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -3854,6 +4028,8 @@
       "reported_label": "Gross profit",
       "standard_concept": "ifrs-full:GrossProfit",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -3892,6 +4068,8 @@
       "reported_label": "Research and development expenses",
       "standard_concept": "ifrs-full:ResearchAndDevelopmentExpense",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -3930,6 +4108,8 @@
       "reported_label": "Research and development expenses",
       "standard_concept": "ifrs-full:ResearchAndDevelopmentExpense",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -3968,6 +4148,8 @@
       "reported_label": "Selling and general administrative expenses",
       "standard_concept": "ifrs-full:SellingGeneralAndAdministrativeExpense",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -4006,6 +4188,8 @@
       "reported_label": "Selling and general administrative expenses",
       "standard_concept": "ifrs-full:SellingGeneralAndAdministrativeExpense",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -4044,6 +4228,8 @@
       "reported_label": "Other operating income",
       "standard_concept": "ifrs-full:OtherIncome",
       "concept_match": "close",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -4082,6 +4268,8 @@
       "reported_label": "Other operating income",
       "standard_concept": "ifrs-full:OtherIncome",
       "concept_match": "close",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -4120,6 +4308,8 @@
       "reported_label": "Other operating expenses",
       "standard_concept": "ifrs-full:OtherExpenseByFunction",
       "concept_match": "close",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -4158,6 +4348,8 @@
       "reported_label": "Other operating expenses",
       "standard_concept": "ifrs-full:OtherExpenseByFunction",
       "concept_match": "close",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -4196,6 +4388,8 @@
       "reported_label": "Income (loss) from investments accounted for using the equity method, net",
       "standard_concept": "ifrs-full:ShareOfProfitLossOfAssociatesAndJointVenturesAccountedForUsingEquityMethod",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -4234,6 +4428,8 @@
       "reported_label": "Income (loss) from investments accounted for using the equity method, net",
       "standard_concept": "ifrs-full:ShareOfProfitLossOfAssociatesAndJointVenturesAccountedForUsingEquityMethod",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -4272,6 +4468,8 @@
       "reported_label": "Interest income",
       "standard_concept": "ifrs-full:RevenueFromInterest",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -4310,6 +4508,8 @@
       "reported_label": "Interest income",
       "standard_concept": "ifrs-full:RevenueFromInterest",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -4348,6 +4548,8 @@
       "reported_label": "Interest expenses",
       "standard_concept": "ifrs-full:InterestExpense",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -4386,6 +4588,8 @@
       "reported_label": "Interest expenses",
       "standard_concept": "ifrs-full:InterestExpense",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -4424,6 +4628,8 @@
       "reported_label": "Other financial income (expenses), net",
       "standard_concept": "ifrs-full:OtherFinanceIncomeCost",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -4462,6 +4668,8 @@
       "reported_label": "Other financial income (expenses), net",
       "standard_concept": "ifrs-full:OtherFinanceIncomeCost",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -4500,6 +4708,8 @@
       "reported_label": "Income from continuing operations before income taxes",
       "standard_concept": "ifrs-full:ProfitLossBeforeTax",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -4538,6 +4748,8 @@
       "reported_label": "Income from continuing operations before income taxes",
       "standard_concept": "ifrs-full:ProfitLossBeforeTax",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -4576,6 +4788,8 @@
       "reported_label": "Income tax expenses",
       "standard_concept": "ifrs-full:IncomeTaxExpenseContinuingOperations",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -4614,6 +4828,8 @@
       "reported_label": "Income tax expenses",
       "standard_concept": "ifrs-full:IncomeTaxExpenseContinuingOperations",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -4652,6 +4868,8 @@
       "reported_label": "Income from continuing operations",
       "standard_concept": "ifrs-full:ProfitLossFromContinuingOperations",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -4690,6 +4908,8 @@
       "reported_label": "Income from continuing operations",
       "standard_concept": "ifrs-full:ProfitLossFromContinuingOperations",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -4728,6 +4948,8 @@
       "reported_label": "Income from discontinued operations, net of income taxes",
       "standard_concept": "ifrs-full:ProfitLossFromDiscontinuedOperations",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -4766,6 +4988,8 @@
       "reported_label": "Income from discontinued operations, net of income taxes",
       "standard_concept": "ifrs-full:ProfitLossFromDiscontinuedOperations",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -4804,6 +5028,8 @@
       "reported_label": "Net income",
       "standard_concept": "ifrs-full:ProfitLoss",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -4842,6 +5068,8 @@
       "reported_label": "Net income",
       "standard_concept": "ifrs-full:ProfitLoss",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -4880,6 +5108,8 @@
       "reported_label": "Non-controlling interests",
       "standard_concept": "ifrs-full:ProfitLossAttributableToNoncontrollingInterests",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -4918,6 +5148,8 @@
       "reported_label": "Non-controlling interests",
       "standard_concept": "ifrs-full:ProfitLossAttributableToNoncontrollingInterests",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -4956,6 +5188,8 @@
       "reported_label": "Shareholders of Siemens AG",
       "standard_concept": "ifrs-full:ProfitLossAttributableToOwnersOfParent",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -4994,6 +5228,8 @@
       "reported_label": "Shareholders of Siemens AG",
       "standard_concept": "ifrs-full:ProfitLossAttributableToOwnersOfParent",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -5032,6 +5268,8 @@
       "reported_label": "Income from continuing operations",
       "standard_concept": "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -5070,6 +5308,8 @@
       "reported_label": "Income from continuing operations",
       "standard_concept": "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -5108,6 +5348,8 @@
       "reported_label": "Income from discontinued operations",
       "standard_concept": "ifrs-full:BasicEarningsLossPerShareFromDiscontinuedOperations",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -5146,6 +5388,8 @@
       "reported_label": "Income from discontinued operations",
       "standard_concept": "ifrs-full:BasicEarningsLossPerShareFromDiscontinuedOperations",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -5184,6 +5428,8 @@
       "reported_label": "Net income",
       "standard_concept": "ifrs-full:BasicEarningsLossPerShare",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -5222,6 +5468,8 @@
       "reported_label": "Net income",
       "standard_concept": "ifrs-full:BasicEarningsLossPerShare",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -5260,6 +5508,8 @@
       "reported_label": "Income from continuing operations",
       "standard_concept": "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -5298,6 +5548,8 @@
       "reported_label": "Income from continuing operations",
       "standard_concept": "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -5336,6 +5588,8 @@
       "reported_label": "Income from discontinued operations",
       "standard_concept": "ifrs-full:DilutedEarningsLossPerShareFromDiscontinuedOperations",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -5374,6 +5628,8 @@
       "reported_label": "Income from discontinued operations",
       "standard_concept": "ifrs-full:DilutedEarningsLossPerShareFromDiscontinuedOperations",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -5412,6 +5668,8 @@
       "reported_label": "Net income",
       "standard_concept": "ifrs-full:DilutedEarningsLossPerShare",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -5450,6 +5708,8 @@
       "reported_label": "Net income",
       "standard_concept": "ifrs-full:DilutedEarningsLossPerShare",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -5488,6 +5748,8 @@
       "reported_label": "Net income",
       "standard_concept": "ifrs-full:ProfitLoss",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -5526,6 +5788,8 @@
       "reported_label": "Net income",
       "standard_concept": "ifrs-full:ProfitLoss",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -5558,12 +5822,54 @@
     },
     {
       "company_name": "Siemens",
+      "metric_key": "comprehensive_income:remeasurements_of_defined_benefit_plans|2025|GROUP|reported|actual",
+      "statement": "comprehensive_income",
+      "metric_name": "remeasurements_of_defined_benefit_plans",
+      "reported_label": "Remeasurements of defined benefit plans",
+      "standard_concept": "ifrs-full:OtherComprehensiveIncomeNetOfTaxGainsLossesOnRemeasurementsOfDefinedBenefitPlans",
+      "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
+      "fiscal_year": 2025,
+      "period": {
+        "fiscal_year": 2025,
+        "start_date": null,
+        "end_date": "2025-09-30",
+        "is_point_in_time": false
+      },
+      "segment_name": "GROUP",
+      "segment": null,
+      "value": -594.0,
+      "unit": "currency",
+      "currency": "EUR",
+      "scale": 1000000,
+      "unit_text": null,
+      "basis": "reported",
+      "kind": "actual",
+      "inflation_adjusted": false,
+      "source": {
+        "document_id": "NYSE_SI_2025",
+        "pages": [
+          43
+        ],
+        "section_path": [
+          "Consolidated Financial Statements",
+          "2. Consolidated Statements of Comprehensive Income"
+        ],
+        "docling_ref": "#/tables/22",
+        "quote": "Remeasurements of defined benefit plans: 17 (594)"
+      }
+    },
+    {
+      "company_name": "Siemens",
       "metric_key": "comprehensive_income:remeasurements_of_defined_benefit_plans|2024|GROUP|reported|actual",
       "statement": "comprehensive_income",
       "metric_name": "remeasurements_of_defined_benefit_plans",
       "reported_label": "Remeasurements of defined benefit plans",
       "standard_concept": "ifrs-full:OtherComprehensiveIncomeNetOfTaxGainsLossesOnRemeasurementsOfDefinedBenefitPlans",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -5602,6 +5908,8 @@
       "reported_label": "therein: Income tax effects",
       "standard_concept": "ifrs-full:IncomeTaxRelatingToRemeasurementsOfDefinedBenefitPlansOfOtherComprehensiveIncome",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -5640,6 +5948,8 @@
       "reported_label": "therein: Income tax effects",
       "standard_concept": "ifrs-full:IncomeTaxRelatingToRemeasurementsOfDefinedBenefitPlansOfOtherComprehensiveIncome",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -5678,6 +5988,8 @@
       "reported_label": "Remeasurements of equity instruments",
       "standard_concept": "ifrs-full:OtherComprehensiveIncomeNetOfTaxGainsLossesFromInvestmentsInEquityInstruments",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -5716,6 +6028,8 @@
       "reported_label": "Remeasurements of equity instruments",
       "standard_concept": "ifrs-full:OtherComprehensiveIncomeNetOfTaxGainsLossesFromInvestmentsInEquityInstruments",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -5754,6 +6068,8 @@
       "reported_label": "therein: Income tax effects",
       "standard_concept": "ifrs-full:IncomeTaxRelatingToInvestmentsInEquityInstrumentsOfOtherComprehensiveIncome",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -5792,6 +6108,8 @@
       "reported_label": "Income (loss) from investments accounted for using the equity method, net",
       "standard_concept": "ifrs-full:ShareOfOtherComprehensiveIncomeOfAssociatesAndJointVenturesAccountedForUsingEquityMethodThatWillNotBeReclassifiedToProfitOrLossNetOfTax",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -5830,6 +6148,8 @@
       "reported_label": "Items that will not be reclassified to profit or loss",
       "standard_concept": "ifrs-full:OtherComprehensiveIncomeThatWillNotBeReclassifiedToProfitOrLossNetOfTax",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -5868,6 +6188,8 @@
       "reported_label": "Items that will not be reclassified to profit or loss",
       "standard_concept": "ifrs-full:OtherComprehensiveIncomeThatWillNotBeReclassifiedToProfitOrLossNetOfTax",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -5906,6 +6228,8 @@
       "reported_label": "Currency translation differences",
       "standard_concept": "ifrs-full:OtherComprehensiveIncomeNetOfTaxExchangeDifferencesOnTranslation",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -5944,6 +6268,8 @@
       "reported_label": "Currency translation differences",
       "standard_concept": "ifrs-full:OtherComprehensiveIncomeNetOfTaxExchangeDifferencesOnTranslation",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -5982,6 +6308,8 @@
       "reported_label": "Derivative financial instruments",
       "standard_concept": "ifrs-full:OtherComprehensiveIncomeNetOfTaxCashFlowHedges",
       "concept_match": "close",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -6020,6 +6348,8 @@
       "reported_label": "Derivative financial instruments",
       "standard_concept": "ifrs-full:OtherComprehensiveIncomeNetOfTaxCashFlowHedges",
       "concept_match": "close",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -6058,6 +6388,8 @@
       "reported_label": "therein: Income tax effects",
       "standard_concept": "ifrs-full:IncomeTaxRelatingToCashFlowHedgesOfOtherComprehensiveIncome",
       "concept_match": "close",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -6096,6 +6428,8 @@
       "reported_label": "therein: Income tax effects",
       "standard_concept": "ifrs-full:IncomeTaxRelatingToCashFlowHedgesOfOtherComprehensiveIncome",
       "concept_match": "close",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -6134,6 +6468,8 @@
       "reported_label": "Income (loss) from investments accounted for using the equity method, net",
       "standard_concept": "ifrs-full:ShareOfOtherComprehensiveIncomeOfAssociatesAndJointVenturesAccountedForUsingEquityMethodThatWillBeReclassifiedToProfitOrLossNetOfTax",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -6172,6 +6508,8 @@
       "reported_label": "Income (loss) from investments accounted for using the equity method, net",
       "standard_concept": "ifrs-full:ShareOfOtherComprehensiveIncomeOfAssociatesAndJointVenturesAccountedForUsingEquityMethodThatWillBeReclassifiedToProfitOrLossNetOfTax",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -6210,6 +6548,8 @@
       "reported_label": "Items that may be reclassified subsequently to profit or loss",
       "standard_concept": "ifrs-full:OtherComprehensiveIncomeThatWillBeReclassifiedToProfitOrLossNetOfTax",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -6248,6 +6588,8 @@
       "reported_label": "Items that may be reclassified subsequently to profit or loss",
       "standard_concept": "ifrs-full:OtherComprehensiveIncomeThatWillBeReclassifiedToProfitOrLossNetOfTax",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -6286,6 +6628,8 @@
       "reported_label": "Other comprehensive income, net of income taxes",
       "standard_concept": "ifrs-full:OtherComprehensiveIncome",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -6324,6 +6668,8 @@
       "reported_label": "Other comprehensive income, net of income taxes",
       "standard_concept": "ifrs-full:OtherComprehensiveIncome",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -6362,6 +6708,8 @@
       "reported_label": "Total comprehensive income",
       "standard_concept": "ifrs-full:ComprehensiveIncome",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -6400,6 +6748,8 @@
       "reported_label": "Total comprehensive income",
       "standard_concept": "ifrs-full:ComprehensiveIncome",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -6438,6 +6788,8 @@
       "reported_label": "Non-controlling interests",
       "standard_concept": "ifrs-full:ComprehensiveIncomeAttributableToNoncontrollingInterests",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -6476,6 +6828,8 @@
       "reported_label": "Non-controlling interests",
       "standard_concept": "ifrs-full:ComprehensiveIncomeAttributableToNoncontrollingInterests",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -6514,6 +6868,8 @@
       "reported_label": "Shareholders of Siemens AG",
       "standard_concept": "ifrs-full:ComprehensiveIncomeAttributableToOwnersOfParent",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -6552,6 +6908,8 @@
       "reported_label": "Shareholders of Siemens AG",
       "standard_concept": "ifrs-full:ComprehensiveIncomeAttributableToOwnersOfParent",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -6590,6 +6948,8 @@
       "reported_label": "Cash and cash equivalents",
       "standard_concept": "ifrs-full:CashAndCashEquivalents",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -6628,6 +6988,8 @@
       "reported_label": "Cash and cash equivalents",
       "standard_concept": "ifrs-full:CashAndCashEquivalents",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -6666,6 +7028,8 @@
       "reported_label": "Trade and other receivables",
       "standard_concept": "ifrs-full:TradeAndOtherCurrentReceivables",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -6704,6 +7068,8 @@
       "reported_label": "Trade and other receivables",
       "standard_concept": "ifrs-full:TradeAndOtherCurrentReceivables",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -6742,6 +7108,8 @@
       "reported_label": "Other current financial assets",
       "standard_concept": "ifrs-full:OtherCurrentFinancialAssets",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -6780,6 +7148,8 @@
       "reported_label": "Other current financial assets",
       "standard_concept": "ifrs-full:OtherCurrentFinancialAssets",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -6818,6 +7188,8 @@
       "reported_label": "Contract assets",
       "standard_concept": "ifrs-full:CurrentContractAssets",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -6856,6 +7228,8 @@
       "reported_label": "Contract assets",
       "standard_concept": "ifrs-full:CurrentContractAssets",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -6894,6 +7268,8 @@
       "reported_label": "Inventories",
       "standard_concept": "ifrs-full:Inventories",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -6932,6 +7308,8 @@
       "reported_label": "Inventories",
       "standard_concept": "ifrs-full:Inventories",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -6970,6 +7348,8 @@
       "reported_label": "Current income tax assets",
       "standard_concept": "ifrs-full:CurrentTaxAssetsCurrent",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -7008,6 +7388,8 @@
       "reported_label": "Current income tax assets",
       "standard_concept": "ifrs-full:CurrentTaxAssetsCurrent",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -7046,6 +7428,8 @@
       "reported_label": "Other current assets",
       "standard_concept": "ifrs-full:OtherCurrentNonfinancialAssets",
       "concept_match": "close",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -7084,6 +7468,8 @@
       "reported_label": "Other current assets",
       "standard_concept": "ifrs-full:OtherCurrentNonfinancialAssets",
       "concept_match": "close",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -7122,6 +7508,8 @@
       "reported_label": "Assets classified as held for disposal",
       "standard_concept": "ifrs-full:NoncurrentAssetsOrDisposalGroupsClassifiedAsHeldForSaleOrAsHeldForDistributionToOwners",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -7160,6 +7548,8 @@
       "reported_label": "Assets classified as held for disposal",
       "standard_concept": "ifrs-full:NoncurrentAssetsOrDisposalGroupsClassifiedAsHeldForSaleOrAsHeldForDistributionToOwners",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -7198,6 +7588,8 @@
       "reported_label": "Total current assets",
       "standard_concept": "ifrs-full:CurrentAssets",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -7236,6 +7628,8 @@
       "reported_label": "Total current assets",
       "standard_concept": "ifrs-full:CurrentAssets",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -7274,6 +7668,8 @@
       "reported_label": "Goodwill",
       "standard_concept": "ifrs-full:Goodwill",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -7312,6 +7708,8 @@
       "reported_label": "Goodwill",
       "standard_concept": "ifrs-full:Goodwill",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -7350,6 +7748,8 @@
       "reported_label": "Other intangible assets",
       "standard_concept": "ifrs-full:IntangibleAssetsOtherThanGoodwill",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -7388,6 +7788,8 @@
       "reported_label": "Other intangible assets",
       "standard_concept": "ifrs-full:IntangibleAssetsOtherThanGoodwill",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -7426,6 +7828,8 @@
       "reported_label": "Property, plant and equipment",
       "standard_concept": "ifrs-full:PropertyPlantAndEquipment",
       "concept_match": "close",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -7464,6 +7868,8 @@
       "reported_label": "Property, plant and equipment",
       "standard_concept": "ifrs-full:PropertyPlantAndEquipment",
       "concept_match": "close",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -7502,6 +7908,8 @@
       "reported_label": "Investments accounted for using the equity method",
       "standard_concept": "ifrs-full:InvestmentAccountedForUsingEquityMethod",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -7540,6 +7948,8 @@
       "reported_label": "Investments accounted for using the equity method",
       "standard_concept": "ifrs-full:InvestmentAccountedForUsingEquityMethod",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -7578,6 +7988,8 @@
       "reported_label": "Other financial assets",
       "standard_concept": "ifrs-full:OtherNoncurrentFinancialAssets",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -7616,6 +8028,8 @@
       "reported_label": "Other financial assets",
       "standard_concept": "ifrs-full:OtherNoncurrentFinancialAssets",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -7654,6 +8068,8 @@
       "reported_label": "Deferred tax assets",
       "standard_concept": "ifrs-full:DeferredTaxAssets",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -7692,6 +8108,8 @@
       "reported_label": "Deferred tax assets",
       "standard_concept": "ifrs-full:DeferredTaxAssets",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -7730,6 +8148,8 @@
       "reported_label": "Other assets",
       "standard_concept": "ifrs-full:OtherNoncurrentNonfinancialAssets",
       "concept_match": "close",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -7768,6 +8188,8 @@
       "reported_label": "Other assets",
       "standard_concept": "ifrs-full:OtherNoncurrentNonfinancialAssets",
       "concept_match": "close",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -7806,6 +8228,8 @@
       "reported_label": "Total non-current assets",
       "standard_concept": "ifrs-full:NoncurrentAssets",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -7844,6 +8268,8 @@
       "reported_label": "Total non-current assets",
       "standard_concept": "ifrs-full:NoncurrentAssets",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -7882,6 +8308,8 @@
       "reported_label": "Total assets",
       "standard_concept": "ifrs-full:Assets",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -7920,6 +8348,8 @@
       "reported_label": "Total assets",
       "standard_concept": "ifrs-full:Assets",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -7958,6 +8388,8 @@
       "reported_label": "Short-term debt and current maturities of long-term debt",
       "standard_concept": "ifrs-full:CurrentBorrowingsAndCurrentPortionOfNoncurrentBorrowings",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -7996,6 +8428,8 @@
       "reported_label": "Short-term debt and current maturities of long-term debt",
       "standard_concept": "ifrs-full:CurrentBorrowingsAndCurrentPortionOfNoncurrentBorrowings",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -8034,6 +8468,8 @@
       "reported_label": "Trade payables",
       "standard_concept": "ifrs-full:TradeAndOtherCurrentPayablesToTradeSuppliers",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -8072,6 +8508,8 @@
       "reported_label": "Trade payables",
       "standard_concept": "ifrs-full:TradeAndOtherCurrentPayablesToTradeSuppliers",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -8110,6 +8548,8 @@
       "reported_label": "Other current financial liabilities",
       "standard_concept": "ifrs-full:OtherCurrentFinancialLiabilities",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -8148,6 +8588,8 @@
       "reported_label": "Other current financial liabilities",
       "standard_concept": "ifrs-full:OtherCurrentFinancialLiabilities",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -8186,6 +8628,8 @@
       "reported_label": "Contract liabilities",
       "standard_concept": "ifrs-full:CurrentContractLiabilities",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -8224,6 +8668,8 @@
       "reported_label": "Contract liabilities",
       "standard_concept": "ifrs-full:CurrentContractLiabilities",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -8262,6 +8708,8 @@
       "reported_label": "Current provisions",
       "standard_concept": "ifrs-full:CurrentProvisions",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -8300,6 +8748,8 @@
       "reported_label": "Current provisions",
       "standard_concept": "ifrs-full:CurrentProvisions",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -8338,6 +8788,8 @@
       "reported_label": "Current income tax liabilities",
       "standard_concept": "ifrs-full:CurrentTaxLiabilitiesCurrent",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -8376,6 +8828,8 @@
       "reported_label": "Current income tax liabilities",
       "standard_concept": "ifrs-full:CurrentTaxLiabilitiesCurrent",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -8414,6 +8868,8 @@
       "reported_label": "Other current liabilities",
       "standard_concept": "ifrs-full:OtherCurrentNonfinancialLiabilities",
       "concept_match": "close",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -8452,6 +8908,8 @@
       "reported_label": "Other current liabilities",
       "standard_concept": "ifrs-full:OtherCurrentNonfinancialLiabilities",
       "concept_match": "close",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -8490,6 +8948,8 @@
       "reported_label": "Liabilities associated with assets classified as held for disposal",
       "standard_concept": "ifrs-full:LiabilitiesIncludedInDisposalGroupsClassifiedAsHeldForSale",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -8528,6 +8988,8 @@
       "reported_label": "Liabilities associated with assets classified as held for disposal",
       "standard_concept": "ifrs-full:LiabilitiesIncludedInDisposalGroupsClassifiedAsHeldForSale",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -8566,6 +9028,8 @@
       "reported_label": "Total current liabilities",
       "standard_concept": "ifrs-full:CurrentLiabilities",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -8604,6 +9068,8 @@
       "reported_label": "Total current liabilities",
       "standard_concept": "ifrs-full:CurrentLiabilities",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -8642,6 +9108,8 @@
       "reported_label": "Long-term debt",
       "standard_concept": "ifrs-full:LongtermBorrowings",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -8680,6 +9148,8 @@
       "reported_label": "Long-term debt",
       "standard_concept": "ifrs-full:LongtermBorrowings",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -8718,6 +9188,8 @@
       "reported_label": "Provisions for pensions and similar obligations",
       "standard_concept": "ifrs-full:NoncurrentRecognisedLiabilitiesDefinedBenefitPlan",
       "concept_match": "close",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -8756,6 +9228,8 @@
       "reported_label": "Provisions for pensions and similar obligations",
       "standard_concept": "ifrs-full:NoncurrentRecognisedLiabilitiesDefinedBenefitPlan",
       "concept_match": "close",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -8794,6 +9268,8 @@
       "reported_label": "Deferred tax liabilities",
       "standard_concept": "ifrs-full:DeferredTaxLiabilities",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -8832,6 +9308,8 @@
       "reported_label": "Deferred tax liabilities",
       "standard_concept": "ifrs-full:DeferredTaxLiabilities",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -8870,6 +9348,8 @@
       "reported_label": "Provisions",
       "standard_concept": "ifrs-full:NoncurrentProvisions",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -8908,6 +9388,8 @@
       "reported_label": "Provisions",
       "standard_concept": "ifrs-full:NoncurrentProvisions",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -8946,6 +9428,8 @@
       "reported_label": "Other financial liabilities",
       "standard_concept": "ifrs-full:OtherNoncurrentFinancialLiabilities",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -8984,6 +9468,8 @@
       "reported_label": "Other financial liabilities",
       "standard_concept": "ifrs-full:OtherNoncurrentFinancialLiabilities",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -9022,6 +9508,8 @@
       "reported_label": "Other liabilities",
       "standard_concept": "ifrs-full:OtherNoncurrentNonfinancialLiabilities",
       "concept_match": "close",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -9060,6 +9548,8 @@
       "reported_label": "Other liabilities",
       "standard_concept": "ifrs-full:OtherNoncurrentNonfinancialLiabilities",
       "concept_match": "close",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -9098,6 +9588,8 @@
       "reported_label": "Total non-current liabilities",
       "standard_concept": "ifrs-full:NoncurrentLiabilities",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -9136,6 +9628,8 @@
       "reported_label": "Total non-current liabilities",
       "standard_concept": "ifrs-full:NoncurrentLiabilities",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -9174,6 +9668,8 @@
       "reported_label": "Total liabilities",
       "standard_concept": "ifrs-full:Liabilities",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -9212,6 +9708,8 @@
       "reported_label": "Total liabilities",
       "standard_concept": "ifrs-full:Liabilities",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -9250,6 +9748,8 @@
       "reported_label": "Issued capital",
       "standard_concept": "ifrs-full:IssuedCapital",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -9288,6 +9788,8 @@
       "reported_label": "Issued capital",
       "standard_concept": "ifrs-full:IssuedCapital",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -9326,6 +9828,8 @@
       "reported_label": "Capital reserve",
       "standard_concept": "ifrs-full:CapitalReserve",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -9364,6 +9868,8 @@
       "reported_label": "Capital reserve",
       "standard_concept": "ifrs-full:CapitalReserve",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -9402,6 +9908,8 @@
       "reported_label": "Retained earnings",
       "standard_concept": "ifrs-full:RetainedEarnings",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -9440,6 +9948,8 @@
       "reported_label": "Retained earnings",
       "standard_concept": "ifrs-full:RetainedEarnings",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -9478,6 +9988,8 @@
       "reported_label": "Other components of equity",
       "standard_concept": "ifrs-full:OtherReserves",
       "concept_match": "close",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -9516,6 +10028,8 @@
       "reported_label": "Other components of equity",
       "standard_concept": "ifrs-full:OtherReserves",
       "concept_match": "close",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -9554,6 +10068,8 @@
       "reported_label": "Treasury shares, at cost",
       "standard_concept": "ifrs-full:TreasuryShares",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -9592,6 +10108,8 @@
       "reported_label": "Treasury shares, at cost",
       "standard_concept": "ifrs-full:TreasuryShares",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -9630,6 +10148,8 @@
       "reported_label": "Total equity attributable to shareholders of Siemens AG",
       "standard_concept": "ifrs-full:EquityAttributableToOwnersOfParent",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -9668,6 +10188,8 @@
       "reported_label": "Total equity attributable to shareholders of Siemens AG",
       "standard_concept": "ifrs-full:EquityAttributableToOwnersOfParent",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -9706,6 +10228,8 @@
       "reported_label": "Non-controlling interests",
       "standard_concept": "ifrs-full:NoncontrollingInterests",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -9744,6 +10268,8 @@
       "reported_label": "Non-controlling interests",
       "standard_concept": "ifrs-full:NoncontrollingInterests",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -9782,6 +10308,8 @@
       "reported_label": "Total equity",
       "standard_concept": "ifrs-full:Equity",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -9820,6 +10348,8 @@
       "reported_label": "Total equity",
       "standard_concept": "ifrs-full:Equity",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -9858,6 +10388,8 @@
       "reported_label": "Total liabilities and equity",
       "standard_concept": "ifrs-full:EquityAndLiabilities",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -9896,6 +10428,8 @@
       "reported_label": "Total liabilities and equity",
       "standard_concept": "ifrs-full:EquityAndLiabilities",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -9934,6 +10468,8 @@
       "reported_label": "Net income",
       "standard_concept": "ifrs-full:ProfitLoss",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -9972,6 +10508,8 @@
       "reported_label": "Net income",
       "standard_concept": "ifrs-full:ProfitLoss",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -10010,6 +10548,8 @@
       "reported_label": "Income from discontinued operations, net of income taxes",
       "standard_concept": null,
       "concept_match": "none",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -10048,6 +10588,8 @@
       "reported_label": "Income from discontinued operations, net of income taxes",
       "standard_concept": null,
       "concept_match": "none",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -10086,6 +10628,8 @@
       "reported_label": "Amortization, depreciation and impairments",
       "standard_concept": "ifrs-full:AdjustmentsForDepreciationAndAmortisationExpenseAndImpairmentLossReversalOfImpairmentLossRecognisedInProfitOrLoss",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -10124,6 +10668,8 @@
       "reported_label": "Amortization, depreciation and impairments",
       "standard_concept": "ifrs-full:AdjustmentsForDepreciationAndAmortisationExpenseAndImpairmentLossReversalOfImpairmentLossRecognisedInProfitOrLoss",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -10162,6 +10708,8 @@
       "reported_label": "Income tax expenses",
       "standard_concept": "ifrs-full:AdjustmentsForIncomeTaxExpense",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -10200,6 +10748,8 @@
       "reported_label": "Income tax expenses",
       "standard_concept": "ifrs-full:AdjustmentsForIncomeTaxExpense",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -10238,6 +10788,8 @@
       "reported_label": "Interest (income) expenses, net",
       "standard_concept": "ifrs-full:AdjustmentsForFinanceIncomeCost",
       "concept_match": "close",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -10276,6 +10828,8 @@
       "reported_label": "Interest (income) expenses, net",
       "standard_concept": "ifrs-full:AdjustmentsForFinanceIncomeCost",
       "concept_match": "close",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -10314,6 +10868,8 @@
       "reported_label": "(Income) loss related to investing activities",
       "standard_concept": "ifrs-full:OtherAdjustmentsForWhichCashEffectsAreInvestingOrFinancingCashFlow",
       "concept_match": "close",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -10352,6 +10908,8 @@
       "reported_label": "(Income) loss related to investing activities",
       "standard_concept": "ifrs-full:OtherAdjustmentsForWhichCashEffectsAreInvestingOrFinancingCashFlow",
       "concept_match": "close",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -10390,6 +10948,8 @@
       "reported_label": "Other non-cash (income) expenses",
       "standard_concept": "ifrs-full:OtherAdjustmentsForNoncashItems",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -10428,6 +10988,8 @@
       "reported_label": "Other non-cash (income) expenses",
       "standard_concept": "ifrs-full:OtherAdjustmentsForNoncashItems",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -10466,6 +11028,8 @@
       "reported_label": "Contract assets",
       "standard_concept": "ifrs-full:AdjustmentsForDecreaseIncreaseInContractAssets",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -10504,6 +11068,8 @@
       "reported_label": "Contract assets",
       "standard_concept": "ifrs-full:AdjustmentsForDecreaseIncreaseInContractAssets",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -10542,6 +11108,8 @@
       "reported_label": "Inventories",
       "standard_concept": "ifrs-full:AdjustmentsForDecreaseIncreaseInInventories",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -10580,6 +11148,8 @@
       "reported_label": "Inventories",
       "standard_concept": "ifrs-full:AdjustmentsForDecreaseIncreaseInInventories",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -10618,6 +11188,8 @@
       "reported_label": "Trade and other receivables",
       "standard_concept": "ifrs-full:AdjustmentsForDecreaseIncreaseInTradeAndOtherReceivables",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -10656,6 +11228,8 @@
       "reported_label": "Trade and other receivables",
       "standard_concept": "ifrs-full:AdjustmentsForDecreaseIncreaseInTradeAndOtherReceivables",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -10694,6 +11268,8 @@
       "reported_label": "Trade payables",
       "standard_concept": "ifrs-full:AdjustmentsForIncreaseDecreaseInTradeAccountPayable",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -10732,6 +11308,8 @@
       "reported_label": "Trade payables",
       "standard_concept": "ifrs-full:AdjustmentsForIncreaseDecreaseInTradeAccountPayable",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -10770,6 +11348,8 @@
       "reported_label": "Contract liabilities",
       "standard_concept": "ifrs-full:AdjustmentsForIncreaseDecreaseInContractLiabilities",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -10808,6 +11388,8 @@
       "reported_label": "Contract liabilities",
       "standard_concept": "ifrs-full:AdjustmentsForIncreaseDecreaseInContractLiabilities",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -10846,6 +11428,8 @@
       "reported_label": "Additions to assets leased to others in operating leases",
       "standard_concept": null,
       "concept_match": "none",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -10884,6 +11468,8 @@
       "reported_label": "Additions to assets leased to others in operating leases",
       "standard_concept": null,
       "concept_match": "none",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -10922,6 +11508,8 @@
       "reported_label": "Change in other assets and liabilities",
       "standard_concept": "ifrs-full:OtherAdjustmentsToReconcileProfitLoss",
       "concept_match": "close",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -10960,6 +11548,8 @@
       "reported_label": "Change in other assets and liabilities",
       "standard_concept": "ifrs-full:OtherAdjustmentsToReconcileProfitLoss",
       "concept_match": "close",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -10998,6 +11588,8 @@
       "reported_label": "Income taxes paid",
       "standard_concept": "ifrs-full:IncomeTaxesPaidRefundClassifiedAsOperatingActivities",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -11036,6 +11628,8 @@
       "reported_label": "Income taxes paid",
       "standard_concept": "ifrs-full:IncomeTaxesPaidRefundClassifiedAsOperatingActivities",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -11074,6 +11668,8 @@
       "reported_label": "Dividends received",
       "standard_concept": "ifrs-full:DividendsReceivedClassifiedAsOperatingActivities",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -11112,6 +11708,8 @@
       "reported_label": "Dividends received",
       "standard_concept": "ifrs-full:DividendsReceivedClassifiedAsOperatingActivities",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -11150,6 +11748,8 @@
       "reported_label": "Interest received",
       "standard_concept": "ifrs-full:InterestReceivedClassifiedAsOperatingActivities",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -11188,6 +11788,8 @@
       "reported_label": "Interest received",
       "standard_concept": "ifrs-full:InterestReceivedClassifiedAsOperatingActivities",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -11226,6 +11828,8 @@
       "reported_label": "Cash flows from operating activities - continuing operations",
       "standard_concept": "ifrs-full:CashFlowsFromUsedInOperatingActivitiesContinuingOperations",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -11264,6 +11868,8 @@
       "reported_label": "Cash flows from operating activities - continuing operations",
       "standard_concept": "ifrs-full:CashFlowsFromUsedInOperatingActivitiesContinuingOperations",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -11302,6 +11908,8 @@
       "reported_label": "Cash flows from operating activities - discontinued operations",
       "standard_concept": "ifrs-full:CashFlowsFromUsedInOperatingActivitiesDiscontinuedOperations",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -11340,6 +11948,8 @@
       "reported_label": "Cash flows from operating activities - discontinued operations",
       "standard_concept": "ifrs-full:CashFlowsFromUsedInOperatingActivitiesDiscontinuedOperations",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -11378,6 +11988,8 @@
       "reported_label": "Cash flows from operating activities - continuing and discontinued operations",
       "standard_concept": "ifrs-full:CashFlowsFromUsedInOperatingActivities",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -11416,6 +12028,8 @@
       "reported_label": "Cash flows from operating activities - continuing and discontinued operations",
       "standard_concept": "ifrs-full:CashFlowsFromUsedInOperatingActivities",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -11454,6 +12068,8 @@
       "reported_label": "Additions to intangible assets and property, plant and equipment",
       "standard_concept": "ifrs-full:PurchaseOfPropertyPlantAndEquipmentIntangibleAssetsOtherThanGoodwillInvestmentPropertyAndOtherNoncurrentAssets",
       "concept_match": "close",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -11492,6 +12108,8 @@
       "reported_label": "Additions to intangible assets and property, plant and equipment",
       "standard_concept": "ifrs-full:PurchaseOfPropertyPlantAndEquipmentIntangibleAssetsOtherThanGoodwillInvestmentPropertyAndOtherNoncurrentAssets",
       "concept_match": "close",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -11530,6 +12148,8 @@
       "reported_label": "Acquisitions of businesses, net of cash acquired",
       "standard_concept": "ifrs-full:CashFlowsUsedInObtainingControlOfSubsidiariesOrOtherBusinessesClassifiedAsInvestingActivities",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -11568,6 +12188,8 @@
       "reported_label": "Acquisitions of businesses, net of cash acquired",
       "standard_concept": "ifrs-full:CashFlowsUsedInObtainingControlOfSubsidiariesOrOtherBusinessesClassifiedAsInvestingActivities",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -11606,6 +12228,8 @@
       "reported_label": "Purchase of investments and financial assets for investment purposes",
       "standard_concept": "ifrs-full:PurchaseOfFinancialInstrumentsClassifiedAsInvestingActivities",
       "concept_match": "close",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -11644,6 +12268,8 @@
       "reported_label": "Purchase of investments and financial assets for investment purposes",
       "standard_concept": "ifrs-full:PurchaseOfFinancialInstrumentsClassifiedAsInvestingActivities",
       "concept_match": "close",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -11682,6 +12308,8 @@
       "reported_label": "Change in receivables from financing activities",
       "standard_concept": null,
       "concept_match": "none",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -11720,6 +12348,8 @@
       "reported_label": "Change in receivables from financing activities",
       "standard_concept": null,
       "concept_match": "none",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -11758,6 +12388,8 @@
       "reported_label": "Disposal of intangibles and property, plant and equipment",
       "standard_concept": "ifrs-full:ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities",
       "concept_match": "close",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -11796,6 +12428,8 @@
       "reported_label": "Disposal of intangibles and property, plant and equipment",
       "standard_concept": "ifrs-full:ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities",
       "concept_match": "close",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -11834,6 +12468,8 @@
       "reported_label": "Disposal of businesses, net of cash disposed",
       "standard_concept": "ifrs-full:CashFlowsFromLosingControlOfSubsidiariesOrOtherBusinessesClassifiedAsInvestingActivities",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -11872,6 +12508,8 @@
       "reported_label": "Disposal of businesses, net of cash disposed",
       "standard_concept": "ifrs-full:CashFlowsFromLosingControlOfSubsidiariesOrOtherBusinessesClassifiedAsInvestingActivities",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -11910,6 +12548,8 @@
       "reported_label": "Disposal of investments and financial assets for investment purposes",
       "standard_concept": "ifrs-full:ProceedsFromSalesOrMaturityOfFinancialInstrumentsClassifiedAsInvestingActivities",
       "concept_match": "close",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -11948,6 +12588,8 @@
       "reported_label": "Disposal of investments and financial assets for investment purposes",
       "standard_concept": "ifrs-full:ProceedsFromSalesOrMaturityOfFinancialInstrumentsClassifiedAsInvestingActivities",
       "concept_match": "close",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -11986,6 +12628,8 @@
       "reported_label": "Cash flows from investing activities - continuing operations",
       "standard_concept": "ifrs-full:CashFlowsFromUsedInInvestingActivitiesContinuingOperations",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -12024,6 +12668,8 @@
       "reported_label": "Cash flows from investing activities - continuing operations",
       "standard_concept": "ifrs-full:CashFlowsFromUsedInInvestingActivitiesContinuingOperations",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -12062,6 +12708,8 @@
       "reported_label": "Cash flows from investing activities - discontinued operations",
       "standard_concept": "ifrs-full:CashFlowsFromUsedInInvestingActivitiesDiscontinuedOperations",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -12100,6 +12748,8 @@
       "reported_label": "Cash flows from investing activities - discontinued operations",
       "standard_concept": "ifrs-full:CashFlowsFromUsedInInvestingActivitiesDiscontinuedOperations",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -12138,6 +12788,8 @@
       "reported_label": "Cash flows from investing activities - continuing and discontinued operations",
       "standard_concept": "ifrs-full:CashFlowsFromUsedInInvestingActivities",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -12176,6 +12828,8 @@
       "reported_label": "Cash flows from investing activities - continuing and discontinued operations",
       "standard_concept": "ifrs-full:CashFlowsFromUsedInInvestingActivities",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -12214,6 +12868,8 @@
       "reported_label": "Purchase of treasury shares",
       "standard_concept": "ifrs-full:PaymentsToAcquireOrRedeemEntitysShares",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -12252,6 +12908,8 @@
       "reported_label": "Purchase of treasury shares",
       "standard_concept": "ifrs-full:PaymentsToAcquireOrRedeemEntitysShares",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -12290,6 +12948,8 @@
       "reported_label": "Re-issuance of treasury shares and other transactions with owners",
       "standard_concept": "ifrs-full:ProceedsFromSaleOrIssueOfTreasuryShares",
       "concept_match": "close",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -12328,6 +12988,8 @@
       "reported_label": "Re-issuance of treasury shares and other transactions with owners",
       "standard_concept": "ifrs-full:ProceedsFromSaleOrIssueOfTreasuryShares",
       "concept_match": "close",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -12366,6 +13028,8 @@
       "reported_label": "Issuance of long-term debt",
       "standard_concept": "ifrs-full:ProceedsFromNoncurrentBorrowings",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -12404,6 +13068,8 @@
       "reported_label": "Issuance of long-term debt",
       "standard_concept": "ifrs-full:ProceedsFromNoncurrentBorrowings",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -12442,6 +13108,8 @@
       "reported_label": "Repayment of long-term debt (including current maturities of long-term debt)",
       "standard_concept": "ifrs-full:RepaymentsOfNoncurrentBorrowings",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -12480,6 +13148,8 @@
       "reported_label": "Repayment of long-term debt (including current maturities of long-term debt)",
       "standard_concept": "ifrs-full:RepaymentsOfNoncurrentBorrowings",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -12518,6 +13188,8 @@
       "reported_label": "Change in short-term debt and other financing activities",
       "standard_concept": "ifrs-full:CashFlowsFromUsedInIncreaseDecreaseInCurrentBorrowings",
       "concept_match": "close",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -12556,6 +13228,8 @@
       "reported_label": "Change in short-term debt and other financing activities",
       "standard_concept": "ifrs-full:CashFlowsFromUsedInIncreaseDecreaseInCurrentBorrowings",
       "concept_match": "close",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -12594,6 +13268,8 @@
       "reported_label": "Interest paid",
       "standard_concept": "ifrs-full:InterestPaidClassifiedAsFinancingActivities",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -12632,6 +13308,8 @@
       "reported_label": "Interest paid",
       "standard_concept": "ifrs-full:InterestPaidClassifiedAsFinancingActivities",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -12670,6 +13348,8 @@
       "reported_label": "Dividends paid to shareholders of Siemens AG",
       "standard_concept": "ifrs-full:DividendsPaidToEquityHoldersOfParentClassifiedAsFinancingActivities",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -12708,6 +13388,8 @@
       "reported_label": "Dividends paid to shareholders of Siemens AG",
       "standard_concept": "ifrs-full:DividendsPaidToEquityHoldersOfParentClassifiedAsFinancingActivities",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -12746,6 +13428,8 @@
       "reported_label": "Dividends attributable to non-controlling interests",
       "standard_concept": "ifrs-full:DividendsPaidToNoncontrollingInterests",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -12784,6 +13468,8 @@
       "reported_label": "Dividends attributable to non-controlling interests",
       "standard_concept": "ifrs-full:DividendsPaidToNoncontrollingInterests",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -12822,6 +13508,8 @@
       "reported_label": "Cash flows from financing activities - continuing operations",
       "standard_concept": "ifrs-full:CashFlowsFromUsedInFinancingActivitiesContinuingOperations",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -12860,6 +13548,8 @@
       "reported_label": "Cash flows from financing activities - continuing operations",
       "standard_concept": "ifrs-full:CashFlowsFromUsedInFinancingActivitiesContinuingOperations",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -12898,6 +13588,8 @@
       "reported_label": "Cash flows from financing activities - discontinued operations",
       "standard_concept": "ifrs-full:CashFlowsFromUsedInFinancingActivitiesDiscontinuedOperations",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -12936,6 +13628,8 @@
       "reported_label": "Cash flows from financing activities - continuing and discontinued operations",
       "standard_concept": "ifrs-full:CashFlowsFromUsedInFinancingActivities",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -12974,6 +13668,8 @@
       "reported_label": "Cash flows from financing activities - continuing and discontinued operations",
       "standard_concept": "ifrs-full:CashFlowsFromUsedInFinancingActivities",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -13006,12 +13702,14 @@
     },
     {
       "company_name": "Siemens",
-      "metric_key": "cash_flows:cash_flows_from_financing_activities__effect_of_changes_in_exchange_rates_on_cash_and_cash_equivalents|2025|GROUP|reported|actual",
+      "metric_key": "cash_flows:effect_of_changes_in_exchange_rates_on_cash_and_cash_equivalents|2025|GROUP|reported|actual",
       "statement": "cash_flows",
-      "metric_name": "cash_flows_from_financing_activities__effect_of_changes_in_exchange_rates_on_cash_and_cash_equivalents",
+      "metric_name": "effect_of_changes_in_exchange_rates_on_cash_and_cash_equivalents",
       "reported_label": "Effect of changes in exchange rates on cash and cash equivalents",
       "standard_concept": "ifrs-full:EffectOfExchangeRateChangesOnCashAndCashEquivalents",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -13044,12 +13742,14 @@
     },
     {
       "company_name": "Siemens",
-      "metric_key": "cash_flows:cash_flows_from_financing_activities__effect_of_changes_in_exchange_rates_on_cash_and_cash_equivalents|2024|GROUP|reported|actual",
+      "metric_key": "cash_flows:effect_of_changes_in_exchange_rates_on_cash_and_cash_equivalents|2024|GROUP|reported|actual",
       "statement": "cash_flows",
-      "metric_name": "cash_flows_from_financing_activities__effect_of_changes_in_exchange_rates_on_cash_and_cash_equivalents",
+      "metric_name": "effect_of_changes_in_exchange_rates_on_cash_and_cash_equivalents",
       "reported_label": "Effect of changes in exchange rates on cash and cash equivalents",
       "standard_concept": "ifrs-full:EffectOfExchangeRateChangesOnCashAndCashEquivalents",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -13082,12 +13782,14 @@
     },
     {
       "company_name": "Siemens",
-      "metric_key": "cash_flows:cash_flows_from_financing_activities__change_in_cash_and_cash_equivalents|2025|GROUP|reported|actual",
+      "metric_key": "cash_flows:change_in_cash_and_cash_equivalents|2025|GROUP|reported|actual",
       "statement": "cash_flows",
-      "metric_name": "cash_flows_from_financing_activities__change_in_cash_and_cash_equivalents",
+      "metric_name": "change_in_cash_and_cash_equivalents",
       "reported_label": "Change in cash and cash equivalents",
       "standard_concept": "ifrs-full:IncreaseDecreaseInCashAndCashEquivalents",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
@@ -13120,12 +13822,14 @@
     },
     {
       "company_name": "Siemens",
-      "metric_key": "cash_flows:cash_flows_from_financing_activities__change_in_cash_and_cash_equivalents|2024|GROUP|reported|actual",
+      "metric_key": "cash_flows:change_in_cash_and_cash_equivalents|2024|GROUP|reported|actual",
       "statement": "cash_flows",
-      "metric_name": "cash_flows_from_financing_activities__change_in_cash_and_cash_equivalents",
+      "metric_name": "change_in_cash_and_cash_equivalents",
       "reported_label": "Change in cash and cash equivalents",
       "standard_concept": "ifrs-full:IncreaseDecreaseInCashAndCashEquivalents",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
@@ -13158,18 +13862,20 @@
     },
     {
       "company_name": "Siemens",
-      "metric_key": "cash_flows:cash_flows_from_financing_activities__cash_and_cash_equivalents_at_beginning_of_period|2025|GROUP|reported|actual",
+      "metric_key": "cash_flows:cash_and_cash_equivalents_at_beginning_of_period|2025|GROUP|reported|actual",
       "statement": "cash_flows",
-      "metric_name": "cash_flows_from_financing_activities__cash_and_cash_equivalents_at_beginning_of_period",
+      "metric_name": "cash_and_cash_equivalents_at_beginning_of_period",
       "reported_label": "Cash and cash equivalents at beginning of period",
-      "standard_concept": "ifrs-full:CashAndCashEquivalents",
+      "standard_concept": "ifrs-full:CashAndCashEquivalentsIfDifferentFromStatementOfFinancialPosition",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
         "start_date": null,
-        "end_date": "2025-09-30",
-        "is_point_in_time": false
+        "end_date": "2024-09-30",
+        "is_point_in_time": true
       },
       "segment_name": "GROUP",
       "segment": null,
@@ -13196,18 +13902,20 @@
     },
     {
       "company_name": "Siemens",
-      "metric_key": "cash_flows:cash_flows_from_financing_activities__cash_and_cash_equivalents_at_beginning_of_period|2024|GROUP|reported|actual",
+      "metric_key": "cash_flows:cash_and_cash_equivalents_at_beginning_of_period|2024|GROUP|reported|actual",
       "statement": "cash_flows",
-      "metric_name": "cash_flows_from_financing_activities__cash_and_cash_equivalents_at_beginning_of_period",
+      "metric_name": "cash_and_cash_equivalents_at_beginning_of_period",
       "reported_label": "Cash and cash equivalents at beginning of period",
-      "standard_concept": "ifrs-full:CashAndCashEquivalents",
+      "standard_concept": "ifrs-full:CashAndCashEquivalentsIfDifferentFromStatementOfFinancialPosition",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
         "start_date": null,
-        "end_date": "2024-09-30",
-        "is_point_in_time": false
+        "end_date": "2023-09-30",
+        "is_point_in_time": true
       },
       "segment_name": "GROUP",
       "segment": null,
@@ -13234,18 +13942,20 @@
     },
     {
       "company_name": "Siemens",
-      "metric_key": "cash_flows:cash_flows_from_financing_activities__cash_and_cash_equivalents_at_end_of_period|2025|GROUP|reported|actual",
+      "metric_key": "cash_flows:cash_and_cash_equivalents_at_end_of_period|2025|GROUP|reported|actual",
       "statement": "cash_flows",
-      "metric_name": "cash_flows_from_financing_activities__cash_and_cash_equivalents_at_end_of_period",
+      "metric_name": "cash_and_cash_equivalents_at_end_of_period",
       "reported_label": "Cash and cash equivalents at end of period",
       "standard_concept": "ifrs-full:CashAndCashEquivalentsIfDifferentFromStatementOfFinancialPosition",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
         "start_date": null,
         "end_date": "2025-09-30",
-        "is_point_in_time": false
+        "is_point_in_time": true
       },
       "segment_name": "GROUP",
       "segment": null,
@@ -13272,18 +13982,20 @@
     },
     {
       "company_name": "Siemens",
-      "metric_key": "cash_flows:cash_flows_from_financing_activities__cash_and_cash_equivalents_at_end_of_period|2024|GROUP|reported|actual",
+      "metric_key": "cash_flows:cash_and_cash_equivalents_at_end_of_period|2024|GROUP|reported|actual",
       "statement": "cash_flows",
-      "metric_name": "cash_flows_from_financing_activities__cash_and_cash_equivalents_at_end_of_period",
+      "metric_name": "cash_and_cash_equivalents_at_end_of_period",
       "reported_label": "Cash and cash equivalents at end of period",
       "standard_concept": "ifrs-full:CashAndCashEquivalentsIfDifferentFromStatementOfFinancialPosition",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
         "start_date": null,
         "end_date": "2024-09-30",
-        "is_point_in_time": false
+        "is_point_in_time": true
       },
       "segment_name": "GROUP",
       "segment": null,
@@ -13310,18 +14022,20 @@
     },
     {
       "company_name": "Siemens",
-      "metric_key": "cash_flows:cash_flows_from_financing_activities__less_cash_and_cash_equivalents_of_assets_classified_as_held_for_disposal_and_discontinued_operations_at_end_of_period|2025|GROUP|reported|actual",
+      "metric_key": "cash_flows:less_cash_and_cash_equivalents_of_assets_classified_as_held_for_disposal_and_discontinued_operations_at_end_of_period|2025|GROUP|reported|actual",
       "statement": "cash_flows",
-      "metric_name": "cash_flows_from_financing_activities__less_cash_and_cash_equivalents_of_assets_classified_as_held_for_disposal_and_discontinued_operations_at_end_of_period",
+      "metric_name": "less_cash_and_cash_equivalents_of_assets_classified_as_held_for_disposal_and_discontinued_operations_at_end_of_period",
       "reported_label": "Less: Cash and cash equivalents of assets classified as held for disposal and discontinued operations at end of period",
       "standard_concept": "ifrs-full:CashAndCashEquivalentsClassifiedAsPartOfDisposalGroupHeldForSale",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
         "start_date": null,
         "end_date": "2025-09-30",
-        "is_point_in_time": false
+        "is_point_in_time": true
       },
       "segment_name": "GROUP",
       "segment": null,
@@ -13348,18 +14062,20 @@
     },
     {
       "company_name": "Siemens",
-      "metric_key": "cash_flows:cash_flows_from_financing_activities__less_cash_and_cash_equivalents_of_assets_classified_as_held_for_disposal_and_discontinued_operations_at_end_of_period|2024|GROUP|reported|actual",
+      "metric_key": "cash_flows:less_cash_and_cash_equivalents_of_assets_classified_as_held_for_disposal_and_discontinued_operations_at_end_of_period|2024|GROUP|reported|actual",
       "statement": "cash_flows",
-      "metric_name": "cash_flows_from_financing_activities__less_cash_and_cash_equivalents_of_assets_classified_as_held_for_disposal_and_discontinued_operations_at_end_of_period",
+      "metric_name": "less_cash_and_cash_equivalents_of_assets_classified_as_held_for_disposal_and_discontinued_operations_at_end_of_period",
       "reported_label": "Less: Cash and cash equivalents of assets classified as held for disposal and discontinued operations at end of period",
       "standard_concept": "ifrs-full:CashAndCashEquivalentsClassifiedAsPartOfDisposalGroupHeldForSale",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
         "start_date": null,
         "end_date": "2024-09-30",
-        "is_point_in_time": false
+        "is_point_in_time": true
       },
       "segment_name": "GROUP",
       "segment": null,
@@ -13386,18 +14102,20 @@
     },
     {
       "company_name": "Siemens",
-      "metric_key": "cash_flows:cash_flows_from_financing_activities__cash_and_cash_equivalents_at_end_of_period__2|2025|GROUP|reported|actual",
+      "metric_key": "cash_flows:cash_and_cash_equivalents_at_end_of_period__2|2025|GROUP|reported|actual",
       "statement": "cash_flows",
-      "metric_name": "cash_flows_from_financing_activities__cash_and_cash_equivalents_at_end_of_period__2",
+      "metric_name": "cash_and_cash_equivalents_at_end_of_period__2",
       "reported_label": "Cash and cash equivalents at end of period (Consolidated Statements of Financial Position)",
       "standard_concept": "ifrs-full:CashAndCashEquivalents",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2025,
       "period": {
         "fiscal_year": 2025,
         "start_date": null,
         "end_date": "2025-09-30",
-        "is_point_in_time": false
+        "is_point_in_time": true
       },
       "segment_name": "GROUP",
       "segment": null,
@@ -13424,18 +14142,20 @@
     },
     {
       "company_name": "Siemens",
-      "metric_key": "cash_flows:cash_flows_from_financing_activities__cash_and_cash_equivalents_at_end_of_period__2|2024|GROUP|reported|actual",
+      "metric_key": "cash_flows:cash_and_cash_equivalents_at_end_of_period__2|2024|GROUP|reported|actual",
       "statement": "cash_flows",
-      "metric_name": "cash_flows_from_financing_activities__cash_and_cash_equivalents_at_end_of_period__2",
+      "metric_name": "cash_and_cash_equivalents_at_end_of_period__2",
       "reported_label": "Cash and cash equivalents at end of period (Consolidated Statements of Financial Position)",
       "standard_concept": "ifrs-full:CashAndCashEquivalents",
       "concept_match": "exact",
+      "dimension_axis": null,
+      "dimension_member": null,
       "fiscal_year": 2024,
       "period": {
         "fiscal_year": 2024,
         "start_date": null,
         "end_date": "2024-09-30",
-        "is_point_in_time": false
+        "is_point_in_time": true
       },
       "segment_name": "GROUP",
       "segment": null,
@@ -26989,37 +27709,10 @@
     },
     {
       "owner_name": "Siemens",
-      "owned_key": "Siemens Healthcare Limited | Canada",
-      "owned_name": "Siemens Healthcare Limited",
+      "owned_key": "Siemens Healthcare Limited, Oakville / Canada Siemens Industry Software ULC | Canada",
+      "owned_name": "Siemens Healthcare Limited, Oakville / Canada Siemens Industry Software ULC",
       "owned": {
-        "name": "Siemens Healthcare Limited",
-        "country": "Canada",
-        "short_name": null,
-        "ticker": null,
-        "lei": null
-      },
-      "owned_country": "Canada",
-      "percentage": 13.0,
-      "is_subsidiary": true,
-      "source": {
-        "document_id": "NYSE_SI_2025",
-        "pages": [
-          92
-        ],
-        "section_path": [
-          "Consolidated Financial Statements",
-          "NOTE 35 List of subsidiaries and associated companies pursuant to Section 313 para. 2 of the German Commercial Code"
-        ],
-        "docling_ref": "#/tables/102",
-        "quote": "Siemens Healthcare Limited, Oakville / Canada | 13"
-      }
-    },
-    {
-      "owner_name": "Siemens",
-      "owned_key": "Siemens Industry Software ULC | Canada",
-      "owned_name": "Siemens Industry Software ULC",
-      "owned": {
-        "name": "Siemens Industry Software ULC",
+        "name": "Siemens Healthcare Limited, Oakville / Canada Siemens Industry Software ULC",
         "country": "Canada",
         "short_name": null,
         "ticker": null,
@@ -27038,7 +27731,7 @@
           "NOTE 35 List of subsidiaries and associated companies pursuant to Section 313 para. 2 of the German Commercial Code"
         ],
         "docling_ref": "#/tables/102",
-        "quote": "Siemens Industry Software ULC, Vancouver / Canada | 100 100"
+        "quote": "Siemens Healthcare Limited, Oakville / Canada Siemens Industry Software ULC, Vancouver / Canada | 100 13 100"
       }
     },
     {

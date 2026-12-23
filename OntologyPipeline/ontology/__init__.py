@@ -50,7 +50,7 @@ _fields = {
     "document_id": (str, Field(examples=["NYSE_SI_2025", "NASDAQ_AAPL_2025"])),
     "company": (Company, edge("ISSUED_BY")),
     "period": (Period, ...),
-    "accounting_framework": (Optional[str], Field(None, description="'IFRS' | 'US GAAP'")),
+    "accounting_framework": (Optional[str], Field(None, description="'IFRS' | 'US-GAAP' (same spelling as companies/<name>/config.json)")),
     "presentation_currency": (Optional[str], None),
 }
 for _m in MODULES.values():

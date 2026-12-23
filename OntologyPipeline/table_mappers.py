@@ -124,6 +124,44 @@ def statement_from_rows(table: dict) -> Optional[str]:
     return None
 
 
+# v0.7 - cash-flow reconciliation rows. They follow the last activity section ('Cash flows from financing
+# activities') but belong to none of them, so they close any open section and get no prefix (for every company).
+#   Siemens 'Change in cash and cash equivalents', 'Cash and cash equivalents at beginning of period'
+#   HSBC    'Exchange differences in respect of cash ...', 'Cash and cash equivalents at 1 Jan'
+#   Apple   'Increase/(Decrease) in cash, ...', 'Cash, cash equivalents, and restricted cash ..., ending balances'
+CASH_RECONCILIATION_ROW = re.compile(
+    r"^(net\s+)?(increase|decrease|change)\b.{0,40}\bcash\b"
+    r"|^effect\s+of\b.{0,60}\bexchange|^exchange\s+differences\b.{0,40}\bcash"
+    r"|^(less:?\s+)?cash(,|\s+and\b).{0,140}\b(at|as\s+of)\s+(the\s+)?(beginning|end|start|\d{1,2}\s+[a-z]{3})"
+    r"|^cash(,|\s+and\b).{0,140}\b(beginning|ending|opening|closing)\s+balances?",
+    re.I)
+# ... and the balance rows among them are amounts at a point in time, not flows over the year.
+# Opening balance of year Y = the instant at the end of year Y-1 (the IFRS/XBRL convention), so it can be
+# compared with the closing balance printed for Y-1.
+OPENING_BALANCE = re.compile(r"\b(at|as\s+of)\s+(the\s+)?(beginning|start)\b|\bbeginning\s+(balances?|of\s+(the\s+)?(period|year))\b"
+                             r"|\bopening\s+balances?\b|\bat\s+1\s+jan(uary)?\b", re.I)
+CLOSING_BALANCE = re.compile(r"\b(at|as\s+of)\s+(the\s+)?end\b|\bending\s+balances?\b|\bclosing\s+balances?\b"
+                             r"|\bend\s+of\s+(the\s+)?(period|year)\b|\bat\s+31\s+dec(ember)?\b", re.I)
+
+# v0.7 - parser benchmark rule R1: Docling sometimes pushes a note number into the value cell ('4 (1,451)',
+# '17 (594)'). Only accepted when the rest is a grouped or bracketed number, so '1 234' is never split.
+_NOTE_IN_VALUE = re.compile(r"^(?P<note>\d{1,2})\s+(?P<value>\(?\s*-?(?:[$€£]\s?)?\d{1,3}(?:,\d{3})+(?:\.\d+)?\s*\)?"
+                            r"|\(\s*-?(?:[$€£]\s?)?\d+(?:\.\d+)?\s*\))$")
+
+
+# v0.7 - Docling failure mode from the parser benchmark: the first data row is absorbed into the column header,
+# so a header cell holds the column title AND the value (Apple cash flows: 'September 27, 2025 $ 29,943').
+_HEADER_WITH_VALUE = re.compile(r"^(?P<head>.*\b(?:19|20)\d\d)\s+(?P<value>(?:[$€£]\s?)?\(?\s*-?\d[\d,]*(?:\.\d+)?\s*\)?)$")
+# a balance label that ends in a date plus a footnote marker: 'Cash and cash equivalents at 31 Dec 6'
+_DATE_FOOTNOTE = re.compile(r"(\bat\s+\d{1,2}\s+[A-Za-z]{3,9})\s+\d{1,2}$")
+
+
+def split_note_prefix(cell: str) -> Optional[tuple[str, str]]:
+    """'4 (1,451)' -> ('4', '(1,451)'); None when the cell is not 'note + number'."""
+    m = _NOTE_IN_VALUE.match(cell.strip())
+    return (m.group("note"), m.group("value")) if m else None
+
+
 def map_statement_table(
     table: dict, *, company: str, document_id: str, section_path: list[str],
     fy_end, segment: Optional[str] = None, issues: list[str],
@@ -157,6 +195,25 @@ def map_statement_table(
     # Apple-style section rows ('Net sales:') directly above the first data row belong to the body, not the header
     while h > 1 and _cell(grid[h - 1], 0).endswith(":") and not any(_cell(grid[h - 1], i) for i in range(1, ncols)):
         h -= 1
+    # v0.7 - a labelled header row whose cells all end in 'year + number' is a data row Docling merged into the
+    # header (Apple: 'Cash, ..., beginning balances' | 'September 27, 2025 $ 29,943'). Split it back out.
+    recovered = []
+    for r in grid[:h]:
+        cells = {i: _cell(r, i) for i in range(1, ncols) if _cell(r, i)}
+        hits = {i: _HEADER_WITH_VALUE.match(t) for i, t in cells.items()}
+        if _cell(r, 0) and cells and all(hits.values()):
+            head_row = [dict(c) for c in r]
+            data_row = [dict(c) for c in r]
+            head_row[0]["text"] = ""
+            for i, m in hits.items():
+                head_row[i]["text"], data_row[i]["text"] = m.group("head"), m.group("value")
+            recovered.append((r, head_row, data_row))
+    if recovered:
+        new_header = [next((hr for r0, hr, _ in recovered if r0 is r), r) for r in grid[:h]]
+        grid = new_header + [dr for _, _, dr in recovered] + grid[h:]
+        for r0, _, _ in recovered:
+            issues.append(f"{table['self_ref']}: row {_cell(r0, 0)[:60]!r} was merged into the column header by "
+                          f"the parser; values split back out of the header cells (v0.7)")
     header = grid[:h]
     header_text = " ".join(_cell(r, i) for r in header for i in range(ncols))
     currency, scale = _header_info(header_text)
@@ -208,6 +265,8 @@ def map_statement_table(
     section_colon = False
     section = None          # label-only rows ('Basic earnings per share', 'Cash flows from investing ...')
     seen: dict[str, int] = {}
+    first_values: dict[str, tuple] = {}    # name -> printed values, to drop verbatim repeats of a total
+    section_children = 0    # bulleted rows directly under a 'Header:' row ('Attributable to:' / '- ...')
     point_in_time = statement == "financial_position"
     for row in grid[h:]:
         label = _cell(row, 0)
@@ -219,15 +278,34 @@ def map_statement_table(
             section = slug(label)
             section_colon = label.endswith(":")
             parent_label = None
+            section_children = 0
             continue
         dash_child = bool(re.match(r"^[-–•]\s*\S", label))
         is_child = dash_child or label.lower().startswith(("therein", "thereof", "of which"))
+        # v0.7 - rows that do not belong to the open section end it before they are named:
+        #  * cash-flow reconciliation rows after the last activity block (Siemens: 'Change in cash ...',
+        #    'Cash and cash equivalents at beginning of period' were 'cash_flows_from_financing_activities__...')
+        #  * the first plain row after a bulleted 'Header:' block (HSBC: 'Attributable to:' / '- ordinary
+        #    shareholders' / '- non-controlling interests' / 'Profit for the year'). Apple's 'Net sales:' blocks
+        #    hold plain rows, never bullets, so they still close at their 'Total ...' row as before.
+        recon_row = statement == "cash_flows" and bool(CASH_RECONCILIATION_ROW.match(label))
+        if section and not is_child and (recon_row or (section_colon and section_children)):
+            section, section_colon, parent_label, section_children = None, False, None, 0
+        balance = None      # 'opening' / 'closing': a stock printed inside a flow statement
+        if statement != "financial_position":
+            balance = "opening" if OPENING_BALANCE.search(label) else ("closing" if CLOSING_BALANCE.search(label)
+                                                                      else None)
         if dash_child:     # '- interest income 1,2' -> 'interest income' (trailing footnote markers dropped)
             name = slug(re.sub(r"\s+\d(?:,\d)*$", "", label.lstrip("-–• ")))
         else:
-            name = slug(label.split(":", 1)[-1]) if is_child else slug(label)
+            name = slug(label.split(":", 1)[-1]) if is_child else slug(_DATE_FOOTNOTE.sub(r"\1", label))
         if is_child and parent_label:
             name = f"{parent_label}__{name}"
+        elif is_child and section:
+            # bullets directly under 'Attributable to:' are siblings, not children of the first bullet
+            # (v0.6 gave 'ordinary_shareholders_of_the_parent_company__non_controlling_interests')
+            name = f"{section}__{name}"
+            section_children += 1
         else:
             parent_label = name
         if not name:
@@ -244,6 +322,14 @@ def map_statement_table(
         is_share_count = bool(re.search(r"shares used|number of (ordinary |common )?shares|"
                                         r"weighted.average (number of )?(ordinary |common )?shares", lab_ctx))
         per_share = not is_share_count and bool(re.search(r"per (ordinary |common )?share", lab_ctx))
+        # v0.7 - a total printed again with the same figures (HSBC repeats 'Profit for the year' under the
+        # attribution block) is the same fact: keep the first, drop the repeat
+        printed = tuple(_cell(row, i) for i in year_col)
+        if name in first_values and first_values[name] == printed:
+            issues.append(f"{table['self_ref']} p{pages}: '{label}' printed again with identical values - "
+                          f"repeat dropped")
+            continue
+        first_values.setdefault(name, printed)
         # the same label twice in one table (e.g. OCI blocks) cannot be told apart from the row alone
         seen[name] = seen.get(name, 0) + 1
         if seen[name] > 1:
@@ -255,13 +341,20 @@ def map_statement_table(
             unit = ValueUnit.PERCENT if pct else (ValueUnit.PER_SHARE if per_share else
                                                   ValueUnit.COUNT if is_share_count else ValueUnit.CURRENCY)
             seg = segment or "GROUP"
+            # flows cover the fiscal year; stocks are instants. An opening balance of year Y is the instant at
+            # the end of Y-1 (v0.6 stamped both balances with the end of Y and a duration)
+            if balance == "opening":
+                end, instant = _end_date(fy_end, year - 1), True
+            elif balance == "closing":
+                end, instant = col_end.get(col) or _end_date(fy_end, year), True
+            else:
+                end, instant = col_end.get(col) or _end_date(fy_end, year), point_in_time
             out.append(FinancialMetric(
                 company_name=company,
                 metric_key=f"{statement}:{metric_name}|{year}|{seg}|{basis.value}|actual",
                 metric_name=metric_name, reported_label=label, statement=statement,
                 fiscal_year=year,
-                period=Period(fiscal_year=year, end_date=col_end.get(col) or _end_date(fy_end, year),
-                              is_point_in_time=point_in_time),
+                period=Period(fiscal_year=year, end_date=end, is_point_in_time=instant),
                 segment_name=seg, value=value, unit=unit,
                 currency=None if (pct or is_share_count) else currency,
                 scale=1 if (pct or per_share) else (shares_scale if is_share_count else scale),
@@ -275,8 +368,13 @@ def map_statement_table(
             try:
                 v, pct = parse_number(raw)
             except ValueError as e:
-                issues.append(f"{table['self_ref']} p{pages}: '{label}' {year}: {e}")
-                continue
+                note = split_note_prefix(raw)       # R1: '4 (1,451)' = note 4, value (1,451)
+                if not note:
+                    issues.append(f"{table['self_ref']} p{pages}: '{label}' {year}: {e}")
+                    continue
+                v, pct = parse_number(note[1])
+                issues.append(f"{table['self_ref']} p{pages}: '{label}' {year}: note number {note[0]} split off "
+                              f"the value cell {raw!r} (R1)")
             if v is not None:
                 emit(v, pct, year, Basis.REPORTED, name, raw, col=i)
         for i, basis in change_col.items():

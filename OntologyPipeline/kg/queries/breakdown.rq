@@ -1,0 +1,21 @@
+# Q4. A total and its parts: dimension members (Apple net sales by ProductOrServiceAxis) and operating segments,
+# each with its share of the group total for the same element and period.
+# Parameters: ?concept in the VALUES line.
+
+PREFIX abm: <https://example.org/ai-board-member/ontology/>
+
+SELECT ?company ?periodEnd ?part ?value ?total (ROUND(1000 * ?value / ?total) / 10 AS ?pctOfTotal) ?evidence
+WHERE {
+  VALUES ?concept { "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax" "us-gaap:CostOfGoodsAndServicesSold"
+                    "ifrs-full:Revenue" }
+  ?r a abm:AnnualReport ; abm:issuedBy/abm:name ?company ; abm:hasMetric ?m, ?t .
+  ?m abm:standardConcept ?concept ; abm:basis "reported" ; abm:value ?value ; abm:period/abm:endDate ?periodEnd ;
+     abm:source/abm:evidenceId ?evidence .
+  { ?m abm:dimensionMember ?part ; abm:segmentName "GROUP" }
+  UNION
+  { ?m abm:segmentName ?part . FILTER (?part != "GROUP") FILTER NOT EXISTS { ?m abm:dimensionMember ?x } }
+  ?t abm:standardConcept ?concept ; abm:segmentName "GROUP" ; abm:basis "reported" ; abm:conceptMatch "exact" ;
+     abm:value ?total ; abm:period/abm:endDate ?periodEnd ; abm:statement "income_statement" .
+  FILTER NOT EXISTS { ?t abm:dimensionMember ?y }
+}
+ORDER BY ?company ?concept DESC(?periodEnd) ?part

@@ -215,3 +215,69 @@ company's report (for example a subsidiary's) saved under this name."
 - `--skip-identity-check` on `pipeline.py run` maps the report anyway.
 - `python report_identity.py parsed/<doc_id>/<doc_id>.json` checks existing Docling files.
 - Tests: `python tests/test_report_identity.py`.
+
+## What's new in v0.7 (bug fixes, dimension field, KG finished)
+
+All changes are in `table_mappers.py`, `concepts.py`, `verify.py`, `ontology/financials.py`, `concept_maps/`
+and `kg/`. Everything else is unchanged from v0.6.
+
+**Mapper fixes** (`table_mappers.py`)
+
+| # | Bug (v0.6) | Fix |
+|---|---|---|
+| 1 | Opening/closing cash balances had the full-year period (end of Y, duration) | Balance rows (`at beginning/end of period`, `at 1 Jan`, `at 31 Dec`, `beginning/ending balances`) are instants. **Opening balance of Y = instant at the end of Y-1**; `fiscal_year` stays Y. |
+| 2a | Siemens: `cash_flows_from_financing_activities__` glued to the cash reconciliation rows | Reconciliation rows (`Change in cash…`, `Effect of … exchange rates`, `Cash … at beginning/end`, `Less: cash … held for disposal`) close the open section and get no prefix. All companies. |
+| 2b | HSBC: `attributable_to__profit_for_the_year`, `attributable_to__basic/diluted_earnings…`; the bullets became children of the first bullet (`ordinary_shareholders…__non_controlling_interests`) | Bullets directly under `Header:` are siblings (`attributable_to__non_controlling_interests`). The first plain row after them closes the section. A total printed again with identical values (HSBC repeats `Profit for the year`) is dropped and logged. |
+| 2c | Apple: `financing_activities__` on the two reconciliation rows | Same rule as 2a. |
+| new | Apple cash flow: Docling merged the first row (`…beginning balances`) into the column header, so that figure was lost | A labelled header row whose cells end in `year + number` is split back into header + data row (benchmark failure mode). |
+| new | Benchmark rule R1: a note number pushed into a value cell (`17 (594)`, `4 (1,451)`) was an unparseable cell | Split when the rest is a grouped or bracketed number; logged with `(R1)`. Recovers Siemens OCI remeasurements 2025 and HSBC net cash outflow on disposals 2025. |
+| new | HSBC `Cash and cash equivalents at 31 Dec 6`: footnote in the key | Trailing footnote after a date is dropped (`…_at_31_dec`). |
+
+**Concept maps and ontology**
+
+- `FinancialMetric.dimension_axis` / `dimension_member` (bug 4). Optional `axis`, `member` columns in the concept maps.
+  Apple Products / Services (net sales and cost of sales) are now `exact` with `srt:ProductOrServiceAxis` +
+  `us-gaap:ProductMember` / `ServiceMember`, as in Apple's own XBRL.
+- HSBC redemption of preference shares and other equity instruments → `ifrs-full:PaymentsOfOtherEquityInstruments` (`close`);
+  share buy-back keeps `PaymentsToAcquireOrRedeemEntitysShares` (bug 3).
+- Siemens opening cash → `CashAndCashEquivalentsIfDifferentFromStatementOfFinancialPosition` (the opening 9,368 includes
+  cash of disposal groups and equals the prior "at end of period" line, not the balance sheet 9,156).
+- Renamed keys follow the mapper fixes (HSBC 9 rows, Siemens 6, Apple 2 + 1 new). `accounting_framework` spelled `US-GAAP` everywhere.
+- `concepts.py`: warns when an element's period type (instant/duration, IFRS taxonomy) disagrees with the figure;
+  segment and note tables take the instant flag from the element (Siemens segment `total_assets`).
+
+**Checks**
+
+- `verify.py`: opening balance (Y) = closing balance (Y-1); same element at the same date has one value across
+  statements; period type of every element; headline checks ignore dimension members and opening balances.
+- `tests/`: `test_mappers.py` (synthetic tables incl. the Siemens cash-flow page), `test_verify.py`, `test_kg.py`,
+  and `regression_pages.py` (old vs new mapper on 17 real single-page Docling files from the parser benchmark).
+
+**Knowledge graph**: see `kg/README_KG.md` (report-scoped metric nodes, aspect key, restatement policy,
+3 new SHACL rules, five template queries, DuckDB baseline) and `kg/EVIDENCE_ID.md` (contract with Path B).
+
+**Regression result** (`python tests/regression_pages.py <v0.6 folder> <pages folder>`): 676 → 678 metrics,
+646 unchanged. Every one of the 59 changed keys is a fix listed above. Siemens primary statements p43/p44 are
+identical apart from the R1 recovery.
+
+**Re-run needed on the full reports.** The full Docling JSONs (14–17 MB) and the HSBC PDF (10 MB) are over the
+Drive connector's download limit, so `results/` still holds the v0.6 output. To refresh:
+
+```bash
+for f in NYSE_SI_2025 NYSE_HSBC_2025 NASDAQ_AAPL_2025; do
+  python map_report.py <docling folder>/$f.json results_v07/
+  python compare_runs.py results/$f.annual_report.json results_v07/$f.annual_report.json   # expect only the changes above
+  python verify.py results_v07/$f.annual_report.json
+done
+python kg/to_rdf.py results_v07/*.annual_report.json --out kg/out && python kg/validate.py kg/out
+python tests/regression_pages.py <v0.6 folder> tests/pages     # page-level old-vs-new, no full JSONs needed
+python -m pytest tests/
+```
+
+**Data warning (found while testing cross-year graphs).** The `NYSE_SI_2023` / `NYSE_SI_2024` annual_report.json
+files on Drive come from **Siemens Limited (India)** reports: tables headed "Balance Sheet as at 30 September 2024
+(Currency: Indian rupees millions)", standalone and consolidated statements, auditor signature P. N. Parikh. They are
+stored as Siemens Aktiengesellschaft in EUR, and standalone and consolidated figures share keys (68 / 89 merged
+figures). The KG rejects them (466 SHACL violations). Siemens AG history needs the Siemens AG 2023/2024 reports.
+
+**Merged into the per-company layout.** The concept maps are `companies/<name>/concept_map.csv`; HSBC's subtotal rule stays in `companies/hsbc/company.py`. Graph and test dependencies: `pip install rdflib pyshacl duckdb pytest`.

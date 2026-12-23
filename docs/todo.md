@@ -14,8 +14,11 @@ What's next for the app and pipeline, most useful first. Tick items off (`[x]`) 
   "Reuse the Docling file" option have not been tried with a real Google sign-in yet.
 - [ ] **Holdings counts a little short in 2024** ("stated 121, parsed 112" per region in `issues.txt`); 2025 has
   the same kind of gap to check. Look at which subsidiary rows the holdings reader drops.
-- [ ] **Numbers with a space as thousands separator.** NYSE_SI_2024 has "17 687" and "211 9,156" (two cells run
-  together) reported as unparseable in `issues.txt`. Small fix in `table_mappers.py`.
+- [ ] **Re-parse Siemens 2023 and 2024 in Drive.** `Parsed/Siemens/NYSE_SI_2023` and `_2024` (26-27 Nov) were made
+  from the Siemens Limited (India) reports, so their figures are wrong although the app shows them as parsed. In
+  the app choose **Read the PDF again** (reusing the old Docling file is stopped by the currency check).
+- [ ] **Try the knowledge graph (v0.7).** `pip install rdflib pyshacl duckdb pytest`, then `kg/to_rdf.py` and
+  `kg/validate.py` (see `OntologyPipeline/kg/README_KG.md`). Merged but not yet run here.
 
 ## Later
 
@@ -52,3 +55,5 @@ What's next for the app and pipeline, most useful first. Tick items off (`[x]`) 
 - [x] Siemens 2024 segments: the part heading "Combined Management Report for fiscal 2024" was not recognised, so
   the segment tables were skipped. Part headings now also match without a trailing year; NYSE_SI_2024 now has all
   5 segments (335 metrics, was 253) and NYSE_SI_2025 output is byte-identical to before.
+- [x] Pipeline v0.7 (Kartal) merged into the per-company layout: mapper fixes, balance checks, dimension field,
+  knowledge graph and tests. The "17 687" figure was note 17 merged into the value 687, fixed by v0.7.

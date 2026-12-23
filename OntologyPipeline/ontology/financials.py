@@ -56,7 +56,10 @@ class FinancialMetric(BaseModel):
     # The statement is part of the identity because the same label means different things in
     # different statements (income tax is negative in the income statement and added back,
     # positive, in the cash flow statement).
-    model_config = ConfigDict(graph_id_fields=["company_name", "metric_key"])
+    # report_scoped (v0.7, read by kg/to_rdf.py): one node per report, because the same key is printed again in
+    # next year's report as the comparative column and may be restated there. Each report's number keeps its
+    # own node and source; queries pick the latest report or compare them (kg/queries/restatements.rq).
+    model_config = ConfigDict(graph_id_fields=["company_name", "metric_key"], report_scoped=True)
 
     company_name: str = Field(examples=["Siemens", "Apple"])
     metric_key: str = Field(
@@ -76,6 +79,17 @@ class FinancialMetric(BaseModel):
     )
     concept_match: Optional[str] = Field(
         None, description="'exact' | 'close' | 'none' (no standard element) ; None = not mapped yet",
+    )
+    # v0.7 - XBRL-style dimension. Some lines carry the same element as their total and differ only by a member
+    # (Apple 'Products' and 'Services' net sales are both RevenueFromContractWithCustomerExcludingAssessedTax;
+    # the filing separates them with ProductOrServiceAxis). Without these two fields the line and the total
+    # would look like two conflicting values for one concept. Both empty = the element on its own (the total).
+    dimension_axis: Optional[str] = Field(
+        None, description="Taxonomy axis of the dimension, set by the pipeline from concept_maps/",
+        examples=["srt:ProductOrServiceAxis"],
+    )
+    dimension_member: Optional[str] = Field(
+        None, description="Member on that axis", examples=["us-gaap:ProductMember", "us-gaap:ServiceMember"],
     )
     fiscal_year: int
     period: Period

@@ -28,12 +28,11 @@ income_statement,impairment_of_interest_in_associate_8,Impairment of interest in
 income_statement,profit_before_tax,Profit before tax,ifrs-full:ProfitLossBeforeTax,exact,,proposed
 income_statement,tax_expense,Tax expense,ifrs-full:IncomeTaxExpenseContinuingOperations,exact,printed negative,proposed
 income_statement,profit_for_the_year,Profit for the year,ifrs-full:ProfitLoss,exact,,proposed
-income_statement,ordinary_shareholders_of_the_parent_company,- ordinary shareholders of the parent company,ifrs-full:ProfitLossAttributableToOrdinaryEquityHoldersOfParentEntity,close,HSBC splits owners of the parent into ordinary shareholders and other equity holders,proposed
-income_statement,ordinary_shareholders_of_the_parent_company__other_equity_holders,- other equity holders,,none,AT1 / other equity holders,proposed
-income_statement,ordinary_shareholders_of_the_parent_company__non_controlling_interests,- non-controlling interests,ifrs-full:ProfitLossAttributableToNoncontrollingInterests,exact,,proposed
-income_statement,attributable_to__profit_for_the_year,Profit for the year,ifrs-full:ProfitLoss,exact,repeat of profit for the year in the attribution block,proposed
-income_statement,attributable_to__basic_earnings_per_ordinary_share,Basic earnings per ordinary share,ifrs-full:BasicEarningsLossPerShare,exact,"per share, scale 1",proposed
-income_statement,attributable_to__diluted_earnings_per_ordinary_share,Diluted earnings per ordinary share,ifrs-full:DilutedEarningsLossPerShare,exact,"per share, scale 1",proposed
+income_statement,attributable_to__ordinary_shareholders_of_the_parent_company,- ordinary shareholders of the parent company,ifrs-full:ProfitLossAttributableToOrdinaryEquityHoldersOfParentEntity,close,HSBC splits owners of the parent into ordinary shareholders and other equity holders,proposed
+income_statement,attributable_to__other_equity_holders,- other equity holders,,none,AT1 / other equity holders,proposed
+income_statement,attributable_to__non_controlling_interests,- non-controlling interests,ifrs-full:ProfitLossAttributableToNoncontrollingInterests,exact,,proposed
+income_statement,basic_earnings_per_ordinary_share,Basic earnings per ordinary share,ifrs-full:BasicEarningsLossPerShare,exact,"per share, scale 1",proposed
+income_statement,diluted_earnings_per_ordinary_share,Diluted earnings per ordinary share,ifrs-full:DilutedEarningsLossPerShare,exact,"per share, scale 1",proposed
 comprehensive_income,profit_for_the_year,Profit for the year,ifrs-full:ProfitLoss,exact,,proposed
 comprehensive_income,items_that_will_be_reclassified_subsequently_to_profit_or_loss_when_specific_conditions_are_met__debt_instruments_at_fair_value_through_other_comprehensive_income,Debt instruments at fair value through other comprehensive income,ifrs-full:GainsLossesOnFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncomeNetOfTax,close,HSBC net total of the sub-lines,proposed
 comprehensive_income,items_that_will_be_reclassified_subsequently_to_profit_or_loss_when_specific_conditions_are_met__debt_instruments_at_fair_value_through_other_comprehensive_income__fair_value_gains,- fair value gains/(losses),,none,component of the parent line,proposed
@@ -70,10 +69,9 @@ comprehensive_income,items_that_will_not_be_reclassified_subsequently_to_profit_
 comprehensive_income,items_that_will_not_be_reclassified_subsequently_to_profit_or_loss__effects_of_hyperinflation,Effects of hyperinflation,,none,effects of hyperinflation; no exact element,proposed
 comprehensive_income,items_that_will_not_be_reclassified_subsequently_to_profit_or_loss__other_comprehensive_income_for_the_year_net_of_tax,"Other comprehensive income/(expense) for the year, net of tax",ifrs-full:OtherComprehensiveIncome,exact,,proposed
 comprehensive_income,total_comprehensive_income_for_the_year,Total comprehensive income/(expense) for the year,ifrs-full:ComprehensiveIncome,exact,,proposed
-comprehensive_income,ordinary_shareholders_of_the_parent_company,- ordinary shareholders of the parent company,,none,comprehensive income of ordinary shareholders; no exact element,proposed
-comprehensive_income,ordinary_shareholders_of_the_parent_company__other_equity_holders,- other equity holders,,none,other equity holders,proposed
-comprehensive_income,ordinary_shareholders_of_the_parent_company__non_controlling_interests,- non-controlling interests,ifrs-full:ComprehensiveIncomeAttributableToNoncontrollingInterests,exact,,proposed
-comprehensive_income,attributable_to__total_comprehensive_income_for_the_year,Total comprehensive income/(expense) for the year,ifrs-full:ComprehensiveIncome,exact,repeat in the attribution block,proposed
+comprehensive_income,attributable_to__ordinary_shareholders_of_the_parent_company,- ordinary shareholders of the parent company,,none,comprehensive income of ordinary shareholders; no exact element,proposed
+comprehensive_income,attributable_to__other_equity_holders,- other equity holders,,none,other equity holders,proposed
+comprehensive_income,attributable_to__non_controlling_interests,- non-controlling interests,ifrs-full:ComprehensiveIncomeAttributableToNoncontrollingInterests,exact,,proposed
 financial_position,cash_and_balances_at_central_banks,Cash and balances at central banks,ifrs-full:CashAndBankBalancesAtCentralBanks,exact,,proposed
 financial_position,hong_kong_government_certificates_of_indebtedness,Hong Kong Government certificates of indebtedness,,none,Hong Kong note-issuing arrangement; HSBC-specific,proposed
 financial_position,trading_assets,Trading assets,ifrs-full:FinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsHeldForTrading,exact,,proposed
@@ -152,12 +150,12 @@ cash_flows,issue_of_ordinary_share_capital_and_other_equity_instruments,Issue of
 cash_flows,share_buy_back,Share buy-back,ifrs-full:PaymentsToAcquireOrRedeemEntitysShares,exact,share buy-back,proposed
 cash_flows,net_purchases_of_own_shares_for_market_making_and_investment_purposes,Net purchases of own shares for market-making and investment purposes,,none,net purchases of own shares for market-making,proposed
 cash_flows,net_cash_flow_from_change_in_stake_of_subsidiaries,Net cash flow from change in stake of subsidiaries,,none,change in stake of subsidiaries,proposed
-cash_flows,redemption_of_preference_shares_and_other_equity_instruments,Redemption of preference shares and other equity instruments,ifrs-full:PaymentsToAcquireOrRedeemEntitysShares,close,redemption of preference shares and other equity instruments,proposed
+cash_flows,redemption_of_preference_shares_and_other_equity_instruments,Redemption of preference shares and other equity instruments,ifrs-full:PaymentsOfOtherEquityInstruments,close,redemption of preference shares and AT1 instruments; share buy-backs keep PaymentsToAcquireOrRedeemEntitysShares (v0.7),proposed
 cash_flows,subordinated_loan_capital_issued,Subordinated loan capital issued,ifrs-full:ProceedsFromIssueOfSubordinatedLiabilities,exact,,proposed
 cash_flows,subordinated_loan_capital_repaid_5,Subordinated loan capital repaid 5,ifrs-full:RepaymentsOfSubordinatedLiabilities,exact,,proposed
 cash_flows,dividends_paid_to_shareholders_of_the_parent_company_and_non_controlling_interests,Dividends paid to shareholders of the parent company and non-controlling interests,ifrs-full:DividendsPaidClassifiedAsFinancingActivities,close,includes dividends to non-controlling interests,proposed
 cash_flows,net_cash_from_financing_activities,Net cash from financing activities,ifrs-full:CashFlowsFromUsedInFinancingActivities,exact,,proposed
 cash_flows,net_decrease_in_cash_and_cash_equivalents,Net decrease in cash and cash equivalents,ifrs-full:IncreaseDecreaseInCashAndCashEquivalentsBeforeEffectOfExchangeRateChanges,exact,,proposed
-cash_flows,cash_and_cash_equivalents_at_1_jan,Cash and cash equivalents at 1 Jan,ifrs-full:CashAndCashEquivalents,exact,opening balance (1 Jan),proposed
+cash_flows,cash_and_cash_equivalents_at_1_jan,Cash and cash equivalents at 1 Jan,ifrs-full:CashAndCashEquivalents,exact,opening balance: instant at 31 Dec of the prior year (v0.7),proposed
 cash_flows,exchange_differences_in_respect_of_cash_and_cash_equivalents,Exchange differences in respect of cash and cash equivalents,ifrs-full:EffectOfExchangeRateChangesOnCashAndCashEquivalents,exact,,proposed
-cash_flows,cash_and_cash_equivalents_at_31_dec_6,Cash and cash equivalents at 31 Dec 6,ifrs-full:CashAndCashEquivalents,exact,closing balance (31 Dec),proposed
+cash_flows,cash_and_cash_equivalents_at_31_dec,Cash and cash equivalents at 31 Dec 6,ifrs-full:CashAndCashEquivalents,exact,closing balance: instant at 31 Dec (v0.7),proposed

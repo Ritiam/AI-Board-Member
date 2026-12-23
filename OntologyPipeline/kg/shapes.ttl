@@ -1,0 +1,224 @@
+# SHACL shapes for the AI board member knowledge graph (first set).
+#   python kg/validate.py kg/out
+#
+# Severity:  sh:Violation = the graph is wrong and must not be used as is
+#            sh:Warning   = probably fine, but a person should look (listed, does not fail the run)
+#
+# Each shape targets a class from the ontology package (abm:<ClassName>). Shapes for modules that are
+# switched off simply find no targets, so nothing here needs to change when config.py changes.
+
+@prefix sh:   <http://www.w3.org/ns/shacl#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix abm:  <https://example.org/ai-board-member/ontology/> .
+
+# Prefix declaration used by the SPARQL-based constraints below
+abm: a owl:Ontology ;
+    sh:declare [ sh:prefix "abm" ; sh:namespace "https://example.org/ai-board-member/ontology/"^^xsd:anyURI ] .
+
+# --------------------------------------------------------------------------- 1. Report root
+abm:AnnualReportShape a sh:NodeShape ;
+    sh:targetClass abm:AnnualReport ;
+    sh:property [ sh:path abm:documentId ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ] ;
+    sh:property [ sh:path abm:issuedBy ; sh:minCount 1 ; sh:maxCount 1 ; sh:class abm:Company ;
+                  sh:message "A report must be issued by exactly one company" ] ;
+    sh:property [ sh:path abm:period ; sh:minCount 1 ; sh:maxCount 1 ; sh:class abm:Period ] ;
+    sh:property [ sh:path abm:accountingFramework ; sh:maxCount 1 ; sh:in ( "IFRS" "US-GAAP" ) ] .
+
+abm:CompanyShape a sh:NodeShape ;
+    sh:targetClass abm:Company ;
+    sh:property [ sh:path abm:name ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ] ;
+    sh:property [ sh:path abm:country ; sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:message "Company identity is name + country; exactly one country is required" ] .
+
+abm:PeriodShape a sh:NodeShape ;
+    sh:targetClass abm:Period ;
+    sh:property [ sh:path abm:fiscalYear ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:integer ;
+                  sh:minInclusive 1990 ; sh:maxInclusive 2100 ] ;
+    sh:property [ sh:path abm:endDate ; sh:maxCount 1 ; sh:datatype xsd:date ] .
+
+# --------------------------------------------------------------------------- 2. Financial figures
+abm:FinancialMetricShape a sh:NodeShape ;
+    sh:targetClass abm:FinancialMetric ;
+    # maxCount 1 on value also catches identity collisions: two different figures that received the
+    # same IRI (same company + metric_key) would show up here as a metric with two values.
+    sh:property [ sh:path abm:value ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:decimal ;
+                  sh:message "A figure must have exactly one value (two values = two facts merged into one node)" ] ;
+    sh:property [ sh:path abm:metricKey ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path abm:statement ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path abm:fiscalYear ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:integer ] ;
+    sh:property [ sh:path abm:segmentName ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path abm:period ; sh:minCount 1 ; sh:maxCount 1 ; sh:class abm:Period ] ;
+    sh:property [ sh:path abm:source ; sh:minCount 1 ; sh:maxCount 1 ; sh:class abm:SourceRef ;
+                  sh:message "Every figure must point to exactly one source" ] ;
+    sh:property [ sh:path abm:unit ; sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:in ( "currency" "percent" "ratio" "count" "currency_per_share" "other" ) ] ;
+    sh:property [ sh:path abm:scale ; sh:minCount 1 ; sh:maxCount 1 ; sh:in ( 1 1000 1000000 1000000000 ) ] ;
+    sh:property [ sh:path abm:basis ; sh:maxCount 1 ; sh:in ( "reported" "comparable" "adjusted" "pro_forma" ) ] ;
+    sh:property [ sh:path abm:kind ; sh:maxCount 1 ; sh:in ( "actual" "target" "guidance" ) ] ;
+    sh:property [ sh:path abm:currency ; sh:maxCount 1 ; sh:pattern "^[A-Z]{3}$" ] ;
+    sh:property [ sh:path abm:conceptMatch ; sh:maxCount 1 ; sh:in ( "exact" "close" "none" ) ] ;
+    sh:property [ sh:path abm:standardConcept ; sh:maxCount 1 ; sh:pattern "^(ifrs-full|us-gaap):[A-Za-z0-9]+$" ] ;
+
+    # money needs a currency
+    sh:sparql [
+        sh:message "Currency figure without a currency code" ;
+        sh:prefixes abm: ;
+        sh:select """
+            SELECT $this WHERE {
+                $this abm:unit ?u .
+                FILTER (?u IN ("currency", "currency_per_share"))
+                FILTER NOT EXISTS { $this abm:currency ?c }
+            }""" ] ;
+
+    # a match decision of exact/close must name the concept it matched
+    sh:sparql [
+        sh:message "concept_match is exact/close but no standard concept is given" ;
+        sh:prefixes abm: ;
+        sh:select """
+            SELECT $this WHERE {
+                $this abm:conceptMatch ?cm .
+                FILTER (?cm IN ("exact", "close"))
+                FILTER NOT EXISTS { $this abm:standardConcept ?c }
+            }""" ] ;
+
+    # the metric's own fiscal year and its period must agree
+    sh:sparql [
+        sh:message "fiscal_year differs from period.fiscal_year" ;
+        sh:prefixes abm: ;
+        sh:select """
+            SELECT $this WHERE {
+                $this abm:fiscalYear ?y ; abm:period/abm:fiscalYear ?py .
+                FILTER (?y != ?py)
+            }""" ] .
+
+# "The graph does not mix up facts" (v0.7). Both rules join on abm:aspectKey, written by kg/to_rdf.py:
+#   element | member | segment | basis | kind | period end | I or D
+# Flows: two figures of one report with the same aspect key and statement but different values. A warning:
+# usually a component tagged with its total's element (a 'close' match). The member is part of the key, so
+# Apple 'Products' (ProductMember) is no longer compared with 'Total net sales' (no member).
+abm:ConflictingFiguresShape a sh:NodeShape ;
+    sh:targetClass abm:AnnualReport ;
+    sh:severity sh:Warning ;
+    sh:sparql [
+        sh:message "Two flows with the same aspect key and statement differ: {?value} vs {?other}" ;
+        sh:prefixes abm: ;
+        sh:select """
+            SELECT $this ?value ?other WHERE {
+                { SELECT $this ?value ?other WHERE {   # sub-select first: keeps rdflib's join order sane
+                    $this abm:hasMetric ?value . ?value abm:aspectKey ?k . ?other abm:aspectKey ?k .
+                    FILTER (STRENDS(?k, "|D") && STR(?value) < STR(?other)) } }
+                ?value abm:statement ?st ; abm:value ?v ; abm:scale ?sc .
+                ?other abm:statement ?st ; abm:value ?v2 ; abm:scale ?sc2 .
+                FILTER (?v * ?sc != ?v2 * ?sc2)
+                $this abm:hasMetric ?other .
+            }""" ] .
+
+# Stocks (v0.7, opening-balance rule). A balance is one number at one date, wherever it is printed: the opening
+# balance of year Y in the cash flow statement, the closing balance of Y-1 in the same table, and the balance
+# sheet line must agree. Same report, both matches 'exact', any statement. A violation: either a parsing error
+# or a wrong concept-map entry (v0.6 mapped Siemens' opening cash incl. disposal groups to CashAndCashEquivalents).
+abm:BalanceConsistencyShape a sh:NodeShape ;
+    sh:targetClass abm:AnnualReport ;
+    sh:sparql [
+        sh:message "Same element, member and date but different values (opening vs prior closing, or cash flow vs balance sheet): {?value} vs {?other}" ;
+        sh:prefixes abm: ;
+        sh:select """
+            SELECT $this ?value ?other WHERE {
+                { SELECT $this ?value ?other WHERE {
+                    $this abm:hasMetric ?value . ?value abm:aspectKey ?k . ?other abm:aspectKey ?k .
+                    FILTER (STRENDS(?k, "|I") && STR(?value) < STR(?other)) } }
+                ?value abm:conceptMatch "exact" ; abm:value ?v ; abm:scale ?sc .
+                ?other abm:conceptMatch "exact" ; abm:value ?v2 ; abm:scale ?sc2 .
+                FILTER (ABS(?v * ?sc - ?v2 * ?sc2) > ?sc)
+                $this abm:hasMetric ?other .
+            }""" ] .
+
+# Period type (v0.7). The taxonomy says whether an element is a stock (instant) or a flow (duration); the
+# figure's period must agree. Needs kg/out/ontology.ttl (validate.py loads it next to each graph).
+# This is the rule that flags v0.6's cash balances, which were stamped as full-year durations.
+abm:PeriodTypeShape a sh:NodeShape ;
+    sh:targetClass abm:FinancialMetric ;
+    sh:sparql [
+        sh:message "Element period type is {?pt} but the figure's period has isPointInTime {?inst}" ;
+        sh:prefixes abm: ;
+        sh:select """
+            SELECT $this ?pt ?inst WHERE {
+                $this abm:standardConceptIri ?e ; abm:period/abm:isPointInTime ?inst .
+                ?e abm:periodType ?pt .
+                FILTER ((?pt = "instant" && ?inst = false) || (?pt = "duration" && ?inst = true))
+            }""" ] .
+
+# Dimension (v0.7): a member needs its axis.
+abm:DimensionShape a sh:NodeShape ;
+    sh:targetSubjectsOf abm:dimensionMember ;
+    sh:property [ sh:path abm:dimensionAxis ; sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:message "A dimension member without its axis" ] ;
+    sh:property [ sh:path abm:standardConcept ; sh:minCount 1 ;
+                  sh:message "A dimension member qualifies an element; the element is missing" ] .
+
+# --------------------------------------------------------------------------- 3. Provenance
+abm:SourceRefShape a sh:NodeShape ;
+    sh:targetClass abm:SourceRef ;
+    sh:property [ sh:path abm:documentId ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path abm:pages ; sh:minCount 1 ; sh:datatype xsd:integer ; sh:minInclusive 1 ;
+                  sh:message "A source must name at least one PDF page (1-based)" ] ;
+    sh:property [ sh:path abm:doclingRef ; sh:maxCount 1 ; sh:pattern "^#/(tables|texts|groups|pictures)/[0-9]+$" ] ;
+    # evidence-ID contract (kg/EVIDENCE_ID.md): <document_id>/p<page>/<docling ref or ->
+    sh:property [ sh:path abm:evidenceId ; sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:pattern "^[A-Za-z0-9_.-]+/p[0-9]+/(#/(tables|texts|groups|pictures)/[0-9]+|-)$" ;
+                  sh:message "evidenceId does not follow <document_id>/p<page>/<docling_ref> (kg/EVIDENCE_ID.md)" ] ;
+    sh:property [ sh:path abm:fromReport ; sh:minCount 1 ; sh:maxCount 1 ; sh:class abm:AnnualReport ] ;
+    sh:sparql [
+        sh:message "Source names a different document than the report it belongs to, or its evidenceId does not start with the document and first page" ;
+        sh:prefixes abm: ;
+        sh:select """
+            SELECT $this WHERE {
+                $this abm:documentId ?d ; abm:fromReport/abm:documentId ?rd ; abm:evidenceId ?e .
+                FILTER (?d != ?rd || !STRSTARTS(?e, CONCAT(?d, "/p")))
+            }""" ] .
+
+# --------------------------------------------------------------------------- 4. Governance
+abm:BoardMembershipShape a sh:NodeShape ;
+    sh:targetClass abm:BoardMembership ;
+    sh:property [ sh:path abm:isHeldBy ; sh:minCount 1 ; sh:maxCount 1 ; sh:class abm:Person ;
+                  sh:message "A board seat is held by exactly one person" ] ;
+    sh:property [ sh:path abm:bodyKey ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path abm:source ; sh:maxCount 1 ; sh:class abm:SourceRef ] ;
+    sh:sparql [
+        sh:message "person_name does not match the member's full name" ;
+        sh:prefixes abm: ;
+        sh:select """
+            SELECT $this WHERE {
+                $this abm:personName ?n ; abm:isHeldBy/abm:fullName ?fn .
+                FILTER (?n != ?fn)
+            }""" ] .
+
+abm:PersonShape a sh:NodeShape ;
+    sh:targetClass abm:Person ;
+    sh:property [ sh:path abm:fullName ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path abm:dateOfBirth ; sh:maxCount 1 ; sh:datatype xsd:date ;
+                  sh:message "Two birth dates for one person: probably two people merged by name" ] .
+
+abm:MeetingAttendanceShape a sh:NodeShape ;
+    sh:targetClass abm:MeetingAttendance ;
+    sh:sparql [
+        sh:message "Attended more meetings than were held" ;
+        sh:prefixes abm: ;
+        sh:select """
+            SELECT $this WHERE { $this abm:attended ?a ; abm:held ?h . FILTER (?a > ?h) }""" ] .
+
+# --------------------------------------------------------------------------- 5. Ownership and ratings
+abm:OwnershipShape a sh:NodeShape ;
+    sh:targetClass abm:Ownership ;
+    sh:property [ sh:path abm:ownsStakeIn ; sh:minCount 1 ; sh:maxCount 1 ; sh:class abm:Company ] ;
+    sh:property [ sh:path abm:percentage ; sh:maxCount 1 ; sh:datatype xsd:decimal ;
+                  sh:minInclusive 0 ; sh:maxInclusive 100 ] ;
+    sh:property [ sh:path abm:source ; sh:minCount 1 ; sh:maxCount 1 ; sh:class abm:SourceRef ] .
+
+abm:CreditRatingRecordShape a sh:NodeShape ;
+    sh:targetClass abm:CreditRatingRecord ;
+    sh:property [ sh:path abm:isIssuedBy ; sh:minCount 1 ; sh:maxCount 1 ; sh:class abm:Company ] ;
+    sh:property [ sh:path abm:rating ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path abm:source ; sh:minCount 1 ; sh:maxCount 1 ; sh:class abm:SourceRef ] .
