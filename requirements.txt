@@ -11,3 +11,6 @@ rdflib
 pyshacl
 duckdb
 pytest
+# MCP server and chat
+mcp
+anthropic

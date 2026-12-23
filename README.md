@@ -281,3 +281,28 @@ stored as Siemens Aktiengesellschaft in EUR, and standalone and consolidated fig
 figures). The KG rejects them (466 SHACL violations). Siemens AG history needs the Siemens AG 2023/2024 reports.
 
 **Merged into the per-company layout.** The concept maps are `companies/<name>/concept_map.csv`; HSBC's subtotal rule stays in `companies/hsbc/company.py`. Graph and test dependencies: `pip install rdflib pyshacl duckdb pytest`.
+
+## MCP server and chat
+
+`OntologyPipeline/mcp_server.py` serves the parsed reports as five read-only tools, answered from the knowledge
+graph: `list_entities`, `get_metric`, `compare_periods`, `get_evidence`, `list_flags`. It reads
+`results/` and `parsed/` (or `$ABM_DATA`). Restart it after parsing a new report.
+
+**Claude Desktop** (no API key needed): Settings -> Developer -> Edit Config, add this, then restart Claude Desktop.
+Use your own project path.
+
+```json
+{
+  "mcpServers": {
+    "ai-board-member": {
+      "command": "C:\\path\\to\\AI-Board-Member\\.venv\\Scripts\\python.exe",
+      "args": ["C:\\path\\to\\AI-Board-Member\\OntologyPipeline\\mcp_server.py"]
+    }
+  }
+}
+```
+
+**The app's chat** (`App/chat.py`) connects to the same server and lets Claude use the tools. It needs Claude API
+access: set `ANTHROPIC_API_KEY`, or sign in with `ant auth login`, then start the app. `CHAT_MODEL` changes the
+model. Questions and the looked-up figures and report text are sent to the Claude API.
+

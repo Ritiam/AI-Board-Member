@@ -5,10 +5,9 @@ What's next for the app and pipeline, most useful first. Tick items off (`[x]`) 
 
 ## Next up
 
-- [ ] **Connect the chat to the parsed reports.** The chat screen exists (`/`, `App/static/chat.js`) but only gives
-  placeholder replies. Build a backend route that answers from a company's parsed files (`annual_report.json`,
-  `chunks.jsonl`) with the Claude API, and shows page references. Start with one report at a time; the company can
-  be picked or worked out from the question.
+- [ ] **Try the chat with a real API key.** Built and tested with a stand-in model only.
+- [ ] **Knowledge graph gaps** (see the knowledge graph gaps report): Apple and HSBC segments first, then the Siemens
+  Five-Year Summary and debt.
 - [ ] **Try a full parse from the app, signed in.** The pipeline has run on a real report from the command line
   (see Done), but the app's download -> parse -> upload to `Parsed/` path, the Stop button and the new
   "Reuse the Docling file" option have not been tried with a real Google sign-in yet.
@@ -17,9 +16,6 @@ What's next for the app and pipeline, most useful first. Tick items off (`[x]`) 
 - [ ] **Re-parse Siemens 2023 and 2024 in Drive.** `Parsed/Siemens/NYSE_SI_2023` and `_2024` (26-27 Nov) were made
   from the Siemens Limited (India) reports, so their figures are wrong although the app shows them as parsed. In
   the app choose **Read the PDF again** (reusing the old Docling file is stopped by the currency check).
-- [ ] **Try the knowledge graph (v0.7).** `pip install rdflib pyshacl duckdb pytest`, then `kg/to_rdf.py` and
-  `kg/validate.py` (see `OntologyPipeline/kg/README_KG.md`). Merged but not yet run here.
-
 ## Later
 
 - [ ] **"Parse all missing years" for a company.** Siemens has 16 years of reports; a queue that parses the missing
@@ -57,3 +53,4 @@ What's next for the app and pipeline, most useful first. Tick items off (`[x]`) 
   5 segments (335 metrics, was 253) and NYSE_SI_2025 output is byte-identical to before.
 - [x] Pipeline v0.7 (Kartal) merged into the per-company layout: mapper fixes, balance checks, dimension field,
   knowledge graph and tests. The "17 687" figure was note 17 merged into the value 687, fixed by v0.7.
+- [x] MCP server (five tools on the knowledge graph) and the app's chat on top of it (`App/chat.py`).

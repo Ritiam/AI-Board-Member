@@ -17,6 +17,7 @@ import drive_auth
 from config import HOST, PORT, REDIRECT_URI, TARGET_PATH
 from config import PARSED_PATH, PIPELINE_DIR
 sys.path.insert(0, str(PIPELINE_DIR))                          # pipeline.py (found by config.py)
+import chat as chat_mod
 import jobs as jobs_mod
 import pipeline
 from drive_io import get_or_create_folder
@@ -119,14 +120,15 @@ SIGN_IN = ('<div class="hero"><img src="/static/icon-192.png" alt=""><h1>Welcome
            '<p class="sub">Sign in with your Google account to chat about the annual reports and parse them from Drive.</p>'
            '<a class="btn primary big" href="/auth/login">Sign in with Google</a></div>')
 
-# The chat screen. Only the screen for now: static/chat.js answers with a fixed "not connected yet" reply.
-SUGGESTIONS = ["Summarise Siemens' 2025 results", "Compare Apple and HSBC revenue", "Who sits on the Siemens board?"]
+# The chat screen. static/chat.js sends the conversation to /api/chat (chat.py).
+SUGGESTIONS = ["Summarise Siemens' 2025 results", "Compare Apple and HSBC total assets",
+               "What is flagged for review in Apple's report?"]
 CHAT_PAGE = f"""<section class="chatpage">
   <div class="chat-log" id="chat-log" aria-live="polite">
     <div class="chat-empty" id="chat-empty">
       <div class="chat-mark">{ICON_CHAT}</div>
       <h1>Ask the board assistant</h1>
-      <p class="sub">Questions about the companies' annual reports. The assistant isn't connected yet.</p>
+      <p class="sub">Questions about the companies' annual reports. Figures come with their page.</p>
       <div class="suggestions">{"".join(f'<button class="suggestion" type="button">{html.escape(q)}</button>' for q in SUGGESTIONS)}</div>
     </div>
   </div>
@@ -134,7 +136,7 @@ CHAT_PAGE = f"""<section class="chatpage">
     <textarea id="chat-input" rows="1" placeholder="Ask about a report..." aria-label="Message"></textarea>
     <button class="send" id="chat-send" type="submit" aria-label="Send" disabled>{ICON_SEND}</button>
   </form>
-  <p class="chat-foot">Preview: answers are placeholders until the assistant is connected.</p>
+  <p class="chat-foot">Answers come from the parsed reports. Check important figures on the cited page.</p>
 </section>"""
 
 
@@ -318,6 +320,19 @@ def parse_check(request: Request, doc_id: str):
     st = pipeline.company_status(doc_id)
     return {"state": st.state, "problems": st.problems, "notes": st.notes,
             "running": JOBS.is_running(doc_id), "has_write": drive_auth.has_write(creds)}
+
+
+@app.post("/api/chat")
+async def chat_api(request: Request):
+    if not _user(request)[1]:
+        return _err(401, "Not signed in")
+    try:
+        body = await request.json()
+        return await chat_mod.answer(list(body["messages"]))
+    except (ValueError, KeyError, TypeError):
+        return _err(400, "Bad chat request")
+    except chat_mod.ChatUnavailable as e:
+        return _err(503, str(e))
 
 
 @app.post("/api/parse/start")

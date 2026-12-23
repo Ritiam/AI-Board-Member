@@ -246,6 +246,7 @@ dialog h3 { margin: 0 0 10px; font-size: 17px; }
 .msg { max-width: 80%; padding: 10px 14px; border-radius: 16px; font-size: 14.5px; white-space: pre-wrap; word-wrap: break-word;
        animation: pop .18s ease-out; }
 .msg.bot { align-self: flex-start; background: var(--surface); border: 1px solid var(--border); border-bottom-left-radius: 5px; }
+.msg.pending { color: var(--muted); }
 .msg.user { align-self: flex-end; background: var(--user-bubble); color: var(--user-ink); border-bottom-right-radius: 5px; }
 @keyframes pop { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
 .chat-form { display: flex; align-items: flex-end; gap: 8px; padding: 8px; border-radius: 16px; background: var(--surface);
