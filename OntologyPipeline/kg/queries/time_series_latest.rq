@@ -1,0 +1,25 @@
+# Q2. Time series of one element for one company, "as currently reported": when several reports print the
+# same fact (same aspect key: element, member, segment, basis, kind, period end), the latest report wins.
+# This is the restatement policy of kg/README_KG.md in query form. Older values stay in the graph.
+# Parameters: ?company and ?concept in the VALUES lines.
+
+PREFIX abm: <https://example.org/ai-board-member/ontology/>
+
+SELECT DISTINCT ?company ?periodEnd ?value ?scale ?fromReport ?reportsPrinting ?evidence
+WHERE {
+  VALUES ?company { "HSBC Holdings plc" "Apple Inc." "Siemens Aktiengesellschaft" }
+  VALUES ?concept { "ifrs-full:CashAndCashEquivalents" "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents" }
+  {
+    # latest report year per (company, aspect key)
+    SELECT ?company ?k (MAX(?ry) AS ?latest) (COUNT(DISTINCT ?r) AS ?reportsPrinting) WHERE {
+      ?r a abm:AnnualReport ; abm:issuedBy/abm:name ?company ; abm:period/abm:fiscalYear ?ry ; abm:hasMetric ?m .
+      ?m abm:aspectKey ?k .
+    } GROUP BY ?company ?k
+  }
+  ?r2 a abm:AnnualReport ; abm:issuedBy/abm:name ?company ; abm:period/abm:fiscalYear ?latest ;
+      abm:documentId ?fromReport ; abm:hasMetric ?m2 .
+  ?m2 abm:aspectKey ?k ; abm:standardConcept ?concept ; abm:conceptMatch "exact" ; abm:segmentName "GROUP" ;
+      abm:value ?value ; abm:scale ?scale ; abm:period/abm:endDate ?periodEnd ; abm:source/abm:evidenceId ?evidence .
+  FILTER NOT EXISTS { ?m2 abm:dimensionMember ?member }
+}
+ORDER BY ?company DESC(?periodEnd) ?evidence

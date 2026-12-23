@@ -1,0 +1,4 @@
+#/tables/11: several units mentioned [1000, 1000000]; used the first (1,000,000, from text above table). Rows in another unit (share counts) are handled separately.
+#/tables/13: several units mentioned [1000, 1000000]; used the first (1,000,000, from text above table). Rows in another unit (share counts) are handled separately.
+#/tables/14 p[35]: table in statement pages not mapped (kind=changes_in_equity, heading="CONSOLIDATED STATEMENTS OF SHAREHOLDERS' EQUITY")
+#/tables/15: row 'Cash, cash equivalents, and restricted cash and cash equival' was merged into the column header by the parser; values split back out of the header cells (v0.7)

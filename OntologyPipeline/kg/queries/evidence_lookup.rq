@@ -1,0 +1,18 @@
+# Q5. Path A <-> Path B join. Path B retrieves text chunks whose IDs follow the evidence-ID contract
+# (kg/EVIDENCE_ID.md): <document_id>/p<page>/<docling_ref>. Given one or more chunk IDs, return every
+# structured fact extracted from the same table, so an answer can cite the number and the chunk together.
+# Parameters: the evidence IDs in the VALUES line (a page prefix such as "NYSE_HSBC_2025/p270/" also works
+# with the STRSTARTS variant below).
+
+PREFIX abm: <https://example.org/ai-board-member/ontology/>
+
+SELECT ?evidence ?statement ?label ?year ?value ?scale ?concept ?match
+WHERE {
+  VALUES ?wanted { "NYSE_HSBC_2025/p270/" "NASDAQ_AAPL_2025/p32/" }
+  ?s abm:evidenceId ?evidence .
+  FILTER STRSTARTS(?evidence, ?wanted)          # page prefix; use FILTER (?evidence = ?wanted) for an exact chunk ID
+  ?m abm:source ?s ; abm:statement ?statement ; abm:reportedLabel ?label ; abm:fiscalYear ?year ;
+     abm:value ?value ; abm:scale ?scale .
+  OPTIONAL { ?m abm:standardConcept ?concept ; abm:conceptMatch ?match }
+}
+ORDER BY ?evidence ?statement ?label DESC(?year)

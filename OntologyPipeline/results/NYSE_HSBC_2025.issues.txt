@@ -1,0 +1,7 @@
+#/tables/277 p[264]: 'Profit for the year' printed again with identical values - repeat dropped
+#/tables/278 p[265]: 'Total comprehensive income/(expense) for the year' printed again with identical values - repeat dropped
+#/tables/280 p[267]: table in statement pages not mapped (kind=changes_in_equity, heading='Consolidated statement of changes in equity')
+#/tables/281 p[268]: table in statement pages not mapped (kind=changes_in_equity, heading='Consolidated statement of changes in equity (continued)')
+#/tables/282 p[269]: table in statement pages not mapped (kind=changes_in_equity, heading='Consolidated statement of changes in equity (continued)')
+#/tables/283 p[270]: 'Net cash outflow on acquisition/disposal of subsidiaries, businesses, associates and joint ventures' 2025: note number 4 split off the value cell '4 (1,451)' (R1)
+#/tables/284 p[271]: table in statement pages not mapped (kind=notes, heading='for the year ended 31 December 2025')

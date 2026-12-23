@@ -2,8 +2,12 @@
 import os
 from pathlib import Path
 
-# Read-only access to Drive. Nothing in the app can change or delete files.
-SCOPES = ["https://www.googleapis.com/auth/drive.readonly"]
+# Two levels of Drive access. Everyone starts read-only; the first time you press "parse" the app asks
+# for the full scope (needed to upload the parsed files), once. Google remembers it afterwards.
+SCOPE_READ = "https://www.googleapis.com/auth/drive.readonly"
+SCOPE_WRITE = "https://www.googleapis.com/auth/drive"
+SCOPES = [SCOPE_READ]
+SCOPES_WRITE = [SCOPE_WRITE]
 
 # OAuth client downloaded from Google Cloud Console (Clients -> your Web application client -> Download JSON).
 # Keep it in the project root; it is listed in .gitignore.
@@ -35,3 +39,17 @@ PARSED_ITEMS = [
     ("Markdown", "{id}.md",   False),
     ("Tables", "{id}_tables", True),
 ]
+
+def _find_pipeline() -> Path:
+    """The folder that holds pipeline.py. Set PIPELINE_DIR to choose it; otherwise look in the folder above the app
+    and then in its sibling folders (e.g. Project/App next to Project/OntologyPipeline)."""
+    if os.environ.get("PIPELINE_DIR"):
+        return Path(os.environ["PIPELINE_DIR"]).resolve()
+    here = Path(__file__).resolve().parent
+    for base in (here.parent, *sorted(p for p in here.parent.iterdir() if p.is_dir() and not p.name.startswith("."))):
+        if (base / "pipeline.py").exists():
+            return base
+    return here.parent
+
+
+PIPELINE_DIR = _find_pipeline()

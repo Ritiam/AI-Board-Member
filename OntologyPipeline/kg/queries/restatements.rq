@@ -1,0 +1,21 @@
+# Q3. Restatements: the same fact (same company and aspect key) printed with different values in two reports.
+# The later report is the restated figure. Both stay in the graph, each in its own report's named graph and
+# with its own source page. Empty result = nothing restated (or only one report per company loaded).
+
+PREFIX abm: <https://example.org/ai-board-member/ontology/>
+
+SELECT ?company ?aspect ?oldReport ?oldValue ?newReport ?newValue ?scale ?oldEvidence ?newEvidence
+WHERE {
+  # pairs of figures with the same aspect key first (a sub-select, so rdflib evaluates it before the rest;
+  # as one flat pattern rdflib picks a poor join order and the query takes ~100x longer)
+  { SELECT ?a ?b ?aspect WHERE { ?a abm:aspectKey ?aspect . ?b abm:aspectKey ?aspect . FILTER (?a != ?b) } }
+  ?a abm:value ?oldValue ; abm:scale ?scale ; abm:source ?sa .
+  ?b abm:value ?newValue ; abm:scale ?scale ; abm:source ?sb .
+  FILTER (?oldValue != ?newValue)
+  ?sa abm:evidenceId ?oldEvidence .  ?sb abm:evidenceId ?newEvidence .     # no property paths: slow in rdflib
+  ?ra abm:hasMetric ?a ; abm:issuedBy ?co ; abm:documentId ?oldReport ; abm:period ?pa .  ?pa abm:fiscalYear ?ya .
+  ?rb abm:hasMetric ?b ; abm:issuedBy ?co ; abm:documentId ?newReport ; abm:period ?pb .  ?pb abm:fiscalYear ?yb .
+  FILTER (?ya < ?yb)
+  ?co abm:name ?company .
+}
+ORDER BY ?company ?aspect

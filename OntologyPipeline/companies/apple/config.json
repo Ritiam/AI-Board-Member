@@ -1,0 +1,51 @@
+{
+  "keys": [
+    "AAPL"
+  ],
+  "name": "Apple Inc.",
+  "short_name": "Apple",
+  "ticker": "AAPL",
+  "country": "United States",
+  "currency": "USD",
+  "framework": "US-GAAP",
+  "fiscal_year_end": {
+    "type": "last_weekday",
+    "weekday": "saturday",
+    "month": 9
+  },
+  "default_part": "report_body",
+  "part_titles": {
+    "item 1. business": [
+      "business",
+      "group"
+    ],
+    "item 1a. risk factors": [
+      "risk_factors",
+      "group"
+    ],
+    "item 7. management's discussion and analysis of financial condition and results of operations": [
+      "management_report",
+      "group"
+    ],
+    "item 8. financial statements and supplementary data": [
+      "consolidated_financial_statements",
+      "group"
+    ],
+    "item 9. changes in and disagreements with accountants on accounting and financial disclosure": [
+      "other_items",
+      "group"
+    ]
+  },
+  "extractors": {
+    "primary_statements": {
+      "by": "pages",
+      "pages": [
+        [
+          32,
+          36
+        ]
+      ],
+      "note": "PDF pages: operations 32, comprehensive income 33, balance sheet 34, equity 35, cash flows 36"
+    }
+  }
+}
